@@ -1,9 +1,18 @@
 import { useCallback, useEffect, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
+import { AnimatePresence, motion } from 'framer-motion';
 import { useAuth } from '../context/AuthContext';
 import { rpc } from '../lib/supabase';
 import { RELATION_LABEL } from '../lib/constants';
-import LikeModal from '../components/LikeModal';
+import Wave from '../components/Wave';
+import LikeSheet from '../components/LikeModal';
+import { CountUp, Icon, Screen, Sheet, Spinner, ease } from '../components/ui';
+
+function sharedText(shared) {
+  if (!shared?.length) return '';
+  if (shared.length === 1) return shared[0];
+  return `${shared.slice(0, -1).join(', ')} y ${shared[shared.length - 1]}`;
+}
 
 export default function Soulmates() {
   const { profile } = useAuth();
@@ -11,6 +20,8 @@ export default function Soulmates() {
   const [list, setList] = useState(null);
   const [error, setError] = useState('');
   const [target, setTarget] = useState(null);
+  const [blockTarget, setBlockTarget] = useState(null);
+  const [open, setOpen] = useState(null);
 
   const load = useCallback(async () => {
     try {
@@ -22,102 +33,170 @@ export default function Soulmates() {
 
   useEffect(() => { load(); }, [load]);
 
-  async function block(person) {
-    const reason = window.prompt(`¿Bloquear a ${person.display_name}? Si quieres denunciarle, escribe el motivo (o déjalo vacío):`);
-    if (reason === null) return;
-    try {
-      await rpc('block_user', { p_user: person.user_id, p_reason: reason });
-      setList((l) => l.filter((x) => x.user_id !== person.user_id));
-    } catch (e) {
-      setError(e.message);
-    }
-  }
-
   async function share() {
-    const text = `Estoy buscando a mi alma gemela musical en ${profile.province}. ¿Eres tú? 🎧`;
+    const text = `Busco a quien escuche lo mismo que yo en ${profile.province}. Mide tu sintonía conmigo:`;
     const url = window.location.origin;
     try {
       if (navigator.share) await navigator.share({ title: 'Sintonía', text, url });
-      else {
-        await navigator.clipboard.writeText(`${text} ${url}`);
-        alert('Enlace copiado');
-      }
+      else await navigator.clipboard.writeText(`${text} ${url}`);
     } catch { /* cancelado */ }
   }
 
-  if (error) return <div className="page"><p className="error">{error}</p></div>;
-  if (!list) return <div className="page"><p className="muted">Calculando compatibilidades…</p></div>;
+  const markLiked = (id) => setList((l) => l.map((x) => (x.user_id === id ? { ...x, i_liked: true } : x)));
+
+  if (error) return <Screen><p className="error">{error}</p></Screen>;
+  if (!list) return <Screen><Spinner label="Midiendo sintonías" /></Screen>;
 
   if (!list.length) {
     return (
-      <div className="page center">
-        <div className="big-emoji">🌱</div>
-        <h2>Aún no hay nadie en {profile.province} con quien compararte</h2>
-        <p className="muted">Sintonía acaba de empezar. Cuanta más gente de tu provincia entre, más fácil es encontrar a tu alma gemela.</p>
-        <button className="btn primary" onClick={share}>Invitar a gente</button>
-      </div>
+      <Screen className="empty">
+        <Wave score={20} mine="var(--onda)" className="empty-wave" />
+        <h1 className="title">Aún no hay nadie en {profile.province} con quien medirte</h1>
+        <p className="lead">Sintonía acaba de empezar. Cada persona de tu provincia que entre es una posible alma gemela.</p>
+        <button className="btn primary big" onClick={share}><Icon name="share" size={18} /> Invitar a gente</button>
+      </Screen>
     );
   }
 
   const [best, ...rest] = list;
 
   return (
-    <div className="page">
-      <p className="eyebrow">Tu alma gemela musical en {profile.province}</p>
-      <PersonCard person={best} featured onLike={setTarget} onBlock={block} />
+    <Screen>
+      <section className="dial">
+        <p className="dial-kicker">Tu mayor sintonía en {profile.province}</p>
+        <div className="dial-head">
+          <div>
+            <h1 className="dial-name">{best.display_name}</h1>
+            <p className="dial-meta">{best.age} años, {RELATION_LABEL[best.relation].toLowerCase()}</p>
+          </div>
+          <div className="dial-score" aria-label={`${best.score} por ciento de sintonía`}>
+            <CountUp value={best.score} delay={0.2} duration={1.8} />
+            <span>%</span>
+          </div>
+        </div>
 
-      {rest.length > 0 && <h3 className="section-title">Más gente con sintonía</h3>}
-      {rest.map((p, i) => (
-        <PersonCard key={p.user_id} person={p} rank={i + 2} onLike={setTarget} onBlock={block} />
-      ))}
+        <Wave score={best.score} settle delay={0.2} mine="#FFFFFF" amp={32} stroke={5} className="dial-wave" />
 
-      <button className="btn ghost full" onClick={share}>Invitar a más gente de {profile.province}</button>
+        <div className="dial-legend" aria-hidden="true">
+          <span><i className="dot dot-me" /> Tú</span>
+          <span><i className="dot dot-them" /> {best.display_name}</span>
+        </div>
 
-      {target && (
-        <LikeModal
-          target={target}
-          onClose={() => setTarget(null)}
-          onSent={(isMatch) => {
-            setTarget(null);
-            if (isMatch) navigate('/matches');
-            else setList((l) => l.map((x) => (x.user_id === target.user_id ? { ...x, i_liked: true } : x)));
-          }}
-        />
+        {best.bio && <p className="dial-bio">“{best.bio}”</p>}
+        <p className="dial-shared">Os une {sharedText(best.shared)}.</p>
+
+        <div className="dial-actions">
+          <button className="btn icon on-dark" aria-label={`Más opciones para ${best.display_name}`} onClick={() => setBlockTarget(best)}>
+            <Icon name="more" />
+          </button>
+          {best.i_liked ? (
+            <button className="btn signal big" disabled>Esperando su respuesta</button>
+          ) : (
+            <button className="btn signal big" onClick={() => setTarget(best)}>Quiero conocerle</button>
+          )}
+        </div>
+      </section>
+
+      {rest.length > 0 && (
+        <section className="ranking">
+          <div className="ranking-head">
+            <h2>También en sintonía</h2>
+            <button className="btn text" onClick={share}>Invitar</button>
+          </div>
+          <ol className="rows">
+            {rest.map((p, i) => {
+              const isOpen = open === p.user_id;
+              return (
+                <motion.li key={p.user_id} className={`row ${isOpen ? 'open' : ''}`} layout
+                  initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }}
+                  transition={{ delay: 0.5 + i * 0.05, duration: 0.4, ease }}>
+                  <button className="row-main" aria-expanded={isOpen} onClick={() => setOpen(isOpen ? null : p.user_id)}>
+                    <span className="row-rank">{i + 2}</span>
+                    <span className="row-who">
+                      <strong>{p.display_name}, {p.age}</strong>
+                      <small>{RELATION_LABEL[p.relation]}</small>
+                    </span>
+                    <span className="row-wave"><Wave score={p.score} mine="var(--onda)" theirs="var(--senal-deep)" amp={30} stroke={3} drift={false} cycles={1.5} /></span>
+                    <span className="row-score">{p.score}%</span>
+                  </button>
+                  <AnimatePresence initial={false}>
+                    {isOpen && (
+                      <motion.div className="row-detail"
+                        initial={{ height: 0, opacity: 0 }} animate={{ height: 'auto', opacity: 1 }} exit={{ height: 0, opacity: 0 }}
+                        transition={{ duration: 0.32, ease }}>
+                        <div className="row-detail-inner">
+                          {p.bio && <p className="row-bio">“{p.bio}”</p>}
+                          <p>Os une {sharedText(p.shared)}.</p>
+                          <div className="row-actions">
+                            <button className="btn ghost" onClick={() => setBlockTarget(p)}>Bloquear</button>
+                            {p.i_liked
+                              ? <button className="btn primary" disabled>Esperando respuesta</button>
+                              : <button className="btn primary" onClick={() => setTarget(p)}>Quiero conocerle</button>}
+                          </div>
+                        </div>
+                      </motion.div>
+                    )}
+                  </AnimatePresence>
+                </motion.li>
+              );
+            })}
+          </ol>
+        </section>
       )}
-    </div>
+
+      <LikeSheet
+        target={target}
+        onClose={() => setTarget(null)}
+        onSent={(isMatch) => {
+          const id = target.user_id;
+          setTarget(null);
+          if (isMatch) navigate('/matches');
+          else markLiked(id);
+        }}
+      />
+
+      <BlockSheet person={blockTarget} onClose={() => setBlockTarget(null)}
+        onBlocked={(id) => { setBlockTarget(null); setList((l) => l.filter((x) => x.user_id !== id)); }} />
+    </Screen>
   );
 }
 
-function PersonCard({ person, featured, rank, onLike, onBlock }) {
+export function BlockSheet({ person, onClose, onBlocked }) {
+  const [reason, setReason] = useState('');
+  const [busy, setBusy] = useState(false);
+  const [error, setError] = useState('');
+
+  useEffect(() => { setReason(''); setError(''); }, [person]);
+
+  async function block() {
+    setBusy(true);
+    try {
+      await rpc('block_user', { p_user: person.user_id, p_reason: reason });
+      onBlocked(person.user_id);
+    } catch (e) {
+      setError(e.message);
+    } finally {
+      setBusy(false);
+    }
+  }
+
   return (
-    <article className={`card person ${featured ? 'featured' : ''}`}>
-      <div className="person-head">
-        <div>
-          {rank && <span className="rank">#{rank}</span>}
-          <h2>{person.display_name}, {person.age}</h2>
-          <span className="badge">{RELATION_LABEL[person.relation]}</span>
+    <Sheet open={!!person} onClose={onClose} label="Bloquear">
+      {person && (
+        <div className="sheet-body">
+          <h2 className="sheet-title">Bloquear a {person.display_name}</h2>
+          <p className="lead">No volveréis a aparecer el uno al otro y se deshace cualquier match.</p>
+          <label className="field">
+            <span>Si quieres denunciarle, cuéntanos por qué <em>opcional</em></span>
+            <textarea rows={2} maxLength={500} value={reason} onChange={(e) => setReason(e.target.value)} />
+          </label>
+          {error && <p className="error">{error}</p>}
+          <div className="sheet-actions">
+            <button className="btn ghost" onClick={onClose}>Cancelar</button>
+            <button className="btn danger" onClick={block} disabled={busy}>{busy ? 'Bloqueando…' : reason.trim() ? 'Bloquear y denunciar' : 'Bloquear'}</button>
+          </div>
         </div>
-        <div className="score">
-          <strong>{person.score}%</strong>
-          <span>sintonía</span>
-        </div>
-      </div>
-
-      {person.bio && <p className="bio">“{person.bio}”</p>}
-
-      <p className="muted small">Os une:</p>
-      <div className="chips static">
-        {person.shared.map((a) => <span className="chip" key={a}>{a}</span>)}
-      </div>
-
-      <div className="row">
-        <button className="btn ghost small" onClick={() => onBlock(person)}>Bloquear</button>
-        {person.i_liked ? (
-          <button className="btn primary" disabled>Esperando respuesta…</button>
-        ) : (
-          <button className="btn primary" onClick={() => onLike(person)}>Quiero conocerle</button>
-        )}
-      </div>
-    </article>
+      )}
+    </Sheet>
   );
 }

@@ -1,35 +1,47 @@
-import { useState } from 'react';
+import { useRef, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
+import { AnimatePresence, motion } from 'framer-motion';
 import { useAuth } from '../context/AuthContext';
 import { rpc } from '../lib/supabase';
 import { importLibrary, tracksFromCsv } from '../lib/importers';
+import Wave from '../components/Wave';
+import { Logo, Screen, ease, spring } from '../components/ui';
 
 const SOURCES = [
-  { id: 'lastfm', label: 'Last.fm', hint: 'Lo más fiel: usa lo que escuchas de verdad. Si tienes Spotify, conéctalo a Last.fm y en unas semanas tendrás historial.' },
-  { id: 'deezer', label: 'Deezer', hint: 'Pega el enlace de una playlist pública tuya (tus favoritos, por ejemplo).' },
-  { id: 'csv', label: 'Spotify / otros', hint: 'Exporta tu playlist en exportify.app o tunemymusic.com como CSV y súbela aquí.' },
+  {
+    id: 'csv', label: 'Spotify',
+    hint: 'Exporta una playlist tuya como CSV en exportify.app o tunemymusic.com y súbela aquí.',
+  },
+  {
+    id: 'deezer', label: 'Deezer',
+    hint: 'Pega el enlace de una playlist pública tuya, por ejemplo tus favoritos.',
+  },
+  {
+    id: 'lastfm', label: 'Last.fm',
+    hint: 'Usa lo que escuchas de verdad durante el último año. Tu perfil tiene que ser público.',
+  },
 ];
 
 export default function ImportMusic({ firstTime = false }) {
   const { refreshProfile, signOut } = useAuth();
   const navigate = useNavigate();
-  const [source, setSource] = useState('lastfm');
+  const fileRef = useRef(null);
+  const [source, setSource] = useState('csv');
   const [value, setValue] = useState('');
-  const [csvTracks, setCsvTracks] = useState(null);
+  const [csv, setCsv] = useState(null); // { name, tracks }
+  const [dragging, setDragging] = useState(false);
   const [library, setLibrary] = useState(null);
   const [step, setStep] = useState('input'); // input | loading | review | saving
   const [error, setError] = useState('');
 
-  async function onFile(e) {
+  async function readFile(file) {
     setError('');
-    const file = e.target.files?.[0];
     if (!file) return;
     try {
-      const tracks = tracksFromCsv(await file.text());
-      setCsvTracks(tracks);
+      setCsv({ name: file.name, tracks: tracksFromCsv(await file.text()) });
     } catch (err) {
       setError(err.message);
-      setCsvTracks(null);
+      setCsv(null);
     }
   }
 
@@ -38,9 +50,8 @@ export default function ImportMusic({ firstTime = false }) {
     setError('');
     setStep('loading');
     try {
-      const payload = source === 'csv' ? { source, tracks: csvTracks } : { source, value };
-      const lib = await importLibrary(payload);
-      setLibrary(lib);
+      const payload = source === 'csv' ? { source, tracks: csv.tracks } : { source, value };
+      setLibrary(await importLibrary(payload));
       setStep('review');
     } catch (err) {
       setError(err.message);
@@ -62,60 +73,119 @@ export default function ImportMusic({ firstTime = false }) {
 
   const current = SOURCES.find((s) => s.id === source);
   const withAudio = library?.tracks.filter((t) => t.deezer_id).length ?? 0;
+  const canSubmit = source === 'csv' ? !!csv : value.trim().length > 1;
+
+  const body = (
+    <Screen className="narrow">
+      <h1 className="title">{firstTime ? 'Tu música' : 'Actualizar mi música'}</h1>
+      <p className="lead">Con ella medimos tu sintonía. Nadie ve tu lista entera, solo los artistas que compartís.</p>
+
+      <AnimatePresence mode="wait">
+        {step === 'loading' && (
+          <motion.div key="loading" className="analyzing"
+            initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }}>
+            <Wave score={60} mine="var(--onda)" theirs="var(--senal-deep)" />
+            <p>Escuchando tu música…</p>
+            <small>Buscamos cada canción para el juego. Puede tardar unos segundos.</small>
+          </motion.div>
+        )}
+
+        {(step === 'review' || step === 'saving') && (
+          <motion.div key="review" className="review"
+            initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0 }} transition={{ duration: 0.4, ease }}>
+            <div className="review-stats">
+              <div><strong>{library.artists.length}</strong><span>artistas</span></div>
+              <div><strong>{library.tracks.length}</strong><span>canciones</span></div>
+              <div><strong>{withAudio}</strong><span>con audio para el juego</span></div>
+            </div>
+            <p className="print-cloud small">
+              {library.artists.slice(0, 16).map((a, i) => (
+                <motion.span key={a.key} initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.2 + i * 0.04 }}>
+                  {a.name}
+                </motion.span>
+              ))}
+            </p>
+            {error && <p className="error">{error}</p>}
+            <div className="sheet-actions">
+              <button className="btn ghost" onClick={() => setStep('input')} disabled={step === 'saving'}>Probar otra</button>
+              <button className="btn primary big" onClick={save} disabled={step === 'saving'}>
+                {step === 'saving' ? 'Guardando…' : 'Guardar mi música'}
+              </button>
+            </div>
+          </motion.div>
+        )}
+
+        {step === 'input' && (
+          <motion.form key="input" className="form" onSubmit={analyze}
+            initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }}>
+            <div className="segmented" role="tablist" aria-label="Origen de tu música">
+              {SOURCES.map((s) => (
+                <button type="button" role="tab" aria-selected={source === s.id} key={s.id}
+                  className={source === s.id ? 'on' : ''}
+                  onClick={() => { setSource(s.id); setValue(''); setError(''); }}>
+                  {source === s.id && <motion.span layoutId="seg-source" className="seg-pill" transition={spring} />}
+                  <span className="seg-text">{s.label}</span>
+                </button>
+              ))}
+            </div>
+            <p className="fine">{current.hint}</p>
+
+            {source === 'csv' && (
+              <div
+                className={`drop ${dragging ? 'over' : ''} ${csv ? 'filled' : ''}`}
+                onDragOver={(e) => { e.preventDefault(); setDragging(true); }}
+                onDragLeave={() => setDragging(false)}
+                onDrop={(e) => { e.preventDefault(); setDragging(false); readFile(e.dataTransfer.files?.[0]); }}
+                onClick={() => fileRef.current?.click()}
+                role="button" tabIndex={0}
+                onKeyDown={(e) => (e.key === 'Enter' || e.key === ' ') && fileRef.current?.click()}
+              >
+                <input ref={fileRef} type="file" accept=".csv,text/csv" hidden onChange={(e) => readFile(e.target.files?.[0])} />
+                {csv ? (
+                  <>
+                    <strong>{csv.name}</strong>
+                    <span>{csv.tracks.length} canciones leídas. Toca para cambiar de archivo.</span>
+                  </>
+                ) : (
+                  <>
+                    <strong>Suelta aquí tu CSV</strong>
+                    <span>o toca para elegirlo</span>
+                  </>
+                )}
+              </div>
+            )}
+            {source === 'deezer' && (
+              <label className="field">
+                <span>Enlace de la playlist</span>
+                <input placeholder="https://www.deezer.com/es/playlist/…" value={value} onChange={(e) => setValue(e.target.value)} />
+              </label>
+            )}
+            {source === 'lastfm' && (
+              <label className="field">
+                <span>Usuario de Last.fm</span>
+                <input placeholder="tu_usuario" value={value} onChange={(e) => setValue(e.target.value)} autoCapitalize="none" />
+              </label>
+            )}
+
+            {error && <p className="error">{error}</p>}
+            <button className="btn primary big" disabled={!canSubmit}>Analizar mi música</button>
+          </motion.form>
+        )}
+      </AnimatePresence>
+
+      {firstTime && <button className="btn text" onClick={signOut}>Cerrar sesión</button>}
+    </Screen>
+  );
+
+  if (!firstTime) return body;
 
   return (
-    <div className="page narrow">
-      <h1>{firstTime ? 'Conecta tu música' : 'Actualizar mi música'}</h1>
-      {firstTime && <p className="muted">Paso 2 de 2 · Con esto calculamos tu compatibilidad.</p>}
-
-      {step === 'review' || step === 'saving' ? (
-        <div className="card">
-          <h2>Esto es lo que hemos encontrado</h2>
-          <p><strong>{library.artists.length}</strong> artistas · <strong>{library.tracks.length}</strong> canciones · {withAudio} con audio para el juego</p>
-          <div className="chips static">
-            {library.artists.slice(0, 15).map((a) => <span className="chip" key={a.key}>{a.name}</span>)}
-          </div>
-          {error && <p className="error">{error}</p>}
-          <div className="row">
-            <button className="btn ghost" onClick={() => setStep('input')} disabled={step === 'saving'}>Volver</button>
-            <button className="btn primary" onClick={save} disabled={step === 'saving'}>
-              {step === 'saving' ? 'Guardando…' : 'Es mi música, guardar'}
-            </button>
-          </div>
-        </div>
-      ) : (
-        <form className="card form" onSubmit={analyze}>
-          <div className="tabs">
-            {SOURCES.map((s) => (
-              <button type="button" key={s.id} className={source === s.id ? 'active' : ''}
-                onClick={() => { setSource(s.id); setValue(''); setError(''); }}>
-                {s.label}
-              </button>
-            ))}
-          </div>
-          <p className="muted">{current.hint}</p>
-
-          {source === 'lastfm' && (
-            <input placeholder="Tu usuario de Last.fm" value={value} onChange={(e) => setValue(e.target.value)} required />
-          )}
-          {source === 'deezer' && (
-            <input placeholder="https://www.deezer.com/es/playlist/…" value={value} onChange={(e) => setValue(e.target.value)} required />
-          )}
-          {source === 'csv' && (
-            <>
-              <input type="file" accept=".csv,text/csv" onChange={onFile} />
-              {csvTracks && <small className="muted">{csvTracks.length} canciones leídas del archivo</small>}
-            </>
-          )}
-
-          {error && <p className="error">{error}</p>}
-          <button className="btn primary" disabled={step === 'loading' || (source === 'csv' && !csvTracks)}>
-            {step === 'loading' ? 'Analizando tu música… (puede tardar unos segundos)' : 'Analizar'}
-          </button>
-        </form>
-      )}
-
-      {firstTime && <button className="btn link" onClick={signOut}>Cerrar sesión</button>}
+    <div className="solo">
+      <header className="solo-top">
+        <Logo />
+        <span className="step-meter" aria-label="Paso 2 de 2"><i className="on" /><i className="on" /></span>
+      </header>
+      {body}
     </div>
   );
 }

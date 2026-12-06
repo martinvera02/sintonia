@@ -1,6 +1,26 @@
 import { useState } from 'react';
+import { AnimatePresence, motion } from 'framer-motion';
 import { rpc } from '../lib/supabase';
 import { GENDERS, MODES, PROVINCES } from '../lib/constants';
+import { ease, spring } from './ui';
+
+// Control segmentado con indicador que se desliza
+function Segmented({ name, options, value, onChange, multi = false }) {
+  const isOn = (v) => (multi ? value.includes(v) : value === v);
+  return (
+    <div className={`segmented ${multi ? 'multi' : ''}`} role={multi ? 'group' : 'radiogroup'} aria-label={name}>
+      {options.map((o) => (
+        <button type="button" key={o.value}
+          role={multi ? 'checkbox' : 'radio'} aria-checked={isOn(o.value)}
+          className={isOn(o.value) ? 'on' : ''}
+          onClick={() => onChange(o.value)}>
+          {isOn(o.value) && !multi && <motion.span layoutId={`seg-${name}`} className="seg-pill" transition={spring} />}
+          <span className="seg-text">{o.label}</span>
+        </button>
+      ))}
+    </div>
+  );
+}
 
 // Formulario compartido por el onboarding y la edición de perfil
 export default function ProfileForm({ initial = {}, initialInstagram = '', isNew, submitLabel, onSaved }) {
@@ -33,9 +53,9 @@ export default function ProfileForm({ initial = {}, initialInstagram = '', isNew
   async function submit(e) {
     e.preventDefault();
     setError('');
-    if (!form.gender) return setError('Indica tu género');
+    if (!form.gender) return setError('Elige cómo te identificas.');
     if (form.mode !== 'amistad' && form.looking_for.length === 0) {
-      return setError('Indica a quién te gustaría conocer para ligar');
+      return setError('Elige a quién te gustaría conocer para ligar.');
     }
     setSaving(true);
     try {
@@ -59,82 +79,68 @@ export default function ProfileForm({ initial = {}, initialInstagram = '', isNew
 
   return (
     <form className="form" onSubmit={submit}>
-      <label>
-        Nombre
-        <input value={form.display_name} onChange={set('display_name')} minLength={2} maxLength={30} required />
+      <label className="field">
+        <span>Nombre</span>
+        <input value={form.display_name} onChange={set('display_name')} minLength={2} maxLength={30} required autoComplete="given-name" />
       </label>
 
-      {isNew && (
-        <label>
-          Fecha de nacimiento <small>(solo +18, no se puede cambiar)</small>
-          <input type="date" value={form.birthdate} onChange={set('birthdate')} max={maxBirthdate} required />
+      <div className="field-row">
+        {isNew && (
+          <label className="field">
+            <span>Nacimiento</span>
+            <input type="date" value={form.birthdate} onChange={set('birthdate')} max={maxBirthdate} required />
+          </label>
+        )}
+        <label className="field">
+          <span>Provincia</span>
+          <select value={form.province} onChange={set('province')}>
+            {PROVINCES.map((p) => <option key={p}>{p}</option>)}
+          </select>
         </label>
-      )}
+      </div>
 
-      <label>
-        Provincia
-        <select value={form.province} onChange={set('province')}>
-          {PROVINCES.map((p) => <option key={p}>{p}</option>)}
-        </select>
-      </label>
+      <div className="field">
+        <span>Qué buscas</span>
+        <Segmented name="mode" options={MODES} value={form.mode}
+          onChange={(v) => setForm((f) => ({ ...f, mode: v }))} />
+        <small>{MODES.find((m) => m.value === form.mode)?.hint}</small>
+      </div>
 
-      <fieldset>
-        <legend>¿Qué buscas?</legend>
-        <div className="chips">
-          {MODES.map((m) => (
-            <button type="button" key={m.value}
-              className={`chip ${form.mode === m.value ? 'active' : ''}`}
-              onClick={() => setForm((f) => ({ ...f, mode: m.value }))} title={m.hint}>
-              {m.label}
-            </button>
-          ))}
-        </div>
-      </fieldset>
+      <div className="field">
+        <span>Te identificas como</span>
+        <Segmented name="gender" options={GENDERS} value={form.gender}
+          onChange={(v) => setForm((f) => ({ ...f, gender: v }))} />
+      </div>
 
-      <fieldset>
-        <legend>Soy</legend>
-        <div className="chips">
-          {GENDERS.map((g) => (
-            <button type="button" key={g.value}
-              className={`chip ${form.gender === g.value ? 'active' : ''}`}
-              onClick={() => setForm((f) => ({ ...f, gender: g.value }))}>
-              {g.label}
-            </button>
-          ))}
-        </div>
-      </fieldset>
+      <AnimatePresence initial={false}>
+        {form.mode !== 'amistad' && (
+          <motion.div className="field" key="looking"
+            initial={{ opacity: 0, height: 0 }} animate={{ opacity: 1, height: 'auto' }} exit={{ opacity: 0, height: 0 }}
+            transition={{ duration: 0.3, ease }} style={{ overflow: 'hidden' }}>
+            <span>Para ligar, te interesan</span>
+            <Segmented name="looking" multi options={GENDERS} value={form.looking_for} onChange={toggleLooking} />
+          </motion.div>
+        )}
+      </AnimatePresence>
 
-      {form.mode !== 'amistad' && (
-        <fieldset>
-          <legend>Para ligar, me interesan</legend>
-          <div className="chips">
-            {GENDERS.map((g) => (
-              <button type="button" key={g.value}
-                className={`chip ${form.looking_for.includes(g.value) ? 'active' : ''}`}
-                onClick={() => toggleLooking(g.value)}>
-                {g.label}
-              </button>
-            ))}
-          </div>
-        </fieldset>
-      )}
-
-      <label>
-        Instagram <small>(solo lo verá quien haga match contigo)</small>
+      <label className="field">
+        <span>Instagram</span>
         <div className="input-prefix">
-          <span>@</span>
-          <input value={form.instagram} onChange={set('instagram')} pattern="@?[A-Za-z0-9._]{1,30}" required />
+          <b>@</b>
+          <input value={form.instagram} onChange={set('instagram')} pattern="@?[A-Za-z0-9._]{1,30}" required
+            placeholder="tu_usuario" autoCapitalize="none" />
         </div>
+        <small>Solo lo verá quien haga match contigo.</small>
       </label>
 
-      <label>
-        Bio <small>({form.bio.length}/160)</small>
+      <label className="field">
+        <span>Una línea sobre ti <em>{form.bio.length}/160</em></span>
         <textarea value={form.bio} onChange={set('bio')} maxLength={160} rows={2}
-          placeholder="Ej: busco gente para ir al Mad Cool" />
+          placeholder="Busco gente para ir al Mad Cool" />
       </label>
 
       {error && <p className="error">{error}</p>}
-      <button className="btn primary" disabled={saving}>{saving ? 'Guardando…' : submitLabel}</button>
+      <button className="btn primary big" disabled={saving}>{saving ? 'Guardando…' : submitLabel}</button>
     </form>
   );
 }

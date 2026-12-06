@@ -1,55 +1,85 @@
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
+import { AnimatePresence, motion } from 'framer-motion';
 import { useAuth } from '../context/AuthContext';
 import { supabase } from '../lib/supabase';
 import ProfileForm from '../components/ProfileForm';
+import { Initial, Screen, ease } from '../components/ui';
 
-const SOURCE_LABEL = { lastfm: 'Last.fm', deezer: 'Deezer', csv: 'CSV' };
+const SOURCE_LABEL = { lastfm: 'Last.fm', deezer: 'Deezer', csv: 'un CSV' };
 
 export default function Profile() {
   const { profile, refreshProfile, signOut } = useAuth();
   const [instagram, setInstagram] = useState(null);
-  const [topArtists, setTopArtists] = useState([]);
+  const [artists, setArtists] = useState([]);
   const [saved, setSaved] = useState(false);
 
   useEffect(() => {
     supabase.from('private_contacts').select('instagram').maybeSingle()
       .then(({ data }) => setInstagram(data?.instagram ?? ''));
-    supabase.from('user_artists').select('artist_name').order('weight', { ascending: false }).limit(12)
-      .then(({ data }) => setTopArtists(data ?? []));
+    supabase.from('user_artists').select('artist_name,weight').order('weight', { ascending: false }).limit(18)
+      .then(({ data }) => setArtists(data ?? []));
   }, []);
 
+  // Tu huella sonora: el tamaño de cada artista depende de cuánto pesa en tu música
+  const max = artists[0]?.weight ?? 1;
+  const min = artists[artists.length - 1]?.weight ?? 0;
+  const sizeFor = (w) => 0.95 + ((w - min) / Math.max(max - min, 0.001)) * 1.15;
+
   return (
-    <div className="page narrow">
-      <h1>Tu perfil</h1>
-
-      <div className="card">
-        <h3>Tu música</h3>
-        <p className="muted small">
-          Importada desde {SOURCE_LABEL[profile.music_source] ?? '—'} el{' '}
-          {new Date(profile.last_import_at).toLocaleDateString('es-ES')}
-        </p>
-        <div className="chips static">
-          {topArtists.map((a) => <span className="chip" key={a.artist_name}>{a.artist_name}</span>)}
+    <Screen className="narrow">
+      <header className="me">
+        <Initial name={profile.display_name} size={64} />
+        <div>
+          <h1 className="title">{profile.display_name}</h1>
+          <p className="lead">{profile.province}</p>
         </div>
+      </header>
+
+      <section className="print">
+        <h2 className="subtitle">Tu huella sonora</h2>
+        <p className="print-cloud">
+          {artists.map((a, i) => (
+            <motion.span key={a.artist_name} style={{ fontSize: `${sizeFor(a.weight)}rem` }}
+              initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: i * 0.03, duration: 0.35, ease }}>
+              {a.artist_name}
+            </motion.span>
+          ))}
+        </p>
+        <p className="fine">
+          Importada desde {SOURCE_LABEL[profile.music_source] ?? 'tu música'} el{' '}
+          {new Date(profile.last_import_at).toLocaleDateString('es-ES', { day: 'numeric', month: 'long' })}.
+        </p>
         <Link className="btn ghost full" to="/importar">Actualizar mi música</Link>
-      </div>
+      </section>
 
-      {instagram !== null && (
-        <ProfileForm
-          initial={profile}
-          initialInstagram={instagram}
-          submitLabel="Guardar cambios"
-          onSaved={async () => {
-            await refreshProfile();
-            setSaved(true);
-            setTimeout(() => setSaved(false), 2000);
-          }}
-        />
-      )}
-      {saved && <p className="success">Guardado ✓</p>}
+      <section>
+        <h2 className="subtitle">Tus datos</h2>
+        {instagram !== null && (
+          <ProfileForm
+            initial={profile}
+            initialInstagram={instagram}
+            submitLabel="Guardar cambios"
+            onSaved={async () => {
+              await refreshProfile();
+              setSaved(true);
+              setTimeout(() => setSaved(false), 2200);
+            }}
+          />
+        )}
+      </section>
 
-      <button className="btn link" onClick={signOut}>Cerrar sesión</button>
-    </div>
+      <button className="btn text" onClick={signOut}>Cerrar sesión</button>
+
+      <AnimatePresence>
+        {saved && (
+          <motion.div className="toast" role="status"
+            initial={{ y: 40, opacity: 0 }} animate={{ y: 0, opacity: 1 }} exit={{ y: 40, opacity: 0 }}
+            transition={{ type: 'spring', stiffness: 400, damping: 30 }}>
+            Cambios guardados
+          </motion.div>
+        )}
+      </AnimatePresence>
+    </Screen>
   );
 }

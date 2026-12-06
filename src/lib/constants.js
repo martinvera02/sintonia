@@ -10,9 +10,9 @@ export const PROVINCES = [
 ];
 
 export const MODES = [
-  { value: 'amistad', label: '🤝 Amistad', hint: 'Gente para ir a conciertos y compartir música' },
-  { value: 'ligar', label: '💘 Ligar', hint: 'Buscas algo más' },
-  { value: 'ambos', label: '✨ Lo que surja', hint: 'Abierto a las dos cosas' },
+  { value: 'amistad', label: 'Amistad', hint: 'Gente para ir a conciertos y pasarse música.' },
+  { value: 'ligar', label: 'Ligar', hint: 'Buscas algo más que compartir playlist.' },
+  { value: 'ambos', label: 'Lo que surja', hint: 'Abierto a amistad o a algo más.' },
 ];
 
 export const GENDERS = [
@@ -22,6 +22,6 @@ export const GENDERS = [
 ];
 
 export const RELATION_LABEL = {
-  ligar: '💘 Ligar',
-  amistad: '🤝 Amistad',
+  ligar: 'Para ligar',
+  amistad: 'Para amistad',
 };
