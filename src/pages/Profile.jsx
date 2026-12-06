@@ -5,6 +5,7 @@ import { useAuth } from '../context/AuthContext';
 import { supabase } from '../lib/supabase';
 import ProfileForm from '../components/ProfileForm';
 import AccountSettings from '../components/AccountSettings';
+import ShareLink from '../components/ShareLink';
 import { Initial, Screen, ease } from '../components/ui';
 
 const SOURCE_LABEL = { lastfm: 'Last.fm', deezer: 'Deezer', csv: 'un CSV' };
@@ -53,6 +54,11 @@ export default function Profile() {
           {new Date(profile.last_import_at).toLocaleDateString('es-ES', { day: 'numeric', month: 'long' })}.
         </p>
         <Link className="btn ghost full" to="/importar">Actualizar mi música</Link>
+      </section>
+
+      <section className="print">
+        <h2 className="subtitle">Mide tu sintonía con quien quieras</h2>
+        <ShareLink />
       </section>
 
       <section>

@@ -1,6 +1,8 @@
 import { useEffect, useState } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
+import { Link } from 'react-router-dom';
 import { supabase } from '../lib/supabase';
+import { pendingInvite, rememberInvite } from '../lib/invite';
 import { humanError } from '../lib/errors';
 import Wave from '../components/Wave';
 import PasswordField, { MIN_PASSWORD, passwordScore } from '../components/PasswordField';
@@ -33,6 +35,19 @@ export default function Login() {
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState('');
   const [cooldown, setCooldown] = useState(0);
+  const [inviter, setInviter] = useState(null);
+
+  // Llega por el enlace de alguien: personalizamos la portada y proponemos crear cuenta
+  useEffect(() => {
+    const code = rememberInvite(window.location.pathname) || pendingInvite();
+    if (!code) return;
+    supabase.rpc('get_invite', { p_code: code }).then(({ data }) => {
+      if (data?.[0]) {
+        setInviter(data[0]);
+        setMode((m) => (m === 'signin' ? 'signup' : m));
+      }
+    });
+  }, []);
 
   // Error que venía en la URL (enlace caducado)
   useEffect(() => {
@@ -156,7 +171,7 @@ export default function Login() {
 
       <section className="landing-hero">
         <motion.h1 initial={{ opacity: 0, y: 24 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8, ease }}>
-          Alguien en tu provincia escucha lo mismo que tú.
+          {inviter ? `${inviter.display_name} quiere saber cuánta sintonía tenéis.` : 'Alguien en tu provincia escucha lo mismo que tú.'}
         </motion.h1>
 
         <div className="landing-wave">
@@ -167,7 +182,9 @@ export default function Login() {
         </div>
 
         <motion.p className="landing-sub" initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.9, duration: 0.6 }}>
-          Sube tu música, mide tu sintonía con la gente de cerca y, si os apetece a los dos, os pasáis el Instagram.
+          {inviter
+            ? 'Crea tu cuenta, sube tu música y verás vuestro porcentaje al momento.'
+            : 'Sube tu música, mide tu sintonía con la gente de cerca y, si os apetece a los dos, os pasáis el Instagram.'}
         </motion.p>
       </section>
 
@@ -248,6 +265,11 @@ export default function Login() {
             )}
           </motion.div>
         </AnimatePresence>
+
+        <nav className="legal-links" aria-label="Información legal">
+          <Link to="/privacidad">Privacidad</Link>
+          <Link to="/terminos">Condiciones</Link>
+        </nav>
       </motion.section>
     </div>
   );

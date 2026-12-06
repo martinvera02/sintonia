@@ -1,6 +1,9 @@
-import { Navigate, Route, Routes } from 'react-router-dom';
+import { useEffect } from 'react';
+import { Navigate, Route, Routes, useLocation } from 'react-router-dom';
 import { useAuth } from './context/AuthContext';
+import { rememberInvite } from './lib/invite';
 import Layout from './components/Layout';
+import ConsentGate from './components/Consent';
 import { Logo } from './components/ui';
 import Login from './pages/Login';
 import ResetPassword from './pages/ResetPassword';
@@ -10,9 +13,21 @@ import Soulmates from './pages/Soulmates';
 import Matches from './pages/Matches';
 import Game from './pages/Game';
 import Profile from './pages/Profile';
+import Invite from './pages/Invite';
+import Legal from './pages/Legal';
+
+const needsConsent = (p) => !p.terms_accepted_at || (p.mode !== 'amistad' && !p.sensitive_consent_at);
 
 export default function App() {
   const { session, profile, profileError, loading, recovery, refreshProfile, signOut } = useAuth();
+  const { pathname } = useLocation();
+
+  // Si llega por un enlace /s/:code, lo recordamos durante el registro y la importación
+  useEffect(() => { rememberInvite(pathname); }, [pathname]);
+
+  // Páginas legales: siempre accesibles, con o sin sesión
+  if (pathname === '/privacidad') return <Legal kind="privacy" />;
+  if (pathname === '/terminos') return <Legal kind="terms" />;
 
   if (loading) {
     return (
@@ -43,6 +58,7 @@ export default function App() {
   }
 
   if (!profile) return <Onboarding />;
+  if (needsConsent(profile)) return <ConsentGate />;
 
   // Sin música importada no se puede calcular nada: forzamos el paso
   if (!profile.last_import_at) {
@@ -62,6 +78,7 @@ export default function App() {
         <Route path="/matches" element={<Matches />} />
         <Route path="/perfil" element={<Profile />} />
         <Route path="/importar" element={<ImportMusic />} />
+        <Route path="/s/:code" element={<Invite />} />
         <Route path="*" element={<Navigate to="/" replace />} />
       </Route>
     </Routes>

@@ -5,14 +5,10 @@ import { useAuth } from '../context/AuthContext';
 import { rpc } from '../lib/supabase';
 import { RELATION_LABEL } from '../lib/constants';
 import Wave from '../components/Wave';
+import Dial, { sharedText } from '../components/Dial';
+import PushCard from '../components/PushCard';
 import LikeSheet from '../components/LikeModal';
-import { CountUp, Icon, LoadError, Screen, Sheet, Spinner, ease } from '../components/ui';
-
-function sharedText(shared) {
-  if (!shared?.length) return '';
-  if (shared.length === 1) return shared[0];
-  return `${shared.slice(0, -1).join(', ')} y ${shared[shared.length - 1]}`;
-}
+import { Icon, LoadError, Screen, Sheet, Spinner, ease } from '../components/ui';
 
 export default function Soulmates() {
   const { profile } = useAuth();
@@ -62,40 +58,10 @@ export default function Soulmates() {
 
   return (
     <Screen>
-      <section className="dial">
-        <p className="dial-kicker">Tu mayor sintonía en {profile.province}</p>
-        <div className="dial-head">
-          <div>
-            <h1 className="dial-name">{best.display_name}</h1>
-            <p className="dial-meta">{best.age} años, {RELATION_LABEL[best.relation].toLowerCase()}</p>
-          </div>
-          <div className="dial-score" aria-label={`${best.score} por ciento de sintonía`}>
-            <CountUp value={best.score} delay={0.2} duration={1.8} />
-            <span>%</span>
-          </div>
-        </div>
+      <Dial person={best} kicker={`Tu mayor sintonía en ${profile.province}`}
+        onLike={() => setTarget(best)} onMore={() => setBlockTarget(best)} />
 
-        <Wave score={best.score} settle delay={0.2} mine="#FFFFFF" amp={32} stroke={5} className="dial-wave" />
-
-        <div className="dial-legend" aria-hidden="true">
-          <span><i className="dot dot-me" /> Tú</span>
-          <span><i className="dot dot-them" /> {best.display_name}</span>
-        </div>
-
-        {best.bio && <p className="dial-bio">“{best.bio}”</p>}
-        <p className="dial-shared">Os une {sharedText(best.shared)}.</p>
-
-        <div className="dial-actions">
-          <button className="btn icon on-dark" aria-label={`Más opciones para ${best.display_name}`} onClick={() => setBlockTarget(best)}>
-            <Icon name="more" />
-          </button>
-          {best.i_liked ? (
-            <button className="btn signal big" disabled>Esperando su respuesta</button>
-          ) : (
-            <button className="btn signal big" onClick={() => setTarget(best)}>Quiero conocerle</button>
-          )}
-        </div>
-      </section>
+      <PushCard />
 
       {rest.length > 0 && (
         <section className="ranking">

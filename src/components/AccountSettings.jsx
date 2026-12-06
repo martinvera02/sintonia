@@ -4,6 +4,8 @@ import { rpc, supabase } from '../lib/supabase';
 import { humanError } from '../lib/errors';
 import PasswordField, { MIN_PASSWORD, passwordScore } from './PasswordField';
 import { Sheet } from './ui';
+import PushCard from './PushCard';
+import { Link } from 'react-router-dom';
 
 const CONFIRM_WORD = 'eliminar';
 
@@ -33,6 +35,25 @@ export default function AccountSettings({ onToast }) {
     onToast?.('Contraseña cambiada');
   }
 
+  const [exporting, setExporting] = useState(false);
+  async function exportData() {
+    setExporting(true);
+    try {
+      const data = await rpc('export_my_data');
+      const blob = new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' });
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = `sintonia-mis-datos-${new Date().toISOString().slice(0, 10)}.json`;
+      a.click();
+      setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+      onToast?.('Datos descargados');
+    } catch (err) {
+      onToast?.(err.message);
+    } finally {
+      setExporting(false);
+    }
+  }
+
   async function deleteAccount(e) {
     e.preventDefault();
     setBusy(true);
@@ -56,6 +77,16 @@ export default function AccountSettings({ onToast }) {
       <div className="account-row">
         <div><strong>Contraseña</strong><small>Para entrar sin esperar al correo</small></div>
         <button className="btn ghost" onClick={() => open('password')}>Cambiar</button>
+      </div>
+
+      <PushCard variant="row" />
+      <div className="account-row">
+        <div><strong>Tus datos</strong><small>Todo lo que Sintonía guarda de ti, en un archivo</small></div>
+        <button className="btn ghost" onClick={exportData} disabled={exporting}>{exporting ? 'Preparando…' : 'Descargar'}</button>
+      </div>
+      <div className="account-row">
+        <div><strong>Legal</strong><small>Cómo tratamos tus datos y normas de uso</small></div>
+        <span className="legal-inline"><Link to="/privacidad">Privacidad</Link><Link to="/terminos">Condiciones</Link></span>
       </div>
 
       <div className="danger-zone">

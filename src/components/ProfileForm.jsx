@@ -3,6 +3,7 @@ import { AnimatePresence, motion } from 'framer-motion';
 import { rpc } from '../lib/supabase';
 import { GENDERS, MODES, PROVINCES } from '../lib/constants';
 import { ease, spring } from './ui';
+import { SensitiveCheck, TermsCheck } from './Consent';
 
 // Control segmentado con indicador que se desliza
 function Segmented({ name, options, value, onChange, multi = false }) {
@@ -34,7 +35,11 @@ export default function ProfileForm({ initial = {}, initialInstagram = '', isNew
     bio: initial.bio ?? '',
     instagram: initialInstagram,
   });
+  const [terms, setTerms] = useState(false);
+  const [sensitive, setSensitive] = useState(false);
   const [saving, setSaving] = useState(false);
+  // El consentimiento para datos sensibles solo se pide si aún no lo dio
+  const needsSensitive = form.mode !== 'amistad' && !initial.sensitive_consent_at;
   const [error, setError] = useState('');
 
   const set = (k) => (e) => setForm((f) => ({ ...f, [k]: e.target.value }));
@@ -57,6 +62,10 @@ export default function ProfileForm({ initial = {}, initialInstagram = '', isNew
     if (form.mode !== 'amistad' && form.looking_for.length === 0) {
       return setError('Elige a quién te gustaría conocer para ligar.');
     }
+    if (needsSensitive && !sensitive) {
+      return setError('Para ligar necesitamos tu consentimiento expreso (la casilla de arriba). Si no, elige Amistad.');
+    }
+    if (isNew && !terms) return setError('Tienes que aceptar las condiciones y la política de privacidad.');
     setSaving(true);
     try {
       await rpc('save_profile', {
@@ -68,6 +77,8 @@ export default function ProfileForm({ initial = {}, initialInstagram = '', isNew
         p_looking_for: form.mode === 'amistad' ? [] : form.looking_for,
         p_bio: form.bio,
         p_instagram: form.instagram,
+        p_accept_terms: isNew ? terms : false,
+        p_sensitive_consent: sensitive,
       });
       await onSaved?.();
     } catch (err) {
@@ -119,6 +130,7 @@ export default function ProfileForm({ initial = {}, initialInstagram = '', isNew
             transition={{ duration: 0.3, ease }} style={{ overflow: 'hidden' }}>
             <span>Para ligar, te interesan</span>
             <Segmented name="looking" multi options={GENDERS} value={form.looking_for} onChange={toggleLooking} />
+            {needsSensitive && <SensitiveCheck checked={sensitive} onChange={setSensitive} />}
           </motion.div>
         )}
       </AnimatePresence>
@@ -139,7 +151,9 @@ export default function ProfileForm({ initial = {}, initialInstagram = '', isNew
           placeholder="Busco gente para ir al Mad Cool" />
       </label>
 
-      {error && <p className="error">{error}</p>}
+      {isNew && <TermsCheck checked={terms} onChange={setTerms} />}
+
+      {error && <p className="error" role="alert">{error}</p>}
       <button className="btn primary big" disabled={saving}>{saving ? 'Guardando…' : submitLabel}</button>
     </form>
   );

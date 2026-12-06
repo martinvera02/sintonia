@@ -4,6 +4,7 @@ import { AnimatePresence, motion } from 'framer-motion';
 import { useAuth } from '../context/AuthContext';
 import { rpc } from '../lib/supabase';
 import { importLibrary, tracksFromCsv } from '../lib/importers';
+import { pendingInvite } from '../lib/invite';
 import Wave from '../components/Wave';
 import { Logo, Screen, ease, spring } from '../components/ui';
 
@@ -64,7 +65,8 @@ export default function ImportMusic({ firstTime = false }) {
     try {
       await rpc('replace_library', { p_source: source, p_artists: library.artists, p_tracks: library.tracks });
       await refreshProfile();
-      navigate('/');
+      const invite = pendingInvite();
+      navigate(invite ? `/s/${invite}` : '/');
     } catch (err) {
       setError(err.message);
       setStep('review');

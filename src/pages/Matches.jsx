@@ -3,6 +3,7 @@ import { Link, useNavigate } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { rpc } from '../lib/supabase';
 import SongPreview from '../components/SongPreview';
+import PushCard from '../components/PushCard';
 import { BlockSheet } from './Soulmates';
 import { Icon, Initial, LoadError, Screen, Spinner, ease } from '../components/ui';
 
@@ -52,6 +53,7 @@ export default function Matches() {
   return (
     <Screen>
       <h1 className="title">Matches</h1>
+      <PushCard />
       {error && <p className="error">{error}</p>}
 
       {!matches.length && (
