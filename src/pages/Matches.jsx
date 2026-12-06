@@ -4,7 +4,7 @@ import { motion } from 'framer-motion';
 import { rpc } from '../lib/supabase';
 import SongPreview from '../components/SongPreview';
 import { BlockSheet } from './Soulmates';
-import { Icon, Initial, Screen, Spinner, ease } from '../components/ui';
+import { Icon, Initial, LoadError, Screen, Spinner, ease } from '../components/ui';
 
 function gameStatus(g) {
   if (!g.my_finished) return { text: 'Te toca', hot: true };
@@ -46,6 +46,7 @@ export default function Matches() {
     }
   }
 
+  if (error && !matches) return <Screen><LoadError message={error} onRetry={() => { setError(''); load(); }} /></Screen>;
   if (!matches) return <Screen><Spinner /></Screen>;
 
   return (

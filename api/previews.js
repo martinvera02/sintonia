@@ -2,9 +2,13 @@
 // Las URLs de preview de Deezer caducan, así que se piden frescas justo antes de jugar.
 // Devuelve { previews: { "123": "https://...mp3", "456": null } }
 
-import { deezerGet, mapLimit } from './_lib.js';
+import { deezerGet, mapLimit, rateLimit } from './_lib.js';
 
 export default async function handler(req, res) {
+  if (!rateLimit(req, { max: 120, windowMs: 10 * 60 * 1000 }).ok) {
+    return res.status(429).json({ error: 'Demasiadas peticiones. Espera un momento.', previews: {} });
+  }
+
   const ids = String(req.query.ids || '')
     .split(',')
     .map((s) => s.trim())

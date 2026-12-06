@@ -4,7 +4,7 @@
 //       { source: 'csv', tracks: [{ title, artists: [...] }] }
 // Devuelve { artists: [{key,name,weight}], tracks: [{key,title,artist,deezer_id,cover}] }
 
-import { LASTFM, deezerGet, buildLibrary, resolveMissing } from './_lib.js';
+import { LASTFM, deezerGet, buildLibrary, resolveMissing, fetchWithTimeout, rateLimit } from './_lib.js';
 
 async function deezerPlaylistId(input) {
   let url = String(input || '').trim();
@@ -15,7 +15,7 @@ async function deezerPlaylistId(input) {
 
   // Enlaces cortos (link.deezer.com / deezer.page.link): seguir la redirección
   if (/^https?:\/\/(link\.deezer\.com|deezer\.page\.link)\//.test(url)) {
-    const res = await fetch(url, { redirect: 'follow' });
+    const res = await fetchWithTimeout(url, { redirect: 'follow' });
     m = res.url.match(/playlist\/(\d+)/);
     if (m) return m[1];
     const html = await res.text();
@@ -48,9 +48,10 @@ async function importDeezer(value) {
 
 async function lastfm(method, params) {
   const key = process.env.LASTFM_API_KEY;
-  if (!key) throw new Error('Falta LASTFM_API_KEY en el servidor');
+  if (!key) throw new Error('La importación desde Last.fm no está disponible todavía. Usa Spotify (CSV) o Deezer.');
   const qs = new URLSearchParams({ method, api_key: key, format: 'json', ...params });
-  const res = await fetch(`${LASTFM}?${qs}`);
+  const res = await fetchWithTimeout(`${LASTFM}?${qs}`);
+  if (res.status >= 500) throw new Error('Last.fm no responde ahora mismo. Prueba con Spotify (CSV) o Deezer.');
   const json = await res.json();
   if (json.error) {
     if (json.error === 6) throw new Error('Ese usuario de Last.fm no existe.');
@@ -104,8 +105,18 @@ async function importCsv(rows) {
 
 export default async function handler(req, res) {
   if (req.method !== 'POST') return res.status(405).json({ error: 'Método no permitido' });
+
+  const limit = rateLimit(req, { max: 10, windowMs: 10 * 60 * 1000 });
+  if (!limit.ok) {
+    return res.status(429).json({ error: `Has importado muchas veces seguidas. Vuelve a probar en ${limit.retryIn} min.` });
+  }
+
   try {
-    const { source, value, tracks } = req.body || {};
+    const body = typeof req.body === 'string' ? JSON.parse(req.body || '{}') : (req.body || {});
+    const { source, value, tracks } = body;
+    if (Array.isArray(tracks) && tracks.length > 2000) {
+      return res.status(413).json({ error: 'El archivo es demasiado grande. Usa una playlist de menos de 2.000 canciones.' });
+    }
     let lib;
     if (source === 'deezer') lib = await importDeezer(value);
     else if (source === 'lastfm') lib = await importLastfm(value);

@@ -192,6 +192,15 @@ begin
   if not (v_looking <@ array['hombre', 'mujer', 'no_binario']) then
     raise exception 'Preferencia no válida';
   end if;
+  if char_length(trim(coalesce(p_display_name, ''))) not between 2 and 30 then
+    raise exception 'El nombre debe tener entre 2 y 30 caracteres';
+  end if;
+  if not exists (select 1 from provinces where name = p_province) then
+    raise exception 'Provincia no válida';
+  end if;
+  if v_ig !~ '^[a-z0-9._]{1,30}$' then
+    raise exception 'Ese usuario de Instagram no es válido';
+  end if;
 
   insert into profiles (id, display_name, birthdate, province, mode, gender, looking_for, bio)
   values (v_uid, trim(p_display_name), p_birthdate, p_province, p_mode, p_gender, v_looking, nullif(trim(p_bio), ''))
@@ -556,6 +565,22 @@ language sql stable security definer set search_path = public as $$
   order by g.created_at desc
   limit 50;
 $$;
+
+-- Eliminar la propia cuenta (derecho de supresión, RGPD).
+-- Borra el usuario de auth.users y, en cascada, perfil, música, likes,
+-- bloqueos, denuncias hechas y partidas.
+create or replace function public.delete_my_account()
+returns void
+language plpgsql security definer set search_path = public, auth as $$
+declare
+  v_uid uuid := auth.uid();
+begin
+  if v_uid is null then raise exception 'No has iniciado sesión'; end if;
+  delete from auth.users where id = v_uid;
+end $$;
+
+revoke execute on function public.delete_my_account() from public, anon;
+grant execute on function public.delete_my_account() to authenticated;
 
 -- Permisos: solo usuarios autenticados ejecutan las funciones
 revoke execute on function public.save_profile(text, date, text, text, text, text[], text, text) from public, anon;

@@ -19,7 +19,10 @@ export default function LikeSheet({ target, onClose, onSent }) {
     if (!target) return;
     setQuery(''); setSongKey(null); setMessage(''); setError('');
     supabase.from('user_tracks').select('track_key,title,artist_name').order('title').limit(500)
-      .then(({ data }) => setTracks(data ?? []));
+      .then(({ data, error }) => {
+        if (error) setError('No hemos podido cargar tus canciones. Puedes enviar el like sin canción.');
+        setTracks(data ?? []);
+      });
   }, [target]);
 
   const filtered = useMemo(() => {

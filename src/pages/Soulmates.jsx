@@ -6,7 +6,7 @@ import { rpc } from '../lib/supabase';
 import { RELATION_LABEL } from '../lib/constants';
 import Wave from '../components/Wave';
 import LikeSheet from '../components/LikeModal';
-import { CountUp, Icon, Screen, Sheet, Spinner, ease } from '../components/ui';
+import { CountUp, Icon, LoadError, Screen, Sheet, Spinner, ease } from '../components/ui';
 
 function sharedText(shared) {
   if (!shared?.length) return '';
@@ -44,7 +44,7 @@ export default function Soulmates() {
 
   const markLiked = (id) => setList((l) => l.map((x) => (x.user_id === id ? { ...x, i_liked: true } : x)));
 
-  if (error) return <Screen><p className="error">{error}</p></Screen>;
+  if (error && !list) return <Screen><LoadError message={error} onRetry={() => { setError(''); load(); }} /></Screen>;
   if (!list) return <Screen><Spinner label="Midiendo sintonías" /></Screen>;
 
   if (!list.length) {

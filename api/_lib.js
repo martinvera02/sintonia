@@ -16,12 +16,53 @@ export function normalize(s = '') {
     .trim();
 }
 
-export async function deezerGet(path) {
-  const res = await fetch(DEEZER + path);
-  if (!res.ok) throw new Error(`Deezer respondió ${res.status}`);
-  const json = await res.json();
-  if (json.error) throw new Error(json.error.message || 'Error de Deezer');
-  return json;
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+
+// fetch con tiempo máximo: un proveedor lento no debe colgar la función entera
+export async function fetchWithTimeout(url, opts = {}, ms = 8000) {
+  const controller = new AbortController();
+  const t = setTimeout(() => controller.abort(), ms);
+  try {
+    return await fetch(url, { ...opts, signal: controller.signal });
+  } catch (err) {
+    if (err.name === 'AbortError') throw new Error('El servicio de música tarda demasiado en responder. Prueba en un momento.');
+    throw err;
+  } finally {
+    clearTimeout(t);
+  }
+}
+
+// Deezer: reintenta ante límite de cuota (código 4) o errores 5xx
+export async function deezerGet(path, retries = 2) {
+  for (let attempt = 0; ; attempt++) {
+    const res = await fetchWithTimeout(DEEZER + path);
+    if (res.status >= 500 && attempt < retries) { await sleep(800 * (attempt + 1)); continue; }
+    if (!res.ok) throw new Error(`Deezer no responde ahora mismo (${res.status}). Prueba en un momento.`);
+    const json = await res.json();
+    if (json.error) {
+      if (json.error.code === 4 && attempt < retries) { await sleep(1200 * (attempt + 1)); continue; }
+      if (json.error.code === 800) throw new Error('No encontramos esa playlist. ¿Es pública?');
+      throw new Error(json.error.message || 'Error de Deezer');
+    }
+    return json;
+  }
+}
+
+// Límite de peticiones por IP (en memoria: aproximado, por instancia de la función).
+// Suficiente para frenar abusos simples; para algo serio, usar Upstash/Redis.
+const buckets = new Map();
+export function rateLimit(req, { max = 10, windowMs = 10 * 60 * 1000 } = {}) {
+  const ip = String(req.headers['x-forwarded-for'] || req.socket?.remoteAddress || 'anon').split(',')[0].trim();
+  const now = Date.now();
+  const hits = (buckets.get(ip) || []).filter((t) => now - t < windowMs);
+  if (hits.length >= max) {
+    const retryIn = Math.ceil((windowMs - (now - hits[0])) / 60000);
+    return { ok: false, retryIn };
+  }
+  hits.push(now);
+  buckets.set(ip, hits);
+  if (buckets.size > 5000) buckets.clear();
+  return { ok: true };
 }
 
 // Ejecuta fn sobre items con concurrencia limitada (Deezer: ~50 peticiones / 5 s)

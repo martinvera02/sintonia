@@ -4,6 +4,7 @@ import { AnimatePresence, motion } from 'framer-motion';
 import { useAuth } from '../context/AuthContext';
 import { supabase } from '../lib/supabase';
 import ProfileForm from '../components/ProfileForm';
+import AccountSettings from '../components/AccountSettings';
 import { Initial, Screen, ease } from '../components/ui';
 
 const SOURCE_LABEL = { lastfm: 'Last.fm', deezer: 'Deezer', csv: 'un CSV' };
@@ -12,7 +13,8 @@ export default function Profile() {
   const { profile, refreshProfile, signOut } = useAuth();
   const [instagram, setInstagram] = useState(null);
   const [artists, setArtists] = useState([]);
-  const [saved, setSaved] = useState(false);
+  const [toast, setToast] = useState('');
+  const showToast = (msg) => { setToast(msg); setTimeout(() => setToast(''), 2200); };
 
   useEffect(() => {
     supabase.from('private_contacts').select('instagram').maybeSingle()
@@ -62,21 +64,22 @@ export default function Profile() {
             submitLabel="Guardar cambios"
             onSaved={async () => {
               await refreshProfile();
-              setSaved(true);
-              setTimeout(() => setSaved(false), 2200);
+              showToast('Cambios guardados');
             }}
           />
         )}
       </section>
 
+      <AccountSettings onToast={showToast} />
+
       <button className="btn text" onClick={signOut}>Cerrar sesión</button>
 
       <AnimatePresence>
-        {saved && (
+        {toast && (
           <motion.div className="toast" role="status"
             initial={{ y: 40, opacity: 0 }} animate={{ y: 0, opacity: 1 }} exit={{ y: 40, opacity: 0 }}
             transition={{ type: 'spring', stiffness: 400, damping: 30 }}>
-            Cambios guardados
+            {toast}
           </motion.div>
         )}
       </AnimatePresence>

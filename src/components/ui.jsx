@@ -109,3 +109,17 @@ export function Icon({ name, size = 22 }) {
     </svg>
   );
 }
+
+// Estado de error con reintento, para pantallas que cargan datos
+export function LoadError({ message, onRetry }) {
+  return (
+    <div className="load-error" role="alert">
+      <svg viewBox="0 0 120 40" aria-hidden="true">
+        <path d="M2 20c8-14 12-14 20 0s12 14 20 0" fill="none" strokeWidth="4" strokeLinecap="round" />
+        <path d="M78 20c8-14 12-14 20 0s12 14 20 0" fill="none" strokeWidth="4" strokeLinecap="round" />
+      </svg>
+      <p>{message}</p>
+      {onRetry && <button className="btn primary" onClick={onRetry}>Reintentar</button>}
+    </div>
+  );
+}

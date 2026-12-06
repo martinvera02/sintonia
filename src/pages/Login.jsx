@@ -1,27 +1,152 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
 import { supabase } from '../lib/supabase';
+import { humanError } from '../lib/errors';
 import Wave from '../components/Wave';
-import { CountUp, Logo, ease } from '../components/ui';
+import PasswordField, { MIN_PASSWORD, passwordScore } from '../components/PasswordField';
+import { CountUp, Logo, ease, spring } from '../components/ui';
+
+// Modos del panel:
+// signin  → email + contraseña
+// signup  → crear cuenta
+// magic   → entrar sin contraseña (enlace mágico)
+// reset   → pedir enlace para cambiar la contraseña
+// sent    → "revisa tu correo" (con el motivo en `sentKind`)
+const TABS = [
+  { id: 'signin', label: 'Entrar' },
+  { id: 'signup', label: 'Crear cuenta' },
+];
+
+const SENT_COPY = {
+  signup: { title: 'Confirma tu email', body: 'Te hemos enviado un enlace para activar tu cuenta. Ábrelo y entrarás directamente.' },
+  magic: { title: 'Mira tu correo', body: 'Te hemos enviado un enlace para entrar. Ábrelo en este dispositivo.' },
+  reset: { title: 'Mira tu correo', body: 'Si existe una cuenta con ese email, te llegará un enlace para elegir una contraseña nueva.' },
+};
 
 export default function Login() {
+  const [mode, setMode] = useState('signin');
+  const [sentKind, setSentKind] = useState(null);
   const [email, setEmail] = useState('');
-  const [sent, setSent] = useState(false);
+  const [password, setPassword] = useState('');
+  const [confirm, setConfirm] = useState('');
+  const [accept, setAccept] = useState(false);
+  const [busy, setBusy] = useState(false);
   const [error, setError] = useState('');
-  const [loading, setLoading] = useState(false);
+  const [cooldown, setCooldown] = useState(0);
 
-  async function submit(e) {
-    e.preventDefault();
-    setLoading(true);
+  // Error que venía en la URL (enlace caducado)
+  useEffect(() => {
+    const e = sessionStorage.getItem('sintonia:auth-error');
+    if (e) {
+      setError(e);
+      sessionStorage.removeItem('sintonia:auth-error');
+    }
+  }, []);
+
+  // Cuenta atrás para no poder reenviar correos en bucle
+  useEffect(() => {
+    if (cooldown <= 0) return undefined;
+    const t = setTimeout(() => setCooldown((c) => c - 1), 1000);
+    return () => clearTimeout(t);
+  }, [cooldown]);
+
+  const go = (m) => { setMode(m); setError(''); };
+  const redirect = window.location.origin;
+
+  async function run(fn) {
+    setBusy(true);
     setError('');
-    const { error } = await supabase.auth.signInWithOtp({
-      email,
-      options: { emailRedirectTo: window.location.origin },
-    });
-    setLoading(false);
-    if (error) setError(error.message);
-    else setSent(true);
+    try {
+      await fn();
+    } catch (err) {
+      setError(humanError(err));
+    } finally {
+      setBusy(false);
+    }
   }
+
+  const signIn = (e) => {
+    e.preventDefault();
+    run(async () => {
+      const { error } = await supabase.auth.signInWithPassword({ email: email.trim(), password });
+      if (error) throw error;
+      // AuthContext recoge la sesión y App cambia de pantalla
+    });
+  };
+
+  const signUp = (e) => {
+    e.preventDefault();
+    if (password.length < MIN_PASSWORD) return setError(`La contraseña debe tener al menos ${MIN_PASSWORD} caracteres.`);
+    if (passwordScore(password) < 2) return setError('Esa contraseña es floja. Hazla más larga o mezcla números y símbolos.');
+    if (password !== confirm) return setError('Las contraseñas no coinciden.');
+    if (!accept) return setError('Tienes que confirmar que eres mayor de 18 años.');
+    run(async () => {
+      const { data, error } = await supabase.auth.signUp({
+        email: email.trim(),
+        password,
+        options: { emailRedirectTo: redirect },
+      });
+      if (error) throw error;
+      // Supabase no avisa si el email ya existe (para no filtrar cuentas): devuelve un usuario sin identidades
+      if (data.user && data.user.identities?.length === 0) {
+        throw new Error('User already registered');
+      }
+      if (!data.session) {
+        setSentKind('signup');
+        setCooldown(60);
+        setMode('sent');
+      }
+    });
+  };
+
+  const sendMagic = (e) => {
+    e?.preventDefault();
+    run(async () => {
+      const { error } = await supabase.auth.signInWithOtp({
+        email: email.trim(),
+        options: { emailRedirectTo: redirect, shouldCreateUser: false },
+      });
+      if (error) {
+        if (/signups not allowed|not found|otp_disabled/i.test(error.message)) {
+          throw new Error('No hay ninguna cuenta con ese email. Crea una primero.');
+        }
+        throw error;
+      }
+      setSentKind('magic');
+      setCooldown(60);
+      setMode('sent');
+    });
+  };
+
+  const sendReset = (e) => {
+    e?.preventDefault();
+    run(async () => {
+      const { error } = await supabase.auth.resetPasswordForEmail(email.trim(), { redirectTo: redirect });
+      if (error) throw error;
+      setSentKind('reset');
+      setCooldown(60);
+      setMode('sent');
+    });
+  };
+
+  const resend = () => {
+    if (sentKind === 'signup') {
+      run(async () => {
+        const { error } = await supabase.auth.resend({ type: 'signup', email: email.trim(), options: { emailRedirectTo: redirect } });
+        if (error) throw error;
+        setCooldown(60);
+      });
+    } else if (sentKind === 'magic') sendMagic();
+    else sendReset();
+  };
+
+  const emailField = (
+    <label className="field">
+      <span>Email</span>
+      <input type="email" value={email} onChange={(e) => setEmail(e.target.value)}
+        required placeholder="nombre@correo.com" autoComplete="email" inputMode="email" />
+    </label>
+  );
 
   return (
     <div className="landing">
@@ -30,49 +155,98 @@ export default function Login() {
       </div>
 
       <section className="landing-hero">
-        <motion.h1
-          initial={{ opacity: 0, y: 24 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8, ease }}>
+        <motion.h1 initial={{ opacity: 0, y: 24 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8, ease }}>
           Alguien en tu provincia escucha lo mismo que tú.
         </motion.h1>
 
         <div className="landing-wave">
           <Wave score={94} settle delay={0.3} mine="#FFFFFF" amp={34} stroke={6} />
-          <motion.div className="landing-score"
-            initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.5, duration: 0.6 }}>
+          <motion.div className="landing-score" initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.5, duration: 0.6 }}>
             <CountUp value={94} delay={0.3} duration={1.8} suffix="%" />
           </motion.div>
         </div>
 
-        <motion.p className="landing-sub"
-          initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 1.2, duration: 0.6 }}>
+        <motion.p className="landing-sub" initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.9, duration: 0.6 }}>
           Sube tu música, mide tu sintonía con la gente de cerca y, si os apetece a los dos, os pasáis el Instagram.
         </motion.p>
       </section>
 
-      <motion.section className="landing-panel"
-        initial={{ y: 60, opacity: 0 }} animate={{ y: 0, opacity: 1 }} transition={{ delay: 1.4, duration: 0.7, ease }}>
-        <AnimatePresence mode="wait">
-          {sent ? (
-            <motion.div key="sent" className="sent"
-              initial={{ opacity: 0, scale: 0.96 }} animate={{ opacity: 1, scale: 1 }} transition={{ duration: 0.35, ease }}>
-              <h2>Mira tu correo</h2>
-              <p>Te hemos enviado un enlace a <strong>{email}</strong>. Ábrelo en este dispositivo para entrar.</p>
-              <button className="btn text" onClick={() => setSent(false)}>Usar otro email</button>
-            </motion.div>
-          ) : (
-            <motion.form key="form" className="form" onSubmit={submit} exit={{ opacity: 0 }}>
-              <label className="field">
-                <span>Tu email</span>
-                <input type="email" value={email} onChange={(e) => setEmail(e.target.value)}
-                  required placeholder="nombre@correo.com" autoComplete="email" />
-              </label>
-              {error && <p className="error">{error}</p>}
-              <button className="btn primary big" disabled={loading}>
-                {loading ? 'Enviando enlace…' : 'Entrar con enlace mágico'}
+      <motion.section className="landing-panel" layout
+        initial={{ y: 60, opacity: 0 }} animate={{ y: 0, opacity: 1 }} transition={{ delay: 0.6, duration: 0.7, ease }}>
+
+        {(mode === 'signin' || mode === 'signup') && (
+          <div className="segmented" role="tablist" aria-label="Acceso">
+            {TABS.map((t) => (
+              <button type="button" role="tab" key={t.id} aria-selected={mode === t.id}
+                className={mode === t.id ? 'on' : ''} onClick={() => go(t.id)}>
+                {mode === t.id && <motion.span layoutId="seg-auth" className="seg-pill" transition={spring} />}
+                <span className="seg-text">{t.label}</span>
               </button>
-              <p className="fine">Solo para mayores de 18 años. Sin contraseñas.</p>
-            </motion.form>
-          )}
+            ))}
+          </div>
+        )}
+
+        <AnimatePresence mode="wait" initial={false}>
+          <motion.div key={mode} initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: -8 }}
+            transition={{ duration: 0.22, ease }}>
+
+            {mode === 'signin' && (
+              <form className="form auth-form" onSubmit={signIn}>
+                {emailField}
+                <PasswordField value={password} onChange={setPassword} />
+                {error && <p className="error" role="alert">{error}</p>}
+                <button className="btn primary big" disabled={busy}>{busy ? 'Entrando…' : 'Entrar'}</button>
+                <div className="auth-links">
+                  <button type="button" className="btn text" onClick={() => go('reset')}>He olvidado mi contraseña</button>
+                  <button type="button" className="btn text" onClick={() => go('magic')}>Entrar sin contraseña</button>
+                </div>
+              </form>
+            )}
+
+            {mode === 'signup' && (
+              <form className="form auth-form" onSubmit={signUp}>
+                {emailField}
+                <PasswordField value={password} onChange={setPassword} meter autoComplete="new-password" />
+                <PasswordField label="Repite la contraseña" value={confirm} onChange={setConfirm} autoComplete="new-password" />
+                <label className="check">
+                  <input type="checkbox" checked={accept} onChange={(e) => setAccept(e.target.checked)} />
+                  <span>Tengo 18 años o más.</span>
+                </label>
+                {error && <p className="error" role="alert">{error}</p>}
+                <button className="btn primary big" disabled={busy}>{busy ? 'Creando cuenta…' : 'Crear cuenta'}</button>
+              </form>
+            )}
+
+            {(mode === 'magic' || mode === 'reset') && (
+              <form className="form auth-form" onSubmit={mode === 'magic' ? sendMagic : sendReset}>
+                <div>
+                  <h2 className="panel-title">{mode === 'magic' ? 'Entrar sin contraseña' : 'Recupera tu contraseña'}</h2>
+                  <p className="fine">
+                    {mode === 'magic'
+                      ? 'Te enviamos un enlace al correo y entras con un toque.'
+                      : 'Te enviamos un enlace para elegir una contraseña nueva.'}
+                  </p>
+                </div>
+                {emailField}
+                {error && <p className="error" role="alert">{error}</p>}
+                <button className="btn primary big" disabled={busy}>{busy ? 'Enviando…' : 'Enviar enlace'}</button>
+                <button type="button" className="btn text" onClick={() => go('signin')}>Volver</button>
+              </form>
+            )}
+
+            {mode === 'sent' && (
+              <div className="sent">
+                <h2 className="panel-title">{SENT_COPY[sentKind].title}</h2>
+                <p>{SENT_COPY[sentKind].body}</p>
+                <p className="fine">Enviado a <strong>{email}</strong>. Si no lo ves en unos minutos, mira en spam.</p>
+                {error && <p className="error" role="alert">{error}</p>}
+                <button className="btn ghost full" onClick={resend} disabled={busy || cooldown > 0}>
+                  {cooldown > 0 ? `Reenviar en ${cooldown} s` : 'Reenviar correo'}
+                </button>
+                <button className="btn text" onClick={() => go('signin')}>Volver a entrar</button>
+              </div>
+            )}
+          </motion.div>
         </AnimatePresence>
       </motion.section>
     </div>

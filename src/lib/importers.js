@@ -1,22 +1,45 @@
 // Llamadas a la API serverless + parser de CSV (Exportify, TuneMyMusic, etc.)
 
-export async function importLibrary(payload) {
-  const res = await fetch('/api/import', {
+import { humanError } from './errors';
+
+async function requestJson(url, opts = {}, ms = 70000) {
+  const controller = new AbortController();
+  const t = setTimeout(() => controller.abort(), ms);
+  let res;
+  try {
+    res = await fetch(url, { ...opts, signal: controller.signal });
+  } catch (err) {
+    throw new Error(humanError(err));
+  } finally {
+    clearTimeout(t);
+  }
+  const json = await res.json().catch(() => null);
+  if (!json) {
+    throw new Error(res.status === 504
+      ? 'El análisis ha tardado demasiado. Prueba con una playlist más pequeña.'
+      : 'El servidor ha devuelto una respuesta inesperada. Vuelve a intentarlo.');
+  }
+  if (!res.ok) throw new Error(json.error || 'Algo ha fallado al importar.');
+  return json;
+}
+
+export function importLibrary(payload) {
+  return requestJson('/api/import', {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify(payload),
   });
-  const json = await res.json().catch(() => ({}));
-  if (!res.ok) throw new Error(json.error || 'Error al importar');
-  return json;
 }
 
 export async function getPreviews(ids) {
   const clean = [...new Set(ids.filter(Boolean))];
   if (!clean.length) return {};
-  const res = await fetch(`/api/previews?ids=${clean.join(',')}`);
-  const json = await res.json().catch(() => ({}));
-  return json.previews || {};
+  try {
+    const json = await requestJson(`/api/previews?ids=${clean.join(',')}`, {}, 20000);
+    return json.previews || {};
+  } catch {
+    return {}; // sin audio el juego sigue funcionando
+  }
 }
 
 function detectDelimiter(firstLine) {
