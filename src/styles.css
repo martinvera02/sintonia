@@ -461,3 +461,7 @@ textarea { resize: none; line-height: 1.45; }
 .admin-link { display: flex; flex-direction: column; gap: 0.15rem; margin-top: 2rem; padding: 1rem 1.1rem; border-radius: var(--r-m); background: var(--ink); color: var(--white); text-decoration: none; }
 .admin-link strong { color: var(--senal); font-family: var(--display); font-weight: 700; }
 .admin-link span { font-size: 0.88rem; color: rgba(255, 255, 255, 0.8); }
+.demo-bar { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 0.9rem 1rem; margin-bottom: 0.9rem; border-radius: var(--r-m); background: var(--senal); }
+.demo-bar div { display: flex; flex-direction: column; }
+.demo-bar span { font-size: 0.85rem; line-height: 1.35; }
+.demo-bar .btn { flex-shrink: 0; background: var(--white); }

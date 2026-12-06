@@ -1,0 +1,4774 @@
+{
+ "AC/DC": {
+  "name": "AC/DC",
+  "fans": 9993477,
+  "tracks": [
+   {
+    "id": 92720102,
+    "title": "Thunderstruck",
+    "artist": "AC/DC",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e715766b21a8db6076f6a9a89e25cf82/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 92719900,
+    "title": "Highway to Hell",
+    "artist": "AC/DC",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/de48d988a82fc401f4b9bafc2639f7d0/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 92720046,
+    "title": "Back In Black",
+    "artist": "AC/DC",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/41041b14873956eff0459c8ea2c296a8/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 92720048,
+    "title": "You Shook Me All Night Long",
+    "artist": "AC/DC",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/41041b14873956eff0459c8ea2c296a8/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 92720006,
+    "title": "T.N.T.",
+    "artist": "AC/DC",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/ba5eaf2f3a49768164d0728b7ba64372/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 92720036,
+    "title": "Hells Bells",
+    "artist": "AC/DC",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/41041b14873956eff0459c8ea2c296a8/250x250-000000-80-0-0.jpg",
+    "preview": true
+   }
+  ]
+ },
+ "Aitana": {
+  "name": "Aitana",
+  "fans": 350039,
+  "tracks": [
+   {
+    "id": 3380325281,
+    "title": "SUPERESTRELLA",
+    "artist": "Aitana",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/bb555088d6be0371389c9f18d6e25f64/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 3380325271,
+    "title": "CONEXIÓN PSÍQUICA",
+    "artist": "Aitana",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/bb555088d6be0371389c9f18d6e25f64/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 3345503111,
+    "title": "6 DE FEBRERO",
+    "artist": "Aitana",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/419f8dcc1985f5efe0217648cfe86c4f/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 661573222,
+    "title": "Presiento",
+    "artist": "Aitana",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/46a628022c13ddfc3b193e5d4d27cd75/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 1566795482,
+    "title": "Formentera",
+    "artist": "Aitana",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/0f097c4668d2644f25ed1af6ebd972cf/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 593589572,
+    "title": "Vas A Quedarte",
+    "artist": "Aitana",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9c2350c72c4f13b39ef0bd1bd97fadb3/250x250-000000-80-0-0.jpg",
+    "preview": true
+   }
+  ]
+ },
+ "Alcalá Norte": {
+  "name": "Alcalá Norte",
+  "fans": 1084,
+  "tracks": [
+   {
+    "id": 3263127351,
+    "title": "La Sangre del Pobre",
+    "artist": "Alcalá Norte",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/fdc1affd452da57ef58359d16571c186/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 3263127441,
+    "title": "Langemarck",
+    "artist": "Alcalá Norte",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/fdc1affd452da57ef58359d16571c186/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 4296345562,
+    "title": "El Endemoniao",
+    "artist": "Alcalá Norte",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b06d76b402001a685da8a0d6f19987d6/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 4296345582,
+    "title": "Claudia",
+    "artist": "Alcalá Norte",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b06d76b402001a685da8a0d6f19987d6/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 4296345522,
+    "title": "En Valmy",
+    "artist": "Alcalá Norte",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b06d76b402001a685da8a0d6f19987d6/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 3263127401,
+    "title": "La Vida Cañón",
+    "artist": "Alcalá Norte",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/fdc1affd452da57ef58359d16571c186/250x250-000000-80-0-0.jpg",
+    "preview": true
+   }
+  ]
+ },
+ "Anri": {
+  "name": "Anri",
+  "fans": 17792,
+  "tracks": [
+   {
+    "id": 951927482,
+    "title": "Remember Summer Days",
+    "artist": "Anri",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b86d778a2614f8b253d26e49abc14c09/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 951927432,
+    "title": "Kanashimi ga Tomaranai I CAN'T STOP THE LONELINESS",
+    "artist": "Anri",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b86d778a2614f8b253d26e49abc14c09/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 951927392,
+    "title": "WINDY SUMMER",
+    "artist": "Anri",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b86d778a2614f8b253d26e49abc14c09/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 952130362,
+    "title": "Last Summer Whisper",
+    "artist": "Anri",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/224ad7d147500ce03844f916edd86d65/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 951927442,
+    "title": "SHYNESS BOY",
+    "artist": "Anri",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b86d778a2614f8b253d26e49abc14c09/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 951927382,
+    "title": "CAT'S EYE",
+    "artist": "Anri",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b86d778a2614f8b253d26e49abc14c09/250x250-000000-80-0-0.jpg",
+    "preview": true
+   }
+  ]
+ },
+ "Arctic Monkeys": {
+  "name": "Arctic Monkeys",
+  "fans": 4995347,
+  "tracks": [
+   {
+    "id": 70322130,
+    "title": "Do I Wanna Know?",
+    "artist": "Arctic Monkeys",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/64e54e307bd5e2bdb27ffeb662fd910d/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 14633829,
+    "title": "505",
+    "artist": "Arctic Monkeys",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6e6ed4cec42a05829e8f7d10d7ef59f3/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 70322139,
+    "title": "Why'd You Only Call Me When You're High?",
+    "artist": "Arctic Monkeys",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/64e54e307bd5e2bdb27ffeb662fd910d/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 70322142,
+    "title": "I Wanna Be Yours",
+    "artist": "Arctic Monkeys",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/64e54e307bd5e2bdb27ffeb662fd910d/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 70322132,
+    "title": "R U Mine?",
+    "artist": "Arctic Monkeys",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/64e54e307bd5e2bdb27ffeb662fd910d/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 70322136,
+    "title": "No. 1 Party Anthem",
+    "artist": "Arctic Monkeys",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/64e54e307bd5e2bdb27ffeb662fd910d/250x250-000000-80-0-0.jpg",
+    "preview": true
+   }
+  ]
+ },
+ "Bad Bunny": {
+  "name": "Bad Bunny",
+  "fans": 8111232,
+  "tracks": [
+   {
+    "id": 3171002981,
+    "title": "NUEVAYoL",
+    "artist": "Bad Bunny",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d98eaccfbb945bdf68241d6de7fe6a49/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 3171003131,
+    "title": "DtMF",
+    "artist": "Bad Bunny",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d98eaccfbb945bdf68241d6de7fe6a49/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 3171003121,
+    "title": "EoO",
+    "artist": "Bad Bunny",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d98eaccfbb945bdf68241d6de7fe6a49/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 3171003001,
+    "title": "BAILE INoLVIDABLE",
+    "artist": "Bad Bunny",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d98eaccfbb945bdf68241d6de7fe6a49/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 1741494317,
+    "title": "Tití Me Preguntó",
+    "artist": "Bad Bunny",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b29d1070377b784384c2456093f96a66/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 482986842,
+    "title": "I Like It",
+    "artist": "Bad Bunny",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9617334140532d2a13584042f38e67fa/250x250-000000-80-0-0.jpg",
+    "preview": true
+   }
+  ]
+ },
+ "Bad Gyal": {
+  "name": "Bad Gyal",
+  "fans": 107832,
+  "tracks": [
+   {
+    "id": 2328294525,
+    "title": "Chulo pt.2",
+    "artist": "Bad Gyal",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/db2b6fc6107c6735b6fff0394340898f/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 3829058471,
+    "title": "Choque",
+    "artist": "Bad Gyal",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/077fa0abb5ed6919e9f64efbd344b14a/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 3247664311,
+    "title": "Fiebre",
+    "artist": "Bad Gyal",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/83cac108bd722f3c6122fc1cec78cb9e/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 4286101352,
+    "title": "DE DIOR XL",
+    "artist": "Bad Gyal",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/30a6bd3549f923ae529321b18a41d149/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 2742844861,
+    "title": "Guay",
+    "artist": "Bad Gyal",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f3908190286a94db0e5a9005fe65318d/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 4037163691,
+    "title": "Se Le Ve",
+    "artist": "Bad Gyal",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e9a4baa4f0ae592e3edcd2f2a46704d3/250x250-000000-80-0-0.jpg",
+    "preview": true
+   }
+  ]
+ },
+ "Beach House": {
+  "name": "Beach House",
+  "fans": 301551,
+  "tracks": [
+   {
+    "id": 1137148802,
+    "title": "Space Song",
+    "artist": "Beach House",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/334c11ed5de4d2875b155240b1ac6e84/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 1137161782,
+    "title": "Silver Soul",
+    "artist": "Beach House",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c1b02cb3f26e24dbcef75879a33fe7e2/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 373082541,
+    "title": "Master of None",
+    "artist": "Beach House",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/0bdf4e3d9e4a66e92bbe861e23a770f9/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 1137134482,
+    "title": "Lemon Glow",
+    "artist": "Beach House",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/40aeb17767787400c2a7b74d8dd74c79/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 1137148842,
+    "title": "Wildflower",
+    "artist": "Beach House",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/334c11ed5de4d2875b155240b1ac6e84/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 1137090282,
+    "title": "Myth",
+    "artist": "Beach House",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/05b389715b8e1e9a0dfa98b8f0636408/250x250-000000-80-0-0.jpg",
+    "preview": true
+   }
+  ]
+ },
+ "Bicep": {
+  "name": "Bicep",
+  "fans": 363755,
+  "tracks": [
+   {
+    "id": 373789461,
+    "title": "Glue",
+    "artist": "Bicep",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/73cdb54276bd7a485c9b7a88be77916c/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 4350662372,
+    "title": "Gas",
+    "artist": "Bicep",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/77958f7f7d41b634046f17e7141a284b/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 1923916517,
+    "title": "Water",
+    "artist": "Bicep",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c5824624e2fcf32ebdae503744a2b959/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 4244429311,
+    "title": "Air",
+    "artist": "Bicep",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a4561c03bbb633f6b87c3ffbf0b2c6a7/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 3348528771,
+    "title": "CHROMA 003 Bi83",
+    "artist": "Bicep",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/ca642ec5d25726aca159c79fd81c409c/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 2693255662,
+    "title": "CHROMA 002 L.A.V.A",
+    "artist": "Bicep",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/dad2b4e94702c8c3234d58e7180b92a2/250x250-000000-80-0-0.jpg",
+    "preview": true
+   }
+  ]
+ },
+ "Boy Pablo": {
+  "name": "boy pablo",
+  "fans": 47168,
+  "tracks": [
+   {
+    "id": 552658592,
+    "title": "Feeling Lonely",
+    "artist": "boy pablo",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c8639ca5572db30f371bae3b1836d7ec/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 944108352,
+    "title": "hey girl",
+    "artist": "boy pablo",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e9947e3773f790040f7b61b3e70db191/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 996945962,
+    "title": "honey",
+    "artist": "boy pablo",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/58a7cd6071fb90afbaad85b6a2447251/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 359407821,
+    "title": "Dance, Baby!",
+    "artist": "boy pablo",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/1772972272c15e3a5c091667cf94eba6/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 359407811,
+    "title": "Everytime",
+    "artist": "boy pablo",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/1772972272c15e3a5c091667cf94eba6/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 552658612,
+    "title": "Sick Feeling",
+    "artist": "boy pablo",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c8639ca5572db30f371bae3b1836d7ec/250x250-000000-80-0-0.jpg",
+    "preview": true
+   }
+  ]
+ },
+ "Camarón de la Isla": {
+  "name": "Camarón de la Isla",
+  "fans": 99915,
+  "tracks": [
+   {
+    "id": 3105191491,
+    "title": "Tangos - Me Saben A Caramelo",
+    "artist": "Camarón de la Isla",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a6a0e2f8edcd3d6bde4de0baa154c1b9/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 90270235,
+    "title": "Tres Luceros",
+    "artist": "Camarón de la Isla",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/5aae29522b64f462d590a2f44386581b/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 90270231,
+    "title": "Como El Agua",
+    "artist": "Camarón de la Isla",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/5aae29522b64f462d590a2f44386581b/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 2487187,
+    "title": "Soy Gitano",
+    "artist": "Camarón de la Isla",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/48c19988853410c7156c3f8d874650b2/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 2020118727,
+    "title": "Canastera",
+    "artist": "Camarón de la Isla",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/7ff419c9e0ec03566de716a2c9377a6c/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 1216197452,
+    "title": "La Leyenda Del Tiempo",
+    "artist": "Camarón de la Isla",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c050755e42286fb41bffeee3ce7857b4/250x250-000000-80-0-0.jpg",
+    "preview": true
+   }
+  ]
+ },
+ "Carolina Durante": {
+  "name": "Carolina Durante",
+  "fans": 5944,
+  "tracks": [
+   {
+    "id": 4411197301,
+    "title": "Al Cielo, Devil May Cry",
+    "artist": "Carolina Durante",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/5516fc3bb39f232cd5b5f13b15744a33/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 4411197311,
+    "title": "Cuesta Arriba Sin Frenos",
+    "artist": "Carolina Durante",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/5516fc3bb39f232cd5b5f13b15744a33/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 668937032,
+    "title": "El Perro De Tu Señorío",
+    "artist": "Carolina Durante",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/0446af82f197f48c93733f3e65607e62/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 4411197321,
+    "title": "Mi Manera De Vivir",
+    "artist": "Carolina Durante",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/5516fc3bb39f232cd5b5f13b15744a33/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 668937002,
+    "title": "Nuevas Formas De Hacer El Ridículo",
+    "artist": "Carolina Durante",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/0446af82f197f48c93733f3e65607e62/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 2876917142,
+    "title": "Yo pensaba que me había tocado Dios",
+    "artist": "Carolina Durante",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a075586d45d79e0ed3f59f079028dcab/250x250-000000-80-0-0.jpg",
+    "preview": true
+   }
+  ]
+ },
+ "Casiopea": {
+  "name": "Casiopea",
+  "fans": 18522,
+  "tracks": [
+   {
+    "id": 1101407732,
+    "title": "Time Limit",
+    "artist": "Casiopea",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a4e9447b86d34616a1ca76449b89c77e/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 1101407762,
+    "title": "Midnight Rendezvous",
+    "artist": "Casiopea",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a4e9447b86d34616a1ca76449b89c77e/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 1101407752,
+    "title": "Space Road",
+    "artist": "Casiopea",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a4e9447b86d34616a1ca76449b89c77e/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 1101407742,
+    "title": "Tears Of The Star",
+    "artist": "Casiopea",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a4e9447b86d34616a1ca76449b89c77e/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 1101407782,
+    "title": "Swallow",
+    "artist": "Casiopea",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a4e9447b86d34616a1ca76449b89c77e/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 1101407772,
+    "title": "Far Away",
+    "artist": "Casiopea",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a4e9447b86d34616a1ca76449b89c77e/250x250-000000-80-0-0.jpg",
+    "preview": true
+   }
+  ]
+ },
+ "Celia Cruz": {
+  "name": "Celia Cruz",
+  "fans": 309705,
+  "tracks": [
+   {
+    "id": 429989292,
+    "title": "La Vida Es Un Carnaval",
+    "artist": "Celia Cruz",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/916d3aa36acc0347100e37b3d65f24a4/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 4762499,
+    "title": "La Negra Tiene Tumbao",
+    "artist": "Celia Cruz",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/7b79d58b9a961b5ec0a4c27bb0cbd5c6/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 88877135,
+    "title": "Rie y Llora",
+    "artist": "Celia Cruz",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f74f8302fe0f90e26f5db757be35c242/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 4192895742,
+    "title": "Bamboléo",
+    "artist": "Celia Cruz",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/2bc93c0ea6db90269a6a97130bc2002b/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 686112882,
+    "title": "Quimbara",
+    "artist": "Celia Cruz",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/17bf0ee721669c18e8a545bb176d4367/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 429989312,
+    "title": "Azúcar Negra",
+    "artist": "Celia Cruz",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/916d3aa36acc0347100e37b3d65f24a4/250x250-000000-80-0-0.jpg",
+    "preview": true
+   }
+  ]
+ },
+ "Christopher Cross": {
+  "name": "Christopher Cross",
+  "fans": 175374,
+  "tracks": [
+   {
+    "id": 5093865,
+    "title": "Sailing",
+    "artist": "Christopher Cross",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e8100f2b1ee68ed1e3724b1369f4201c/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 3727364432,
+    "title": "Ride Like the Wind",
+    "artist": "Christopher Cross",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a74e80581a511153940a9803f433e681/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 3727364412,
+    "title": "Never Be the Same",
+    "artist": "Christopher Cross",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a74e80581a511153940a9803f433e681/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 3732959962,
+    "title": "All Right (2019 Remaster)",
+    "artist": "Christopher Cross",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/bad8c6e8c2f1dfc2353ccd179885c258/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 3593794552,
+    "title": "Ride Like the Wind (Single Edit)",
+    "artist": "Christopher Cross",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/3d34513d5ee42d1c1b982aa8cc7da811/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 3727364442,
+    "title": "The Light Is On",
+    "artist": "Christopher Cross",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a74e80581a511153940a9803f433e681/250x250-000000-80-0-0.jpg",
+    "preview": true
+   }
+  ]
+ },
+ "Clairo": {
+  "name": "Clairo",
+  "fans": 490181,
+  "tracks": [
+   {
+    "id": 2759124521,
+    "title": "Juna",
+    "artist": "Clairo",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6dfa4ea965a74b93870a85daa74b7ca3/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 3958861321,
+    "title": "4EVER",
+    "artist": "Clairo",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/4f4a2e0d6464e9b5d05679629f75c1e4/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 3958767001,
+    "title": "Hello?",
+    "artist": "Clairo",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d03be2b62697e9c33c09d4096727cab8/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 3958766981,
+    "title": "Bags",
+    "artist": "Clairo",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/ce9daf5b5d41cf2c8e1076b2a1e07787/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 2759124531,
+    "title": "Add Up My Love",
+    "artist": "Clairo",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6dfa4ea965a74b93870a85daa74b7ca3/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 2759124491,
+    "title": "Slow Dance",
+    "artist": "Clairo",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6dfa4ea965a74b93870a85daa74b7ca3/250x250-000000-80-0-0.jpg",
+    "preview": true
+   }
+  ]
+ },
+ "Creedence Clearwater Revival": {
+  "name": "Creedence Clearwater Revival",
+  "fans": 1609515,
+  "tracks": [
+   {
+    "id": 86391911,
+    "title": "Have You Ever Seen The Rain",
+    "artist": "Creedence Clearwater Revival",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/2662bc3d67ae7c0b2c737a881683b55e/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 96466138,
+    "title": "Fortunate Son",
+    "artist": "Creedence Clearwater Revival",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/7ada3abad33c88c4cb2354623b4f4700/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 593439072,
+    "title": "Bad Moon Rising",
+    "artist": "Creedence Clearwater Revival",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8cf6b18eba8e0fa730b9a37f7d00f9a4/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 112839938,
+    "title": "Run Through The Jungle",
+    "artist": "Creedence Clearwater Revival",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/5590af9d88631c0e355f346b3054c1cd/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 84282505,
+    "title": "Proud Mary",
+    "artist": "Creedence Clearwater Revival",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9314fa8ec39fcf15bfb2f1d1ac3afa4a/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 112839936,
+    "title": "Lookin' Out My Back Door",
+    "artist": "Creedence Clearwater Revival",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/5590af9d88631c0e355f346b3054c1cd/250x250-000000-80-0-0.jpg",
+    "preview": true
+   }
+  ]
+ },
+ "Daft Punk": {
+  "name": "Daft Punk",
+  "fans": 5251875,
+  "tracks": [
+   {
+    "id": 67238732,
+    "title": "Instant Crush",
+    "artist": "Daft Punk",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/311bba0fc112d15f72c8b5a65f0456c1/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 3135553,
+    "title": "One More Time",
+    "artist": "Daft Punk",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/5718f7c81c27e0b2417e2a4c45224f8a/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 3135563,
+    "title": "Veridis Quo",
+    "artist": "Daft Punk",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/5718f7c81c27e0b2417e2a4c45224f8a/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 3135556,
+    "title": "Harder, Better, Faster, Stronger",
+    "artist": "Daft Punk",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/5718f7c81c27e0b2417e2a4c45224f8a/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 66609426,
+    "title": "Get Lucky",
+    "artist": "Daft Punk",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/bc49adb87758e0c8c4e508a9c5cce85d/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 67238733,
+    "title": "Lose Yourself to Dance",
+    "artist": "Daft Punk",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/311bba0fc112d15f72c8b5a65f0456c1/250x250-000000-80-0-0.jpg",
+    "preview": true
+   }
+  ]
+ },
+ "Daryl Hall & John Oates": {
+  "name": "Daryl Hall & John Oates",
+  "fans": 263720,
+  "tracks": [
+   {
+    "id": 569561,
+    "title": "Maneater",
+    "artist": "Daryl Hall & John Oates",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/929bd320066244bacaea2d4ca054d73a/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 546004,
+    "title": "You Make My Dreams (Come True)",
+    "artist": "Daryl Hall & John Oates",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9ff06c491d9ebb7741ddd49ceb273f80/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 569548,
+    "title": "Rich Girl",
+    "artist": "Daryl Hall & John Oates",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/929bd320066244bacaea2d4ca054d73a/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 970550,
+    "title": "Out of Touch",
+    "artist": "Daryl Hall & John Oates",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/118e86b388cc06ce480e5e9b760dd651/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 569559,
+    "title": "I Can't Go for That (No Can Do)",
+    "artist": "Daryl Hall & John Oates",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/929bd320066244bacaea2d4ca054d73a/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 13165885,
+    "title": "Private Eyes",
+    "artist": "Daryl Hall & John Oates",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/baa04c59b7ae8d54768fded46938667b/250x250-000000-80-0-0.jpg",
+    "preview": true
+   }
+  ]
+ },
+ "Disclosure": {
+  "name": "Disclosure",
+  "fans": 988702,
+  "tracks": [
+   {
+    "id": 75526535,
+    "title": "Latch",
+    "artist": "Disclosure",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e44468007c45f2523d056a0b19eed80a/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 936736162,
+    "title": "Know Your Worth (feat. Davido & Tems)",
+    "artist": "Disclosure",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6233b002023b8914609a3d879b7817a4/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 75526546,
+    "title": "Help Me Lose My Mind",
+    "artist": "Disclosure",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e44468007c45f2523d056a0b19eed80a/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 107351022,
+    "title": "Magnets",
+    "artist": "Disclosure",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/3f83505decbef336626d7d5db2914ec8/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 75526537,
+    "title": "White Noise",
+    "artist": "Disclosure",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e44468007c45f2523d056a0b19eed80a/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 885578002,
+    "title": "Tondo",
+    "artist": "Disclosure",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/fcb61c22f2b6ca1973d07aaa9b68f95f/250x250-000000-80-0-0.jpg",
+    "preview": true
+   }
+  ]
+ },
+ "Dua Lipa": {
+  "name": "Dua Lipa",
+  "fans": 8835027,
+  "tracks": [
+   {
+    "id": 2661514912,
+    "title": "Training Season",
+    "artist": "Dua Lipa",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d2d717350a1f2fcc7ef9fb01eb84163f/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 4417978021,
+    "title": "Go Easy (from GTAVI: The Album)",
+    "artist": "Dua Lipa",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/dc492b8d028525c713a52713b9bb005d/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 1124841682,
+    "title": "Levitating",
+    "artist": "Dua Lipa",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f8364f090ba04f1b19b381ec0390f3e4/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 366297921,
+    "title": "New Rules",
+    "artist": "Dua Lipa",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/0ce25be244d0f09009da83b66b080bc4/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 1124841712,
+    "title": "Love Again",
+    "artist": "Dua Lipa",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f8364f090ba04f1b19b381ec0390f3e4/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 366297871,
+    "title": "IDGAF",
+    "artist": "Dua Lipa",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/0ce25be244d0f09009da83b66b080bc4/250x250-000000-80-0-0.jpg",
+    "preview": true
+   }
+  ]
+ },
+ "Duki": {
+  "name": "DUKI",
+  "fans": 824888,
+  "tracks": [
+   {
+    "id": 704064912,
+    "title": "Loca",
+    "artist": "DUKI",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/ddddb1b02fb6b6fb26f580289e21d9b3/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 1520227652,
+    "title": "Una Vaina Loca",
+    "artist": "DUKI",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/3c6241b44ee28084f096140afb5fb0c5/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 1831498617,
+    "title": "Amor Bipolar",
+    "artist": "DUKI",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/31adb7757c0bfe2058f32834c19b1a89/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 889551032,
+    "title": "Hablamos Mañana",
+    "artist": "DUKI",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/0a6f32569d4785c5ef82f581086f4302/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 1393986252,
+    "title": "2:50 Remix",
+    "artist": "DUKI",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/2e40afe760505e2fad0dead94222a0a2/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 429294562,
+    "title": "Loca",
+    "artist": "DUKI",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/1b980dec90c2bfd895f86ab6e6488820/250x250-000000-80-0-0.jpg",
+    "preview": true
+   }
+  ]
+ },
+ "Duran Duran": {
+  "name": "Duran Duran",
+  "fans": 1298599,
+  "tracks": [
+   {
+    "id": 3166606,
+    "title": "Come Undone",
+    "artist": "Duran Duran",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/26e42a1a8eee2426482b026471cbc317/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 3130430,
+    "title": "Ordinary World",
+    "artist": "Duran Duran",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/3ed10ab812e802c87e423db20800f678/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 4127465,
+    "title": "Hungry Like the Wolf",
+    "artist": "Duran Duran",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c3ef1ffaad88a51594e210a1075c2f1c/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 3130434,
+    "title": "Girls on Film",
+    "artist": "Duran Duran",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/3ed10ab812e802c87e423db20800f678/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 3750645202,
+    "title": "INVISIBLE",
+    "artist": "Duran Duran",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/4198901c402462c75150e26aede0739f/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 4127462,
+    "title": "Rio",
+    "artist": "Duran Duran",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c3ef1ffaad88a51594e210a1075c2f1c/250x250-000000-80-0-0.jpg",
+    "preview": true
+   }
+  ]
+ },
+ "Estopa": {
+  "name": "Estopa",
+  "fans": 227751,
+  "tracks": [
+   {
+    "id": 9943121,
+    "title": "Como Camarón",
+    "artist": "Estopa",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a0d6b3649f9abcd41e1822bbaf446c11/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 14953998,
+    "title": "Ay Haiti!",
+    "artist": "Estopa",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9beb2c9fd846909dda628f2889fed438/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 861115,
+    "title": "Vino Tinto",
+    "artist": "Estopa",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/3d368fcc09a6b29a69ed7767a0f56dce/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 6075026,
+    "title": "Ay Haiti!",
+    "artist": "Estopa",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/70169570f0fbec3e3d5f72c02b37b48d/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 9943114,
+    "title": "Tu Calorro",
+    "artist": "Estopa",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a0d6b3649f9abcd41e1822bbaf446c11/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 682507312,
+    "title": "Fuego",
+    "artist": "Estopa",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8f59edfe3e85893e1f9e397489ce0eeb/250x250-000000-80-0-0.jpg",
+    "preview": true
+   }
+  ]
+ },
+ "Extremoduro": {
+  "name": "Extremoduro",
+  "fans": 110222,
+  "tracks": [
+   {
+    "id": 707788,
+    "title": "Stand By",
+    "artist": "Extremoduro",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/74e6502253e079af3f9fcd999f835416/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 707777,
+    "title": "La vereda de la puerta de atrás",
+    "artist": "Extremoduro",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/74e6502253e079af3f9fcd999f835416/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 11746764,
+    "title": "Mi espíritu imperecedero",
+    "artist": "Extremoduro",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f06d5be767d2fe8afd75bf689fcd26b7/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 707782,
+    "title": "Hoy te la meto hasta las orejas",
+    "artist": "Extremoduro",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/74e6502253e079af3f9fcd999f835416/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 11746766,
+    "title": "Si te vas...",
+    "artist": "Extremoduro",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f06d5be767d2fe8afd75bf689fcd26b7/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 11746765,
+    "title": "Otra inútil canción para la paz",
+    "artist": "Extremoduro",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f06d5be767d2fe8afd75bf689fcd26b7/250x250-000000-80-0-0.jpg",
+    "preview": true
+   }
+  ]
+ },
+ "Feid": {
+  "name": "Feid",
+  "fans": 913914,
+  "tracks": [
+   {
+    "id": 2496106541,
+    "title": "PERRO NEGRO",
+    "artist": "Feid",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f840891b70f6e240b8ecaec49346bd6a/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 2074439067,
+    "title": "Yandel 150",
+    "artist": "Feid",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/27abf696d0605c653b11b809dacd7a3c/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 2565307142,
+    "title": "LUNA",
+    "artist": "Feid",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/fee4b7345f658a57a39747bf24b7466b/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 2216510797,
+    "title": "CLASSY 101",
+    "artist": "Feid",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/3210cc9224ba98d1733970571e44e9a4/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 4437886881,
+    "title": "GRACIAS X TODO",
+    "artist": "Feid",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/769caf75389dd9149a6a9347a9ef1b0a/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 2454704515,
+    "title": "BUBALU",
+    "artist": "Feid",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/56f2de197c8f55917c66611779ff876c/250x250-000000-80-0-0.jpg",
+    "preview": true
+   }
+  ]
+ },
+ "Fito & Fitipaldis": {
+  "name": "Fito y Fitipaldis",
+  "fans": 170645,
+  "tracks": [
+   {
+    "id": 13557999,
+    "title": "Antes de que cuente diez",
+    "artist": "Fito y Fitipaldis",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f7b1e8f8fb4f89c142d6ce148d757606/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 3864854,
+    "title": "La casa por el tejado",
+    "artist": "Fito y Fitipaldis",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/04914ec5fd3d7c7332cf597b20085ef4/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 778608,
+    "title": "Por la boca vive el pez",
+    "artist": "Fito y Fitipaldis",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9c3a5618ff5ea5508216dd3db79e631a/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 778615,
+    "title": "Me equivocaría otra vez",
+    "artist": "Fito y Fitipaldis",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9c3a5618ff5ea5508216dd3db79e631a/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 778626,
+    "title": "Como pollo sin cabeza",
+    "artist": "Fito y Fitipaldis",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9c3a5618ff5ea5508216dd3db79e631a/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 1483134002,
+    "title": "Cada vez cadáver",
+    "artist": "Fito y Fitipaldis",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/642e0441d0f0ad6a1b925e67ace5e9b8/250x250-000000-80-0-0.jpg",
+    "preview": true
+   }
+  ]
+ },
+ "Fleetwood Mac": {
+  "name": "Fleetwood Mac",
+  "fans": 1704020,
+  "tracks": [
+   {
+    "id": 63480992,
+    "title": "The Chain",
+    "artist": "Fleetwood Mac",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9732751ce91d786dcf30069853697078/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 63480987,
+    "title": "Dreams",
+    "artist": "Fleetwood Mac",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9732751ce91d786dcf30069853697078/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 664444,
+    "title": "Everywhere",
+    "artist": "Fleetwood Mac",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/662706e98f7e16249bf7d8e65b4974ff/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 63480990,
+    "title": "Go Your Own Way",
+    "artist": "Fleetwood Mac",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9732751ce91d786dcf30069853697078/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 664456,
+    "title": "Little Lies",
+    "artist": "Fleetwood Mac",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/662706e98f7e16249bf7d8e65b4974ff/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 67549272,
+    "title": "Silver Springs",
+    "artist": "Fleetwood Mac",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/0199f3f00d23ed0916cf748d9b5d5030/250x250-000000-80-0-0.jpg",
+    "preview": true
+   }
+  ]
+ },
+ "Four Tet": {
+  "name": "Four Tet",
+  "fans": 448807,
+  "tracks": [
+   {
+    "id": 2473410361,
+    "title": "VOLVER",
+    "artist": "Four Tet",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e73a2afb469cd0f06777b24b156d3f82/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 2653012652,
+    "title": "So Blue",
+    "artist": "Four Tet",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/3f58fd6b8fd722edb0821f67f3fc9974/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 1635226032,
+    "title": "Nova",
+    "artist": "Four Tet",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/01e933231fbb373ef1c349acdbfa3c87/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 1635226042,
+    "title": "Moth",
+    "artist": "Four Tet",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/01e933231fbb373ef1c349acdbfa3c87/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 410613892,
+    "title": "Two Thousand and Seventeen",
+    "artist": "Four Tet",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/be7c7b42aedbdb5be0448e85a9ca5c4f/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 2183959307,
+    "title": "Baby again..",
+    "artist": "Four Tet",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f8147c155827b93b8d25235077a88a5d/250x250-000000-80-0-0.jpg",
+    "preview": true
+   }
+  ]
+ },
+ "Fred again..": {
+  "name": "Fred again..",
+  "fans": 129296,
+  "tracks": [
+   {
+    "id": 4195078842,
+    "title": "Te Estoy Correteando",
+    "artist": "Fred again..",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b945dcfb50bf0dea43fddbb196c5bd12/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 4292567292,
+    "title": "Sexy Magic (from GTAVI: The Album)",
+    "artist": "Fred again..",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/dc492b8d028525c713a52713b9bb005d/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 3445477741,
+    "title": "Victory Lap Five",
+    "artist": "Fred again..",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a2d11ecbbf17e4a5f539124ac42ad714/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 3413895391,
+    "title": "Victory Lap",
+    "artist": "Fred again..",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a2d11ecbbf17e4a5f539124ac42ad714/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 3825891951,
+    "title": "Lights Burn Dimmer",
+    "artist": "Fred again..",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/bf4cc920f89823e11aec17d4255367ea/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 4195078742,
+    "title": "Alvafro",
+    "artist": "Fred again..",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b945dcfb50bf0dea43fddbb196c5bd12/250x250-000000-80-0-0.jpg",
+    "preview": true
+   }
+  ]
+ },
+ "Harry Styles": {
+  "name": "Harry Styles",
+  "fans": 2230798,
+  "tracks": [
+   {
+    "id": 360301951,
+    "title": "Sign of the Times",
+    "artist": "Harry Styles",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a41167cfcc7e840821fad5f5f5f91da2/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 3881984701,
+    "title": "Coming Up Roses",
+    "artist": "Harry Styles",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/fee004942feff253f7bbca63740ab519/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 1703487577,
+    "title": "As It Was",
+    "artist": "Harry Styles",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b0e936124f59e669ddba02ebe5893f95/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 3881984641,
+    "title": "American Girls",
+    "artist": "Harry Styles",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/fee004942feff253f7bbca63740ab519/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 830336922,
+    "title": "Watermelon Sugar",
+    "artist": "Harry Styles",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/346c524c15ecccbc4a8a78e8972a352c/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 3881984651,
+    "title": "Ready, Steady, Go!",
+    "artist": "Harry Styles",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/fee004942feff253f7bbca63740ab519/250x250-000000-80-0-0.jpg",
+    "preview": true
+   }
+  ]
+ },
+ "Hinds": {
+  "name": "Hinds",
+  "fans": 12154,
+  "tracks": [
+   {
+    "id": 3875688531,
+    "title": "Good Bad Times",
+    "artist": "Hinds",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/5cdccd3cb8ce1b63c19bed0066c53bdf/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 2721880702,
+    "title": "Boom Boom Back",
+    "artist": "Hinds",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/838430cfb5c8917e6f5139e337cc5878/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 3876095081,
+    "title": "Trippy Gum",
+    "artist": "Hinds",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/790f234fe761a48d5ccafd4fbc0d2768/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 3876095341,
+    "title": "And I Will Send Your Flowers Back",
+    "artist": "Hinds",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/bdc81ce58517784f38a1219b56d385ce/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 3876487631,
+    "title": "Just Like Kids (Miau)",
+    "artist": "Hinds",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/273dfc5354c7b493657dc12ba8fbe077/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 3876487641,
+    "title": "Riding Solo",
+    "artist": "Hinds",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/273dfc5354c7b493657dc12ba8fbe077/250x250-000000-80-0-0.jpg",
+    "preview": true
+   }
+  ]
+ },
+ "Héctor Lavoe": {
+  "name": "Héctor Lavoe",
+  "fans": 397499,
+  "tracks": [
+   {
+    "id": 686087472,
+    "title": "Aires De Navidad",
+    "artist": "Héctor Lavoe",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/3a758d939a56aa10e5fecdb1668545bb/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 1182194142,
+    "title": "El Día De Mi Suerte",
+    "artist": "Héctor Lavoe",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a575133a7dfc64230983d8f7d987ba58/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 689033892,
+    "title": "El Cantante",
+    "artist": "Héctor Lavoe",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8fceb6f9a9c46e337c76632e97ac354b/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 688751902,
+    "title": "Periódico De Ayer",
+    "artist": "Héctor Lavoe",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/3ffe23ae5d7191f56f521fa1dc8e3b0a/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 686087482,
+    "title": "La Murga",
+    "artist": "Héctor Lavoe",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/3a758d939a56aa10e5fecdb1668545bb/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 687772602,
+    "title": "Triste Y Vacía",
+    "artist": "Héctor Lavoe",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/fdb4b65b84f95b9a3a250cadc7fe1878/250x250-000000-80-0-0.jpg",
+    "preview": true
+   }
+  ]
+ },
+ "Izal": {
+  "name": "IZAL",
+  "fans": 44351,
+  "tracks": [
+   {
+    "id": 3247180281,
+    "title": "Pequeña Gran Revolución",
+    "artist": "IZAL",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d4116e5f88f900944f10e121c093ed80/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 3246985841,
+    "title": "La Mujer de Verde",
+    "artist": "IZAL",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/47c4dcf2bf1ba0f7609c570604932d85/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 3247180241,
+    "title": "Copacabana",
+    "artist": "IZAL",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d4116e5f88f900944f10e121c093ed80/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 3246993181,
+    "title": "Pánico Práctico",
+    "artist": "IZAL",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a395557b02c12df9ab0253d5d80139d2/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 3247180251,
+    "title": "El Baile",
+    "artist": "IZAL",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d4116e5f88f900944f10e121c093ed80/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 3260725291,
+    "title": "Variables",
+    "artist": "IZAL",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/3af69587b4a1aa3466e59ff0cb43423d/250x250-000000-80-0-0.jpg",
+    "preview": true
+   }
+  ]
+ },
+ "Journey": {
+  "name": "Journey",
+  "fans": 668252,
+  "tracks": [
+   {
+    "id": 625643,
+    "title": "Don't Stop Believin'",
+    "artist": "Journey",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b4ec4a1a920d792dd7d8d15dc29f0a39/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 534469,
+    "title": "Separate Ways (Worlds Apart) [2024 Remaster]",
+    "artist": "Journey",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/41ccd8db6c17c02aaa1e7a9a965a721a/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 534468,
+    "title": "Who's Crying Now (2024 Remaster)",
+    "artist": "Journey",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/41ccd8db6c17c02aaa1e7a9a965a721a/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 534464,
+    "title": "Faithfully (2024 Remaster)",
+    "artist": "Journey",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/41ccd8db6c17c02aaa1e7a9a965a721a/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 625672,
+    "title": "Open Arms",
+    "artist": "Journey",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b4ec4a1a920d792dd7d8d15dc29f0a39/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 534461,
+    "title": "Only the Young (2024 Remaster)",
+    "artist": "Journey",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/41ccd8db6c17c02aaa1e7a9a965a721a/250x250-000000-80-0-0.jpg",
+    "preview": true
+   }
+  ]
+ },
+ "Justice": {
+  "name": "Justice",
+  "fans": 820441,
+  "tracks": [
+   {
+    "id": 4342358342,
+    "title": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard) [From GTAVI: Original Score]",
+    "artist": "Justice",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8772a255e44ebb7acdb7d6ca5030ed5f/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 4343840832,
+    "title": "Flower In A Hurricane",
+    "artist": "Justice",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/dc492b8d028525c713a52713b9bb005d/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 4366689721,
+    "title": "Pusher (feat. Gesaffelstein) [From GTAVI: Original Score]",
+    "artist": "Justice",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e79f46f73f256fb9f7dcacc0cc344d1b/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 4405706101,
+    "title": "Starting From Zero (feat. Michael McDonald) [From GTAVI: Original Score]",
+    "artist": "Justice",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e79f46f73f256fb9f7dcacc0cc344d1b/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 2593814512,
+    "title": "Neverender",
+    "artist": "Justice",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/488973700496ca712df8899028883682/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 3827212511,
+    "title": "What You Want",
+    "artist": "Justice",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/1b2e88d330647f06aa3c5678986e7659/250x250-000000-80-0-0.jpg",
+    "preview": true
+   }
+  ]
+ },
+ "Kaytranada": {
+  "name": "KAYTRANADA",
+  "fans": 172839,
+  "tracks": [
+   {
+    "id": 1547805662,
+    "title": "Intimidated (feat. H.E.R.)",
+    "artist": "KAYTRANADA",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/80bbf05b338ccb7848e43e6732e6678d/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 2830790612,
+    "title": "Video (feat. Ravyn Lenae)",
+    "artist": "KAYTRANADA",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/ddf317d1a5ebedacef1b5843586c5086/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 829306232,
+    "title": "10% (feat. Kali Uchis)",
+    "artist": "KAYTRANADA",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/304868507796a90d6321fcdfbe3aa8b4/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 2830790702,
+    "title": "Witchy (feat. Childish Gambino)",
+    "artist": "KAYTRANADA",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/ddf317d1a5ebedacef1b5843586c5086/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 2830790732,
+    "title": "Snap My Finger (feat. PinkPantheress)",
+    "artist": "KAYTRANADA",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/ddf317d1a5ebedacef1b5843586c5086/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 2222173517,
+    "title": "4EVA (feat. Pharrell Williams)",
+    "artist": "KAYTRANADA",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/7ae7c85be7f134b975fd9db9b2774532/250x250-000000-80-0-0.jpg",
+    "preview": true
+   }
+  ]
+ },
+ "Khruangbin": {
+  "name": "Khruangbin",
+  "fans": 100526,
+  "tracks": [
+   {
+    "id": 828216172,
+    "title": "Texas Sun",
+    "artist": "Khruangbin",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/ce74bca0d491ab7f24a6a21a752a1745/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 1549465652,
+    "title": "Mariella",
+    "artist": "Khruangbin",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6dfc032b8a1320c2cf08095f04fdfdad/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 2582328662,
+    "title": "A Love International",
+    "artist": "Khruangbin",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d55ecca9a6ed39e8a86f85216d4c5247/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 1549465622,
+    "title": "B-Side",
+    "artist": "Khruangbin",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6dfc032b8a1320c2cf08095f04fdfdad/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 560120782,
+    "title": "Christmas Time Is Here",
+    "artist": "Khruangbin",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/0f851820b1a06deeb9960f7d53f9ec5c/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 2582328572,
+    "title": "May Ninth",
+    "artist": "Khruangbin",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d55ecca9a6ed39e8a86f85216d4c5247/250x250-000000-80-0-0.jpg",
+    "preview": true
+   }
+  ]
+ },
+ "Las Grecas": {
+  "name": "Las Grecas",
+  "fans": 1934,
+  "tracks": [
+   {
+    "id": 7410303,
+    "title": "Achilipu",
+    "artist": "Las Grecas",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f6bd95b864477da4da8cb7502c10c419/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 110953156,
+    "title": "Yo No Quiero Pensar",
+    "artist": "Las Grecas",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/3d605cd820401ced074cdedfc7595ce1/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 7410277,
+    "title": "Orgullo",
+    "artist": "Las Grecas",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a180f9a9afe24bf7f2b82db7303824ab/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 7410274,
+    "title": "Te Estoy Amando Locamente",
+    "artist": "Las Grecas",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a180f9a9afe24bf7f2b82db7303824ab/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 7410306,
+    "title": "La Zarzamora",
+    "artist": "Las Grecas",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f6bd95b864477da4da8cb7502c10c419/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 110953152,
+    "title": "Asingara",
+    "artist": "Las Grecas",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/3d605cd820401ced074cdedfc7595ce1/250x250-000000-80-0-0.jpg",
+    "preview": true
+   }
+  ]
+ },
+ "Led Zeppelin": {
+  "name": "Led Zeppelin",
+  "fans": 5567635,
+  "tracks": [
+   {
+    "id": 88003859,
+    "title": "Stairway to Heaven",
+    "artist": "Led Zeppelin",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/460a0edd96f743be03b7405eac38c633/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 78652582,
+    "title": "Immigrant Song",
+    "artist": "Led Zeppelin",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/37788af586af4ab83c7cfdc6fe4ad3bc/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 78671026,
+    "title": "Whole Lotta Love",
+    "artist": "Led Zeppelin",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a5fdd04471cb7d6ec8a663621bdd9bee/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 95085780,
+    "title": "Kashmir",
+    "artist": "Led Zeppelin",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b856ee1b505a82b9c8a762eaa2f8f064/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 88003853,
+    "title": "Black Dog",
+    "artist": "Led Zeppelin",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/460a0edd96f743be03b7405eac38c633/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 78671033,
+    "title": "Ramble On",
+    "artist": "Led Zeppelin",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a5fdd04471cb7d6ec8a663621bdd9bee/250x250-000000-80-0-0.jpg",
+    "preview": true
+   }
+  ]
+ },
+ "Leiva": {
+  "name": "Leiva",
+  "fans": 52937,
+  "tracks": [
+   {
+    "id": 1509813482,
+    "title": "Diazepam",
+    "artist": "Leiva",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f7f0fbab650cdc2b4bbc50948eef0c8c/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 3234306461,
+    "title": "Caída Libre (feat. Robe)",
+    "artist": "Leiva",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/81e015b2d3a477adb6c3f8e48671f323/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 73993605,
+    "title": "Hermosa Taquicardia",
+    "artist": "Leiva",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/1dd26e8d13b598b6e4634d4e17632263/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 1086619762,
+    "title": "Nunca Debiste Cruzar el Mississippi",
+    "artist": "Leiva",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/ae96925744c4ae56a9cb0f9ba2620b07/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 635663182,
+    "title": "Como Si Fueras a Morir Mañana",
+    "artist": "Leiva",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/60ace53f949c62b9fd4ad1bcde91f43a/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 1284576162,
+    "title": "Mundo de Cristal",
+    "artist": "Leiva",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/349fac356d68463ec9003606a5673af7/250x250-000000-80-0-0.jpg",
+    "preview": true
+   }
+  ]
+ },
+ "Lola Indigo": {
+  "name": "Lola Indigo",
+  "fans": 100442,
+  "tracks": [
+   {
+    "id": 3467591871,
+    "title": "Mamisuki",
+    "artist": "Lola Indigo",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d18439d14a9c85530f097cd9d1f4bd77/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 4052755441,
+    "title": "pa ti toa <3",
+    "artist": "Lola Indigo",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e42a9f2be99c7185d06b22b6fba3cf2b/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 1415274362,
+    "title": "La Niña de la Escuela",
+    "artist": "Lola Indigo",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9a727073b88de02008749d70d54d029c/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 2233549207,
+    "title": "EL TONTO",
+    "artist": "Lola Indigo",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/1bb6d057fe98ba016ada4896ad09a772/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 1117981602,
+    "title": "cómo te va?",
+    "artist": "Lola Indigo",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e2eb82b18395cdf923c3c15d4a24e2bd/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 3177804021,
+    "title": "LA REINA",
+    "artist": "Lola Indigo",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b7cdf3e1e65dd5732ec3842a5fca7ae2/250x250-000000-80-0-0.jpg",
+    "preview": true
+   }
+  ]
+ },
+ "Los Chichos": {
+  "name": "Los Chichos",
+  "fans": 17341,
+  "tracks": [
+   {
+    "id": 100747268,
+    "title": "Niña Porqué Lloras",
+    "artist": "Los Chichos",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/088d89c196a42f0dd30a23ee5c8bdafc/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 100747282,
+    "title": "Amor Y Ruleta",
+    "artist": "Los Chichos",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/088d89c196a42f0dd30a23ee5c8bdafc/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 100747256,
+    "title": "La Historia De Juan Castillo",
+    "artist": "Los Chichos",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/088d89c196a42f0dd30a23ee5c8bdafc/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 100747274,
+    "title": "Son Ilusiones",
+    "artist": "Los Chichos",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/088d89c196a42f0dd30a23ee5c8bdafc/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 67976293,
+    "title": "Ni Mas Ni Menos",
+    "artist": "Los Chichos",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b5574e2e2fb8e526556a37c4cf8d0b8a/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 100747258,
+    "title": "La Cachimba",
+    "artist": "Los Chichos",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/088d89c196a42f0dd30a23ee5c8bdafc/250x250-000000-80-0-0.jpg",
+    "preview": true
+   }
+  ]
+ },
+ "Los Delinqüentes": {
+  "name": "Los Delinqüentes",
+  "fans": 19547,
+  "tracks": [
+   {
+    "id": 3114506,
+    "title": "Nube de pegatina",
+    "artist": "Los Delinqüentes",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d034db05f5f2f852147866bd21551fae/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 3537469,
+    "title": "La calle de los morenos",
+    "artist": "Los Delinqüentes",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/3ce07b9a518e506fc198cb0559e46376/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 3114514,
+    "title": "El aire de la calle",
+    "artist": "Los Delinqüentes",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d034db05f5f2f852147866bd21551fae/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 2930310621,
+    "title": "Macetas de Colores",
+    "artist": "Los Delinqüentes",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/4f9eb4d3c294aa7c1d8d9c4e0e54acdb/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 2624219692,
+    "title": "Camino Del Hoyo",
+    "artist": "Los Delinqüentes",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/da8b151e465998873c7804ebe6162193/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 3114507,
+    "title": "La primavera trompetera",
+    "artist": "Los Delinqüentes",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d034db05f5f2f852147866bd21551fae/250x250-000000-80-0-0.jpg",
+    "preview": true
+   }
+  ]
+ },
+ "Los Planetas": {
+  "name": "Los Planetas",
+  "fans": 19502,
+  "tracks": [
+   {
+    "id": 13230993,
+    "title": "Desaparecer",
+    "artist": "Los Planetas",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/18cfded68f94e8e0bbf32a20b5e9537a/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 1063040,
+    "title": "David y Claudia",
+    "artist": "Los Planetas",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/5140385541e4fdb5ba241820b2172629/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 2453652,
+    "title": "Un Buen Dia",
+    "artist": "Los Planetas",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/0f030344712410bebd71e4f5e152ab6b/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 3272149861,
+    "title": "Qué puedo hacer",
+    "artist": "Los Planetas",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/7bfd965b0cc52955c6ecf2b5b8bb1ed9/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 4388850931,
+    "title": "Dile a tus padres",
+    "artist": "Los Planetas",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b74ac9c1d2fac00fec36e94cdbadf7b4/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 1022326,
+    "title": "La Casa",
+    "artist": "Los Planetas",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/7bb1519356f128070db0278de5865065/250x250-000000-80-0-0.jpg",
+    "preview": true
+   }
+  ]
+ },
+ "Los Suaves": {
+  "name": "Los Suaves",
+  "fans": 17430,
+  "tracks": [
+   {
+    "id": 3339300351,
+    "title": "Ahora Que Me Dejas",
+    "artist": "Los Suaves",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/047b01b0a6b3d791f0f560abb6836f7d/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 688209532,
+    "title": "¿Sabes? ¡Phil Lynott, murió!",
+    "artist": "Los Suaves",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/54411cfdbc9939ca8871822057ad0219/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 688209742,
+    "title": "Camino de una dirección",
+    "artist": "Los Suaves",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/54411cfdbc9939ca8871822057ad0219/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 688209542,
+    "title": "Dolores se llamaba Lola",
+    "artist": "Los Suaves",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/54411cfdbc9939ca8871822057ad0219/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 5149061,
+    "title": "Cuando Los Sueños Se Van",
+    "artist": "Los Suaves",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e53a73aefcd52e1d4e4b9e5be45bf324/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 688208862,
+    "title": "Peligrosa María",
+    "artist": "Los Suaves",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/bb4c63fdb6ead977785a72387d0e89c6/250x250-000000-80-0-0.jpg",
+    "preview": true
+   }
+  ]
+ },
+ "Love of Lesbian": {
+  "name": "Love Of Lesbian",
+  "fans": 76435,
+  "tracks": [
+   {
+    "id": 4278417542,
+    "title": "Dulce nana dulce",
+    "artist": "Love Of Lesbian",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/7274189d73b1d4c46835e2d019da4159/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 1297968312,
+    "title": "Sesenta memorias perdidas",
+    "artist": "Love Of Lesbian",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/5236f0382434df969cf6b72310721e00/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 29786421,
+    "title": "Los toros en la Wii",
+    "artist": "Love Of Lesbian",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/2f964018cdefbc79a1564d503c88c699/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 119540934,
+    "title": "Los males pasajeros",
+    "artist": "Love Of Lesbian",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/65176a3ea89c24913b0684eca8a51c86/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 119540946,
+    "title": "Contraespionaje",
+    "artist": "Love Of Lesbian",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/65176a3ea89c24913b0684eca8a51c86/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 2842272732,
+    "title": "La hermandad",
+    "artist": "Love Of Lesbian",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/1a6a184c6d2740eb0aaf7997ecf93a35/250x250-000000-80-0-0.jpg",
+    "preview": true
+   }
+  ]
+ },
+ "Mac DeMarco": {
+  "name": "Mac Demarco",
+  "fans": 572827,
+  "tracks": [
+   {
+    "id": 4157689612,
+    "title": "Chamber Of Reflection",
+    "artist": "Mac Demarco",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/fc8f82cf0eba7408386e365e538df8b2/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 4157668602,
+    "title": "Freaking Out the Neighborhood",
+    "artist": "Mac Demarco",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b080f20f839a022ecd60c8f2e6dcd776/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 4157661502,
+    "title": "Moonlight on the River",
+    "artist": "Mac Demarco",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8865ef5f0f8766f3a6fd3f1aab618825/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 4157661382,
+    "title": "For the First Time",
+    "artist": "Mac Demarco",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8865ef5f0f8766f3a6fd3f1aab618825/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 4157668652,
+    "title": "My Kind of Woman",
+    "artist": "Mac Demarco",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b080f20f839a022ecd60c8f2e6dcd776/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 4157670802,
+    "title": "No Other Heart",
+    "artist": "Mac Demarco",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c2db7cc3d4be3db795afcd745831c46b/250x250-000000-80-0-0.jpg",
+    "preview": true
+   }
+  ]
+ },
+ "Marea": {
+  "name": "Marea",
+  "fans": 53075,
+  "tracks": [
+   {
+    "id": 3865103,
+    "title": "Que se joda el viento",
+    "artist": "Marea",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/0405a5d75d81e6fd041356ca390a5822/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 3885135,
+    "title": "Corazon de mimbre",
+    "artist": "Marea",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/531f62d2b3dac67c0060f58e116e2bda/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 778736,
+    "title": "La luna me sabe a poco",
+    "artist": "Marea",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/5606656a744f38653ab7f6b25dad005f/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 3865098,
+    "title": "El hijo de la Inés",
+    "artist": "Marea",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/0405a5d75d81e6fd041356ca390a5822/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 778755,
+    "title": "En tu agujero (feat. Robe)",
+    "artist": "Marea",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/5606656a744f38653ab7f6b25dad005f/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 3878287,
+    "title": "Mierda y cuchara",
+    "artist": "Marea",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a3a717b5b9741559e1a946e59c5acd41/250x250-000000-80-0-0.jpg",
+    "preview": true
+   }
+  ]
+ },
+ "Mariya Takeuchi": {
+  "name": "Mariya Takeuchi",
+  "fans": 12402,
+  "tracks": [
+   {
+    "id": 1169627962,
+    "title": "Plastic Love",
+    "artist": "Mariya Takeuchi",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d6b79564fe1a2e12a0345b16ba3897b7/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 1169628182,
+    "title": "Shiawasenomonosashi",
+    "artist": "Mariya Takeuchi",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d6b79564fe1a2e12a0345b16ba3897b7/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 904902472,
+    "title": "Natsuno Montage",
+    "artist": "Mariya Takeuchi",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b68c307fc7f82a90d027bdb834dabc25/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 1169628062,
+    "title": "Uchi ni kaerou (My Sweet Home)",
+    "artist": "Mariya Takeuchi",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d6b79564fe1a2e12a0345b16ba3897b7/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 1528491852,
+    "title": "Watching Over You",
+    "artist": "Mariya Takeuchi",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/2c39eae776e493b9742b9cce26f6a054/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 2659488242,
+    "title": "OH NO,OH YES!",
+    "artist": "Mariya Takeuchi",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/41b23385fece30e68b7dbac3a12ade22/250x250-000000-80-0-0.jpg",
+    "preview": true
+   }
+  ]
+ },
+ "Masayoshi Takanaka": {
+  "name": "Masayoshi Takanaka",
+  "fans": 29847,
+  "tracks": [
+   {
+    "id": 1548138202,
+    "title": "Brasilian Skies",
+    "artist": "Masayoshi Takanaka",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/0245da6981524b45f615257ff8fbf36b/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 1548138272,
+    "title": "Oh! Tengo Suerte",
+    "artist": "Masayoshi Takanaka",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e7c6ff089705392c21f509aa3a3f0aee/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 3419859891,
+    "title": "Sweet Agnes",
+    "artist": "Masayoshi Takanaka",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8b7d3cdc8c5ee2de0a44a4ceaa0bd31e/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 2129141067,
+    "title": "BREEZIN'",
+    "artist": "Masayoshi Takanaka",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f0f38dc51ae2e0295dfb3ac29969b3bf/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 1548138192,
+    "title": "Beleza Pula",
+    "artist": "Masayoshi Takanaka",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/0245da6981524b45f615257ff8fbf36b/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 1548138282,
+    "title": "Tokyo Reggie",
+    "artist": "Masayoshi Takanaka",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e7c6ff089705392c21f509aa3a3f0aee/250x250-000000-80-0-0.jpg",
+    "preview": true
+   }
+  ]
+ },
+ "Men At Work": {
+  "name": "Men at Work",
+  "fans": 378283,
+  "tracks": [
+   {
+    "id": 1030221,
+    "title": "Down Under",
+    "artist": "Men at Work",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/968a09e7739dfeee3448a1a79555504a/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 72191377,
+    "title": "Who Can It Be Now?",
+    "artist": "Men at Work",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d2b29dc2818c950c42bcdc221dcf9f0b/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 8164927,
+    "title": "Overkill",
+    "artist": "Men at Work",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e50630120b834520f0f0c14be64eba35/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 1026416,
+    "title": "It's a Mistake",
+    "artist": "Men at Work",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/968a09e7739dfeee3448a1a79555504a/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 72191383,
+    "title": "Be Good Johnny",
+    "artist": "Men at Work",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d2b29dc2818c950c42bcdc221dcf9f0b/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 72191378,
+    "title": "I Can See It in Your Eyes",
+    "artist": "Men at Work",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d2b29dc2818c950c42bcdc221dcf9f0b/250x250-000000-80-0-0.jpg",
+    "preview": true
+   }
+  ]
+ },
+ "Men I Trust": {
+  "name": "Men I Trust",
+  "fans": 78461,
+  "tracks": [
+   {
+    "id": 2579890802,
+    "title": "Show Me How",
+    "artist": "Men I Trust",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6f4f35fdc77ef818f0e0e29211cac77f/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 2580853022,
+    "title": "Sugar",
+    "artist": "Men I Trust",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/32c7f1835e837e2574fc2371ff5c36d0/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 3341619161,
+    "title": "Come Back Down",
+    "artist": "Men I Trust",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/ae939239311b5fd0d422f4aae43fa030/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 2896363701,
+    "title": "Lauren",
+    "artist": "Men I Trust",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/7134731a2bf663dc50c9c838bd4110b5/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 2588314992,
+    "title": "Tailwhip",
+    "artist": "Men I Trust",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9e2ef3a4d8ab326a74c8c2f779731de2/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 2580853042,
+    "title": "Tree Among Shrubs",
+    "artist": "Men I Trust",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/32c7f1835e837e2574fc2371ff5c36d0/250x250-000000-80-0-0.jpg",
+    "preview": true
+   }
+  ]
+ },
+ "Michael McDonald": {
+  "name": "Michael McDonald",
+  "fans": 47499,
+  "tracks": [
+   {
+    "id": 4405706101,
+    "title": "Starting From Zero (feat. Michael McDonald) [From GTAVI: Original Score]",
+    "artist": "Michael McDonald",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e79f46f73f256fb9f7dcacc0cc344d1b/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 5617796,
+    "title": "I Keep Forgettin' (Every Time You're Near)",
+    "artist": "Michael McDonald",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/148bb779819b7ec7632d0d5f669690c5/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 597451842,
+    "title": "On My Own",
+    "artist": "Michael McDonald",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/779bfeeb5c85da85068d53432dbe37dc/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 1408780112,
+    "title": "Sweet Freedom",
+    "artist": "Michael McDonald",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f59a9ae788a4fe405915734eebee28f5/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 5617798,
+    "title": "I Gotta Try",
+    "artist": "Michael McDonald",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/148bb779819b7ec7632d0d5f669690c5/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 5617800,
+    "title": "That's Why",
+    "artist": "Michael McDonald",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/148bb779819b7ec7632d0d5f669690c5/250x250-000000-80-0-0.jpg",
+    "preview": true
+   }
+  ]
+ },
+ "Mitski": {
+  "name": "Mitski",
+  "fans": 536088,
+  "tracks": [
+   {
+    "id": 2365569495,
+    "title": "My Love Mine All Mine",
+    "artist": "Mitski",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/db69f7d3ea280f1155256705735648cd/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 526540852,
+    "title": "Washing Machine Heart",
+    "artist": "Mitski",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b899e98957cab00d900ada4611c39f7f/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 124889274,
+    "title": "I Bet on Losing Dogs",
+    "artist": "Mitski",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/494fdb6075864c792809c7d9b24d6417/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 116405482,
+    "title": "Francis Forever",
+    "artist": "Mitski",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d5e75753047eb8aa2fd2142c3d2d705c/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 3757419172,
+    "title": "I'll Change for You",
+    "artist": "Mitski",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d1bf640f97aec1447bcff6c81ab92d90/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 116405480,
+    "title": "First Love/Late Spring",
+    "artist": "Mitski",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d5e75753047eb8aa2fd2142c3d2d705c/250x250-000000-80-0-0.jpg",
+    "preview": true
+   }
+  ]
+ },
+ "Modern Talking": {
+  "name": "Modern Talking",
+  "fans": 333498,
+  "tracks": [
+   {
+    "id": 548510,
+    "title": "Brother Louie",
+    "artist": "Modern Talking",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f5ab7814eda8bdbab33e9bb6941655f3/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 74249000,
+    "title": "Cheri Cheri Lady",
+    "artist": "Modern Talking",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e087110af2549642da54098a5c14b7ab/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 548507,
+    "title": "You're My Heart, You're My Soul",
+    "artist": "Modern Talking",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f5ab7814eda8bdbab33e9bb6941655f3/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 972817,
+    "title": "Brother Louie Mix '98 (feat. Eric Singleton)",
+    "artist": "Modern Talking",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/181f3d35a25b715b21655a6289c1a1ec/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 74249002,
+    "title": "Atlantis Is Calling (S.O.S. for Love)",
+    "artist": "Modern Talking",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e087110af2549642da54098a5c14b7ab/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 972816,
+    "title": "You Can Win If You Want",
+    "artist": "Modern Talking",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/181f3d35a25b715b21655a6289c1a1ec/250x250-000000-80-0-0.jpg",
+    "preview": true
+   }
+  ]
+ },
+ "Mora": {
+  "name": "Mora",
+  "fans": 246797,
+  "tracks": [
+   {
+    "id": 1704442327,
+    "title": "LA INOCENTE",
+    "artist": "Mora",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/0385ddab0f03acd721ba2620d122d80a/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 1230481012,
+    "title": "512",
+    "artist": "Mora",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/aeb6974f7292b35f4617720d530a3351/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 889550972,
+    "title": "Una Vez",
+    "artist": "Mora",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/0a6f32569d4785c5ef82f581086f4302/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 2496106391,
+    "title": "HIBIKI",
+    "artist": "Mora",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f840891b70f6e240b8ecaec49346bd6a/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 1704442257,
+    "title": "TUS LÁGRIMAS",
+    "artist": "Mora",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/0385ddab0f03acd721ba2620d122d80a/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 1230480982,
+    "title": "Tuyo",
+    "artist": "Mora",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/aeb6974f7292b35f4617720d530a3351/250x250-000000-80-0-0.jpg",
+    "preview": true
+   }
+  ]
+ },
+ "Myke Towers": {
+  "name": "Myke Towers",
+  "fans": 1717923,
+  "tracks": [
+   {
+    "id": 2159990627,
+    "title": "LALA",
+    "artist": "Myke Towers",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c9e44eae3791dd967caedc538696887b/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 4426893671,
+    "title": "Tremendo Desastre",
+    "artist": "Myke Towers",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/65419013be29854a8751f6f88c79ac83/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 1049272552,
+    "title": "Caramelo",
+    "artist": "Myke Towers",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/fb1e65c3a940a5441eab585a55548bd2/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 2542594411,
+    "title": "LA CAPI",
+    "artist": "Myke Towers",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/afc1539c3fe20a2fed707ba72aacbb05/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 4234189502,
+    "title": "CARITA FELIZ",
+    "artist": "Myke Towers",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/de4199a2a1a8c598b502b4576b9642b4/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 4363070381,
+    "title": "Te Imagino",
+    "artist": "Myke Towers",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/14f498e9332dec9fb8723e7db58182b3/250x250-000000-80-0-0.jpg",
+    "preview": true
+   }
+  ]
+ },
+ "Olivia Rodrigo": {
+  "name": "Olivia Rodrigo",
+  "fans": 1874899,
+  "tracks": [
+   {
+    "id": 4078104881,
+    "title": "stupid song",
+    "artist": "Olivia Rodrigo",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/07d6896c8afea3a87dcf9381c3d0e6c7/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 4389891511,
+    "title": "take me home (4 christmas)",
+    "artist": "Olivia Rodrigo",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/3b4f7d0741014db241921ca018093b30/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 4078104981,
+    "title": "the cure",
+    "artist": "Olivia Rodrigo",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/07d6896c8afea3a87dcf9381c3d0e6c7/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 4348981142,
+    "title": "expectations",
+    "artist": "Olivia Rodrigo",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c3fe022788899cf9b0a41c7cbb27dffd/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 4078104861,
+    "title": "drop dead",
+    "artist": "Olivia Rodrigo",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/07d6896c8afea3a87dcf9381c3d0e6c7/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 4078104921,
+    "title": "maggots for brains",
+    "artist": "Olivia Rodrigo",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/07d6896c8afea3a87dcf9381c3d0e6c7/250x250-000000-80-0-0.jpg",
+    "preview": true
+   }
+  ]
+ },
+ "Pablo Alborán": {
+  "name": "Pablo Alboran",
+  "fans": 950652,
+  "tracks": [
+   {
+    "id": 72089392,
+    "title": "Dónde está el amor (feat. Jesse & Joy)",
+    "artist": "Pablo Alboran",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6a43052703a85939a56bf9b03575bb07/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 398773972,
+    "title": "Saturno",
+    "artist": "Pablo Alboran",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/19f748cee48b63bf0f52f9e54c18908f/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 72089400,
+    "title": "Solamente tú",
+    "artist": "Pablo Alboran",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6a43052703a85939a56bf9b03575bb07/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 983428002,
+    "title": "El Mismo Aire",
+    "artist": "Pablo Alboran",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6881fbdcf147f3d0d82ceea633b93108/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 361103291,
+    "title": "Y, ¿Si Fuera Ella?",
+    "artist": "Pablo Alboran",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/aa62cab83f75384146280779fc4502d2/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 66693262,
+    "title": "Quién",
+    "artist": "Pablo Alboran",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f397f671ae31423ffffd003f169a34b9/250x250-000000-80-0-0.jpg",
+    "preview": true
+   }
+  ]
+ },
+ "Peggy Gou": {
+  "name": "Peggy Gou",
+  "fans": 204287,
+  "tracks": [
+   {
+    "id": 2297911845,
+    "title": "(It Goes Like) Nanana",
+    "artist": "Peggy Gou",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/da81d86b3bc191357af8f86da1ad2751/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 4110611741,
+    "title": "Wo, man",
+    "artist": "Peggy Gou",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c4c1696f82feac0a7fa1e26379b9f7e2/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 3988216121,
+    "title": "Where Do We Go",
+    "artist": "Peggy Gou",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f338a3ba12d7e5241e1fa13ec3a4ceb1/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 4010593821,
+    "title": "I Feel So Free",
+    "artist": "Peggy Gou",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/fdc7a26271d8ee704b3531fa250634ee/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 2444007035,
+    "title": "(It Goes Like) Nanana",
+    "artist": "Peggy Gou",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/da81d86b3bc191357af8f86da1ad2751/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 2199719427,
+    "title": "Starry Night",
+    "artist": "Peggy Gou",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/01f40083d6c5d8d416464e4f000d245b/250x250-000000-80-0-0.jpg",
+    "preview": true
+   }
+  ]
+ },
+ "Peret": {
+  "name": "Peret",
+  "fans": 3026,
+  "tracks": [
+   {
+    "id": 13248749,
+    "title": "Borriquito",
+    "artist": "Peret",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/ea1f2582491527ef6809c99a634ebac1/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 4062172301,
+    "title": "Hola, ¿Cómo Estás?",
+    "artist": "Peret",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f79413883f3083f9200439f51e56f9fe/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 4024491021,
+    "title": "Voy, Voy",
+    "artist": "Peret",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/275bb6b12e4fe33f198329d1ae3ba073/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 499434302,
+    "title": "Una Lagrima",
+    "artist": "Peret",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8221897ebc034428d63b32e0f7b513cc/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 13241721,
+    "title": "Lo Mato",
+    "artist": "Peret",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/853dcecbd98313fe7e729801b4491853/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 13248759,
+    "title": "El Mosquito",
+    "artist": "Peret",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/ea1f2582491527ef6809c99a634ebac1/250x250-000000-80-0-0.jpg",
+    "preview": true
+   }
+  ]
+ },
+ "Phil Collins": {
+  "name": "Phil Collins",
+  "fans": 2871797,
+  "tracks": [
+   {
+    "id": 134036212,
+    "title": "In the Air Tonight",
+    "artist": "Phil Collins",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/73e6481676a8ab3e93f0f7b79a9cff68/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 134036248,
+    "title": "Another Day in Paradise",
+    "artist": "Phil Collins",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/73e6481676a8ab3e93f0f7b79a9cff68/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 134036426,
+    "title": "Against All Odds (Take a Look at Me Now)",
+    "artist": "Phil Collins",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d74bc3362822f21125e1bc5778e3cd13/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 122015000,
+    "title": "One More Night",
+    "artist": "Phil Collins",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/898bc8349e4d55b9282af885975c372b/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 122014992,
+    "title": "Sussudio",
+    "artist": "Phil Collins",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/898bc8349e4d55b9282af885975c372b/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 134036220,
+    "title": "You Can't Hurry Love",
+    "artist": "Phil Collins",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/73e6481676a8ab3e93f0f7b79a9cff68/250x250-000000-80-0-0.jpg",
+    "preview": true
+   }
+  ]
+ },
+ "Phoebe Bridgers": {
+  "name": "Phoebe Bridgers",
+  "fans": 212925,
+  "tracks": [
+   {
+    "id": 4214712642,
+    "title": "The Governor’s Waltz",
+    "artist": "Phoebe Bridgers",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/01971eab99b872cd6afb0110a5b8931d/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 4424438091,
+    "title": "Anything",
+    "artist": "Phoebe Bridgers",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c378db839d3c532ebb9c37f157053815/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 397301612,
+    "title": "Scott Street",
+    "artist": "Phoebe Bridgers",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/2997ab06ce41e0f172ae8033259daf53/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 4214712652,
+    "title": "Bobby",
+    "artist": "Phoebe Bridgers",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/01971eab99b872cd6afb0110a5b8931d/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 4214712632,
+    "title": "Kill Me",
+    "artist": "Phoebe Bridgers",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/01971eab99b872cd6afb0110a5b8931d/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 918599522,
+    "title": "I Know The End",
+    "artist": "Phoebe Bridgers",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9eb3062eebc26c7a131ad6984f53137c/250x250-000000-80-0-0.jpg",
+    "preview": true
+   }
+  ]
+ },
+ "Pink Floyd": {
+  "name": "Pink Floyd",
+  "fans": 6861005,
+  "tracks": [
+   {
+    "id": 116914022,
+    "title": "Time",
+    "artist": "Pink Floyd",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e635a8510c1a74bc089b3566ebbb9cb8/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 116914042,
+    "title": "Wish You Were Here",
+    "artist": "Pink Floyd",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/cb029c785b8d0cd624ddee9d4127ceff/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 116914122,
+    "title": "Comfortably Numb",
+    "artist": "Pink Floyd",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/2bea643b92a8fc6b19a23756f718cbd4/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 116914026,
+    "title": "Money",
+    "artist": "Pink Floyd",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e635a8510c1a74bc089b3566ebbb9cb8/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 116914094,
+    "title": "Another Brick in the Wall, Pt. 2",
+    "artist": "Pink Floyd",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/2bea643b92a8fc6b19a23756f718cbd4/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 116914018,
+    "title": "Breathe (In the Air)",
+    "artist": "Pink Floyd",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e635a8510c1a74bc089b3566ebbb9cb8/250x250-000000-80-0-0.jpg",
+    "preview": true
+   }
+  ]
+ },
+ "Platero y Tu": {
+  "name": "Platero y tú",
+  "fans": 37412,
+  "tracks": [
+   {
+    "id": 683419,
+    "title": "Ramón",
+    "artist": "Platero y tú",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/763292f90ec7ec608af9c86b7ed4f2ca/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 693060,
+    "title": "El roce de tu cuerpo",
+    "artist": "Platero y tú",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/2067993d41a7f83d8ae3e3a8c3465215/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 683434,
+    "title": "Cigarrito",
+    "artist": "Platero y tú",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/763292f90ec7ec608af9c86b7ed4f2ca/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 683433,
+    "title": "Si tú te vas",
+    "artist": "Platero y tú",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/763292f90ec7ec608af9c86b7ed4f2ca/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 683398,
+    "title": "Esa chica tan cara",
+    "artist": "Platero y tú",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/763292f90ec7ec608af9c86b7ed4f2ca/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 705804,
+    "title": "Voy a acabar borracho",
+    "artist": "Platero y tú",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e44159ee9d4bd3c3276165b7b9134f1b/250x250-000000-80-0-0.jpg",
+    "preview": true
+   }
+  ]
+ },
+ "Queen": {
+  "name": "Queen",
+  "fans": 12899863,
+  "tracks": [
+   {
+    "id": 4091937401,
+    "title": "Bohemian Rhapsody",
+    "artist": "Queen",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/0b56f4eee05fa1ea753c5654b2cdb70c/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 4092324041,
+    "title": "Another One Bites The Dust",
+    "artist": "Queen",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/156c197582a4d4b40e17d72b79d3df62/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 4091932171,
+    "title": "Under Pressure (feat. David Bowie)",
+    "artist": "Queen",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/051352b56a65f61a396e22bd5ec0687a/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 4092329741,
+    "title": "Don't Stop Me Now",
+    "artist": "Queen",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/4b8ab9c1f112b63c07e3983b98e98006/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 4091936611,
+    "title": "Somebody To Love",
+    "artist": "Queen",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/5bbfab8ae2def08b9d58932b5e6121a4/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 4091936641,
+    "title": "Killer Queen",
+    "artist": "Queen",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/5bbfab8ae2def08b9d58932b5e6121a4/250x250-000000-80-0-0.jpg",
+    "preview": true
+   }
+  ]
+ },
+ "Quevedo": {
+  "name": "Quevedo",
+  "fans": 305999,
+  "tracks": [
+   {
+    "id": 1811481707,
+    "title": "Quevedo: Bzrp Music Sessions, Vol. 52/66",
+    "artist": "Quevedo",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a0655ddf0892c06b30ff9c0ceedc8db8/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 3382134521,
+    "title": "YO y TÚ",
+    "artist": "Quevedo",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/658ee6bfe04afe1e235587d297002b4f/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 3981853831,
+    "title": "LA GRACIOSA",
+    "artist": "Quevedo",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/2bce86d92eb6fa3d61f486caf8c85455/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 3981853841,
+    "title": "NI BORRACHO",
+    "artist": "Quevedo",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/2bce86d92eb6fa3d61f486caf8c85455/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 2350185445,
+    "title": "Columbia",
+    "artist": "Quevedo",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/eec6fccccb5cdca0db12f5e579d1a94b/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 3368936011,
+    "title": "SOLEAO",
+    "artist": "Quevedo",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/16b67b91829f182cd519119796259333/250x250-000000-80-0-0.jpg",
+    "preview": true
+   }
+  ]
+ },
+ "Rauw Alejandro": {
+  "name": "Rauw Alejandro",
+  "fans": 2149468,
+  "tracks": [
+   {
+    "id": 4292571032,
+    "title": "Macacoa 2000 (from GTAVI: The Album)",
+    "artist": "Rauw Alejandro",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/dc492b8d028525c713a52713b9bb005d/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 3086954731,
+    "title": "Qué Pasaría...",
+    "artist": "Rauw Alejandro",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/73ee2e7a43dbeaa119a62d9a15d28670/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 1563415072,
+    "title": "Desesperados",
+    "artist": "Rauw Alejandro",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a37d5de6838312531d93af97e3e31463/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 1741494387,
+    "title": "Party",
+    "artist": "Rauw Alejandro",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b29d1070377b784384c2456093f96a66/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 1370066842,
+    "title": "Todo De Ti",
+    "artist": "Rauw Alejandro",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/7167a61f54a62c453f4d99ee59c151a4/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 4426893671,
+    "title": "Tremendo Desastre",
+    "artist": "Rauw Alejandro",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/65419013be29854a8751f6f88c79ac83/250x250-000000-80-0-0.jpg",
+    "preview": true
+   }
+  ]
+ },
+ "Rels B": {
+  "name": "Rels B",
+  "fans": 946728,
+  "tracks": [
+   {
+    "id": 3407512021,
+    "title": "TU VAS SIN (fav)",
+    "artist": "Rels B",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a84c45f9f56f7ad97a6d2e4ff5c5b747/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 3118049311,
+    "title": "Te Regalo",
+    "artist": "Rels B",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d6fabc16b2d465e738971d70d0df4e96/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 3243198751,
+    "title": "Corazón Puro",
+    "artist": "Rels B",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/efcccfb4abe7d233b6d06c6f0f5640a5/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 822049022,
+    "title": "A Mí",
+    "artist": "Rels B",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/460dfe68b79a8751019b98245edd1cb2/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 1567098972,
+    "title": "Me Gustas Natural",
+    "artist": "Rels B",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/2f77f998f2e664f60e9dad86ca2d72d0/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 1840161207,
+    "title": "cómo dormiste?",
+    "artist": "Rels B",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/23b591b34483191928bea8d189ef7a1b/250x250-000000-80-0-0.jpg",
+    "preview": true
+   }
+  ]
+ },
+ "Rigoberta Bandini": {
+  "name": "Rigoberta Bandini",
+  "fans": 7658,
+  "tracks": [
+   {
+    "id": 1249977122,
+    "title": "In Spain We Call It Soledad",
+    "artist": "Rigoberta Bandini",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/aeb7382135d9a7b096a6639333407a3f/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 1930972587,
+    "title": "Canciones de Amor a Ti",
+    "artist": "Rigoberta Bandini",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/30ef1b6142f817cef26247cd9813c072/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 2633491942,
+    "title": "Petit bonbon (feat. Rigoberta Bandini)",
+    "artist": "Rigoberta Bandini",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e48502d1ff2aec20647b3416c81121dd/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 1597437002,
+    "title": "Ay Mamá",
+    "artist": "Rigoberta Bandini",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/86afd043d0abf542e24f874f41facd3a/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 1199648862,
+    "title": "Perra",
+    "artist": "Rigoberta Bandini",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/af15d6942a1090c61caf3af345a685cf/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 3013974451,
+    "title": "Contradicción",
+    "artist": "Rigoberta Bandini",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f027a769b2e2df27ebccdbc28b9b49a1/250x250-000000-80-0-0.jpg",
+    "preview": true
+   }
+  ]
+ },
+ "Robe": {
+  "name": "Robe",
+  "fans": 19414,
+  "tracks": [
+   {
+    "id": 3240262871,
+    "title": "Contra Todos",
+    "artist": "Robe",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8932935c0147637a3dbb4cc481a59844/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 3234733021,
+    "title": "El hombre pájaro",
+    "artist": "Robe",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e8f189d9d2271dbe0b00fad621546c5f/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 3263013971,
+    "title": "Nada que perder",
+    "artist": "Robe",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/34940d7ac8dbed16f4284b9ead5f7097/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 3234676971,
+    "title": "Donde Se Rompen las Olas",
+    "artist": "Robe",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/2e1c9382c2497ad44248e4c6bf047b2b/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 3234659241,
+    "title": "Interludio",
+    "artist": "Robe",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a3cf2d96ba9e649c8362de113b1ad896/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 3240262801,
+    "title": "Un Suspiro Acompasado",
+    "artist": "Robe",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8932935c0147637a3dbb4cc481a59844/250x250-000000-80-0-0.jpg",
+    "preview": true
+   }
+  ]
+ },
+ "Rosalía": {
+  "name": "ROSALÍA",
+  "fans": 1075473,
+  "tracks": [
+   {
+    "id": 4303139282,
+    "title": "Where Is Gone?",
+    "artist": "ROSALÍA",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/1c966eee509ca0aef9a0c302d7834512/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 1841999507,
+    "title": "DESPECHÁ",
+    "artist": "ROSALÍA",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b805ed7967bdc65386883cc3790459e7/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 3640140952,
+    "title": "La Perla",
+    "artist": "ROSALÍA",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/0dd6cd0e783f1505cd57778953ab77a1/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 3640140902,
+    "title": "Reliquia",
+    "artist": "ROSALÍA",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/0dd6cd0e783f1505cd57778953ab77a1/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 2200304467,
+    "title": "BESO",
+    "artist": "ROSALÍA",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/47be3894ae3c7fb4d5e86167eed8cbcd/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 3640140892,
+    "title": "Sexo, Violencia y Llantas",
+    "artist": "ROSALÍA",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/0dd6cd0e783f1505cd57778953ab77a1/250x250-000000-80-0-0.jpg",
+    "preview": true
+   }
+  ]
+ },
+ "Rosendo": {
+  "name": "Rosendo",
+  "fans": 21608,
+  "tracks": [
+   {
+    "id": 3891435,
+    "title": "Maneras de vivir",
+    "artist": "Rosendo",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/2ded379e5b5f638960812e197440c622/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 819484232,
+    "title": "No dudaría",
+    "artist": "Rosendo",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d7df90a5feedecaeea084a4d3ad8f605/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 2274678687,
+    "title": "Masculino singular",
+    "artist": "Rosendo",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a179985dede2e092e689f96abcefdd3a/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 3870034,
+    "title": "Flojos de pantalón",
+    "artist": "Rosendo",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/4fe5ce0f14c5ba26acff103f43c806d5/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 1902241527,
+    "title": "Agradecido",
+    "artist": "Rosendo",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f6de59f39302ca82377f313b45e43c57/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 589647742,
+    "title": "Que si vengo que si voy",
+    "artist": "Rosendo",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/ac37f9d60f0b4745e1c8984a3c7b3c60/250x250-000000-80-0-0.jpg",
+    "preview": true
+   }
+  ]
+ },
+ "Rubén Blades": {
+  "name": "Rubén Blades",
+  "fans": 396408,
+  "tracks": [
+   {
+    "id": 686098802,
+    "title": "Pedro Navaja",
+    "artist": "Rubén Blades",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/10aa06f993de6a2a38bf7cb0ac18c3f8/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 70331590,
+    "title": "Amor y Control",
+    "artist": "Rubén Blades",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/295e2b664c592f3e453c988ce4aae616/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 962746932,
+    "title": "Color Esperanza 2020",
+    "artist": "Rubén Blades",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/22d5a413bf8aa7ce5146db9db3a0295e/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 686098782,
+    "title": "Plástico",
+    "artist": "Rubén Blades",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/10aa06f993de6a2a38bf7cb0ac18c3f8/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 1562866872,
+    "title": "Decisiones",
+    "artist": "Rubén Blades",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/3bad3ad37ca31daf36805e9ddfec0972/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 856175,
+    "title": "Jiri Son Bali",
+    "artist": "Rubén Blades",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/7224bc514175d2e3d60559a30e843e44/250x250-000000-80-0-0.jpg",
+    "preview": true
+   }
+  ]
+ },
+ "Sabrina Carpenter": {
+  "name": "Sabrina Carpenter",
+  "fans": 1853985,
+  "tracks": [
+   {
+    "id": 2526407891,
+    "title": "A Nonsense Christmas",
+    "artist": "Sabrina Carpenter",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f6ede1a8e22f17e3af1b6b47caf5d635/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 2743578151,
+    "title": "Espresso",
+    "artist": "Sabrina Carpenter",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e3221287a77eb262944e6528766eeba4/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 2185094157,
+    "title": "Feather",
+    "artist": "Sabrina Carpenter",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/7aaba890ad0aa01f1e809578ad926322/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 3400077541,
+    "title": "Manchild",
+    "artist": "Sabrina Carpenter",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/272cc67ce5d91682cc7281f171241f6c/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 2831602002,
+    "title": "Please Please Please",
+    "artist": "Sabrina Carpenter",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/0fd6e3b346b959a8781ccfa89b63607a/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 3529873491,
+    "title": "Tears",
+    "artist": "Sabrina Carpenter",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c2fd3775c93a906c415f3581b3b06d7e/250x250-000000-80-0-0.jpg",
+    "preview": true
+   }
+  ]
+ },
+ "Saiko": {
+  "name": "SAIKO",
+  "fans": 54821,
+  "tracks": [
+   {
+    "id": 2576502642,
+    "title": "CORLEONE",
+    "artist": "SAIKO",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/989eb3c5cd638298d12aed8bf1489b6f/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 1489803022,
+    "title": "COSAS QUE NO TE DIJE",
+    "artist": "SAIKO",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/509d7534e60f4c4ea1b4f728c78a2765/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 2766940991,
+    "title": "BADGYAL",
+    "artist": "SAIKO",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/43ac4f02629b6cdd95d94ad20f65dc50/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 2424042495,
+    "title": "REINA",
+    "artist": "SAIKO",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e68252ef53f5b405606ac9029c650120/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 2753785761,
+    "title": "YO LO SOÑÉ",
+    "artist": "SAIKO",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/43ac4f02629b6cdd95d94ad20f65dc50/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 3055954221,
+    "title": "Juguete",
+    "artist": "SAIKO",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/3e5ee12196ff6f0638714b1731601047/250x250-000000-80-0-0.jpg",
+    "preview": true
+   }
+  ]
+ },
+ "Sidonie": {
+  "name": "Sidonie",
+  "fans": 21963,
+  "tracks": [
+   {
+    "id": 2641444012,
+    "title": "Instante",
+    "artist": "Sidonie",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/db10fd9faa10400fa738d820ceeb4c00/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 2167429,
+    "title": "Fascinado",
+    "artist": "Sidonie",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a85eb73e1c90708eaace7f2df29d6f08/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 133095188,
+    "title": "Carreteras Infinitas",
+    "artist": "Sidonie",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/62b3ba83624cad9b16024530de4323f7/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 2167441,
+    "title": "Acrobacias en Exopotamia",
+    "artist": "Sidonie",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a85eb73e1c90708eaace7f2df29d6f08/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 133095194,
+    "title": "Atragantarnos",
+    "artist": "Sidonie",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/62b3ba83624cad9b16024530de4323f7/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 2167445,
+    "title": "Tienes Gracia",
+    "artist": "Sidonie",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a85eb73e1c90708eaace7f2df29d6f08/250x250-000000-80-0-0.jpg",
+    "preview": true
+   }
+  ]
+ },
+ "Spandau Ballet": {
+  "name": "Spandau Ballet",
+  "fans": 175085,
+  "tracks": [
+   {
+    "id": 3130319,
+    "title": "True",
+    "artist": "Spandau Ballet",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b88d3c3ad23435fb5b8d52038551c1f6/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 3130318,
+    "title": "Gold",
+    "artist": "Spandau Ballet",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b88d3c3ad23435fb5b8d52038551c1f6/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 7617273,
+    "title": "True",
+    "artist": "Spandau Ballet",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a8d29936225f622cef42f10497c6b56f/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 4566248,
+    "title": "True",
+    "artist": "Spandau Ballet",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b6565ebf5b3cb1863d337083c50331db/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 398706202,
+    "title": "Through the Barricades",
+    "artist": "Spandau Ballet",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d7c20f0eacb24751418f0d3b1f80ec5c/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 3166637,
+    "title": "True",
+    "artist": "Spandau Ballet",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/358202f51a93bab29042e949f19fe0a5/250x250-000000-80-0-0.jpg",
+    "preview": true
+   }
+  ]
+ },
+ "Steely Dan": {
+  "name": "Steely Dan",
+  "fans": 140201,
+  "tracks": [
+   {
+    "id": 1987726127,
+    "title": "Do It Again",
+    "artist": "Steely Dan",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d6dfdac98e19bdec4a121dfb2d3f98fa/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 1987726237,
+    "title": "Reelin' In The Years",
+    "artist": "Steely Dan",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d6dfdac98e19bdec4a121dfb2d3f98fa/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 2556273262,
+    "title": "Hey Nineteen",
+    "artist": "Steely Dan",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/0c8995ada25ec66890ecddd2f2d63e9a/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 2466017615,
+    "title": "Peg",
+    "artist": "Steely Dan",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/69cc1f771bc7a8cf79affdcf14bae380/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 1987726157,
+    "title": "Dirty Work",
+    "artist": "Steely Dan",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d6dfdac98e19bdec4a121dfb2d3f98fa/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 2466017585,
+    "title": "Black Cow",
+    "artist": "Steely Dan",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/69cc1f771bc7a8cf79affdcf14bae380/250x250-000000-80-0-0.jpg",
+    "preview": true
+   }
+  ]
+ },
+ "Survivor": {
+  "name": "Survivor",
+  "fans": 263177,
+  "tracks": [
+   {
+    "id": 576431,
+    "title": "Eye of the Tiger",
+    "artist": "Survivor",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e66b5d3a40f69690c1633afb73cc590c/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 576423,
+    "title": "Burning Heart",
+    "artist": "Survivor",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e66b5d3a40f69690c1633afb73cc590c/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 88611685,
+    "title": "High on You",
+    "artist": "Survivor",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/26760dd342c1c3366438c0470d057db6/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 88611683,
+    "title": "I Can't Hold Back",
+    "artist": "Survivor",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/26760dd342c1c3366438c0470d057db6/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 597042,
+    "title": "The Search Is Over",
+    "artist": "Survivor",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/3cc3585bcc23eb84265ab6fa7cdd8897/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 565823,
+    "title": "Eye of the Tiger",
+    "artist": "Survivor",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/34a371bfe40de33e0a81c12d019c2f7c/250x250-000000-80-0-0.jpg",
+    "preview": true
+   }
+  ]
+ },
+ "Taeko Ohnuki": {
+  "name": "Taeko Ohnuki",
+  "fans": 372,
+  "tracks": [
+   {
+    "id": 433454422,
+    "title": "Atarashii Shirt",
+    "artist": "Taeko Ohnuki",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/953ff8099510fec314ad48c0f15e93f5/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 433518312,
+    "title": "Tokyo Biyori",
+    "artist": "Taeko Ohnuki",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/0808900c5139d77320fb2b2af74eddd9/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 1095005492,
+    "title": "Utsukushii Hito Yo",
+    "artist": "Taeko Ohnuki",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/ad13b1f3c8ba04397c67345771d1e750/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 433518252,
+    "title": "Hamon",
+    "artist": "Taeko Ohnuki",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/0808900c5139d77320fb2b2af74eddd9/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 433518282,
+    "title": "Turkischer Marsch",
+    "artist": "Taeko Ohnuki",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/0808900c5139d77320fb2b2af74eddd9/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 433321292,
+    "title": "Sunao Ni Naritai",
+    "artist": "Taeko Ohnuki",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b7f11b6503e2cc60d23c6063f16c1ba3/250x250-000000-80-0-0.jpg",
+    "preview": true
+   }
+  ]
+ },
+ "Tame Impala": {
+  "name": "Tame Impala",
+  "fans": 1188904,
+  "tracks": [
+   {
+    "id": 4342358342,
+    "title": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard) [From GTAVI: Original Score]",
+    "artist": "Tame Impala",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8772a255e44ebb7acdb7d6ca5030ed5f/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 3602329332,
+    "title": "Loser",
+    "artist": "Tame Impala",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/23b006b2e956536d97612847bbd7a3b7/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 3818963601,
+    "title": "Dracula (with JENNIE)",
+    "artist": "Tame Impala",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b868399da682f34dcd7d98af1c0de80b/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 3567385391,
+    "title": "Dracula",
+    "artist": "Tame Impala",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b428fa5da7496083cd2c2e87b94e2ceb/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 103052662,
+    "title": "The Less I Know The Better",
+    "artist": "Tame Impala",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/de5b9b704cd4ec36f8bf49beb3e17ba2/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 4343840832,
+    "title": "Flower In A Hurricane",
+    "artist": "Tame Impala",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/dc492b8d028525c713a52713b9bb005d/250x250-000000-80-0-0.jpg",
+    "preview": true
+   }
+  ]
+ },
+ "Tatsuro Yamashita": {
+  "name": "Tatsuro Yamashita",
+  "fans": 8516,
+  "tracks": [
+   {
+    "id": 1125498062,
+    "title": "Kiska",
+    "artist": "Tatsuro Yamashita",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a6aee680c3a4c7b0fd6c7bdf624923a4/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 1125498022,
+    "title": "Nostalgia of Island",
+    "artist": "Tatsuro Yamashita",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a6aee680c3a4c7b0fd6c7bdf624923a4/250x250-000000-80-0-0.jpg",
+    "preview": true
+   }
+  ]
+ },
+ "Taylor Swift": {
+  "name": "Taylor Swift",
+  "fans": 12810347,
+  "tracks": [
+   {
+    "id": 3579685431,
+    "title": "The Fate of Ophelia",
+    "artist": "Taylor Swift",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d0bed55a0efb3c5c3ddb3dacda67d9b3/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 4304169612,
+    "title": "Patient Zero",
+    "artist": "Taylor Swift",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/3b43f946f6478daf5233a41414c34067/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 3579685451,
+    "title": "Opalite",
+    "artist": "Taylor Swift",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d0bed55a0efb3c5c3ddb3dacda67d9b3/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 737967292,
+    "title": "Cruel Summer",
+    "artist": "Taylor Swift",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6111c5ab9729c8eac47883e4e50e9cf8/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 4058916481,
+    "title": "I Knew It, I Knew You",
+    "artist": "Taylor Swift",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/3524f60445caca0b06a75c30f1e9817c/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 1976903157,
+    "title": "Anti-Hero",
+    "artist": "Taylor Swift",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f571cb780b339ec087201b1cea53c3d9/250x250-000000-80-0-0.jpg",
+    "preview": true
+   }
+  ]
+ },
+ "Tears For Fears": {
+  "name": "Tears for Fears",
+  "fans": 1205868,
+  "tracks": [
+   {
+    "id": 88845911,
+    "title": "Everybody Wants To Rule The World",
+    "artist": "Tears for Fears",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/5413c924601f881a7209bab7b1909880/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 1090633,
+    "title": "Mad World",
+    "artist": "Tears for Fears",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/67fd78716f6599d41bb28e629f460276/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 424565892,
+    "title": "Head Over Heels",
+    "artist": "Tears for Fears",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/daa2caead59575a02daaa6ba32da2b1f/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 88845907,
+    "title": "Shout",
+    "artist": "Tears for Fears",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/5413c924601f881a7209bab7b1909880/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 88845919,
+    "title": "Head Over Heels",
+    "artist": "Tears for Fears",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/5413c924601f881a7209bab7b1909880/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 420895932,
+    "title": "Until I Drown",
+    "artist": "Tears for Fears",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/07c1d9ea8765b5f7c12df99954638bb6/250x250-000000-80-0-0.jpg",
+    "preview": true
+   }
+  ]
+ },
+ "The Doors": {
+  "name": "The Doors",
+  "fans": 3821447,
+  "tracks": [
+   {
+    "id": 65445466,
+    "title": "Riders on the Storm",
+    "artist": "The Doors",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/03f8ae4438cbf73c1e1cc435123deb72/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 3614126,
+    "title": "The Crystal Ship",
+    "artist": "The Doors",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a58f4c70b9c51b8902be3f2e875155fe/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 3614124,
+    "title": "Break on Through (To the Other Side)",
+    "artist": "The Doors",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a58f4c70b9c51b8902be3f2e875155fe/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 3614129,
+    "title": "Light My Fire",
+    "artist": "The Doors",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a58f4c70b9c51b8902be3f2e875155fe/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 670804,
+    "title": "Roadhouse Blues",
+    "artist": "The Doors",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c184f52f4f8ba778a2809a32c287e0a5/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 3614134,
+    "title": "The End",
+    "artist": "The Doors",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a58f4c70b9c51b8902be3f2e875155fe/250x250-000000-80-0-0.jpg",
+    "preview": true
+   }
+  ]
+ },
+ "The Police": {
+  "name": "The Police",
+  "fans": 3351718,
+  "tracks": [
+   {
+    "id": 2525864,
+    "title": "Every Breath You Take",
+    "artist": "The Police",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/316afdaed93c4a18cf730389648d03d6/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 2525861,
+    "title": "Message In A Bottle",
+    "artist": "The Police",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/316afdaed93c4a18cf730389648d03d6/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 2525877,
+    "title": "Roxanne",
+    "artist": "The Police",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/316afdaed93c4a18cf730389648d03d6/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 665711142,
+    "title": "Don't Stand So Close To Me",
+    "artist": "The Police",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6912891495ef483bd909718c32711b7d/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 2525869,
+    "title": "Every Little Thing She Does Is Magic",
+    "artist": "The Police",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/316afdaed93c4a18cf730389648d03d6/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 2525870,
+    "title": "De Do Do Do, De Da Da Da",
+    "artist": "The Police",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/316afdaed93c4a18cf730389648d03d6/250x250-000000-80-0-0.jpg",
+    "preview": true
+   }
+  ]
+ },
+ "The Rolling Stones": {
+  "name": "The Rolling Stones",
+  "fans": 7144898,
+  "tracks": [
+   {
+    "id": 7818900,
+    "title": "Paint It, Black",
+    "artist": "The Rolling Stones",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/3aed94e2a791cd0f1a3ec5c306f65e9e/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 4125592,
+    "title": "Start Me Up",
+    "artist": "The Rolling Stones",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b30759c8c8163d3f25aa10e27d873607/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 9914834,
+    "title": "Gimme Shelter",
+    "artist": "The Rolling Stones",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/966fa939bd79e15d413abf0764f8a3b5/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 14458095,
+    "title": "Beast Of Burden",
+    "artist": "The Rolling Stones",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/4daeaee9a15329dc861f62976d0cbb7c/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 9956063,
+    "title": "Sympathy For The Devil",
+    "artist": "The Rolling Stones",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/007ca308040f3efeff845f2fb4e87a2a/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 7677778,
+    "title": "(I Can't Get No) Satisfaction",
+    "artist": "The Rolling Stones",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/0d3be6936cd5a5e81db72f04ed75e4fb/250x250-000000-80-0-0.jpg",
+    "preview": true
+   }
+  ]
+ },
+ "The Smiths": {
+  "name": "The Smiths",
+  "fans": 1516965,
+  "tracks": [
+   {
+    "id": 5093617,
+    "title": "There Is a Light That Never Goes Out",
+    "artist": "The Smiths",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d1005397b8a3a743fb0c8aad35f42db3/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 5093609,
+    "title": "How Soon Is Now?",
+    "artist": "The Smiths",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d1005397b8a3a743fb0c8aad35f42db3/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 416477062,
+    "title": "Bigmouth Strikes Again",
+    "artist": "The Smiths",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8fbb2d7d0b51c4e74fd3c99b680abc10/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 13785967,
+    "title": "I Know It's Over",
+    "artist": "The Smiths",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/7ca9c4c9988765720bf3b722e101d2c3/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 13786019,
+    "title": "Heaven Knows I'm Miserable Now",
+    "artist": "The Smiths",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8252e9d1e87b9048ea1252f29bce2c5b/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 13786047,
+    "title": "Please, Please, Please, Let Me Get What I Want",
+    "artist": "The Smiths",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/75ba5f16ccf6284d129a7fe837220e5a/250x250-000000-80-0-0.jpg",
+    "preview": true
+   }
+  ]
+ },
+ "The Strokes": {
+  "name": "The Strokes",
+  "fans": 1765450,
+  "tracks": [
+   {
+    "id": 921027292,
+    "title": "The Adults Are Talking",
+    "artist": "The Strokes",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/523ac3e61759f365b9306fc44dd53eea/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 14880812,
+    "title": "Reptilia",
+    "artist": "The Strokes",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/3d1246b483aefa9bd0bcd07dfc926be8/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 4170333152,
+    "title": "Lonely in the Future",
+    "artist": "The Strokes",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/47378e1fa6deeac44c86a815f5b07b3d/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 15615270,
+    "title": "Last Nite",
+    "artist": "The Strokes",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/99bfc862c81431e2b794f45b8d627ab0/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 15615269,
+    "title": "Someday",
+    "artist": "The Strokes",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/99bfc862c81431e2b794f45b8d627ab0/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 921027372,
+    "title": "Ode To The Mets",
+    "artist": "The Strokes",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/523ac3e61759f365b9306fc44dd53eea/250x250-000000-80-0-0.jpg",
+    "preview": true
+   }
+  ]
+ },
+ "Toto": {
+  "name": "Toto",
+  "fans": 992040,
+  "tracks": [
+   {
+    "id": 1079668,
+    "title": "Africa",
+    "artist": "Toto",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/153332e88a14255a8c3d5959a5a21882/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 1081145,
+    "title": "Georgy Porgy",
+    "artist": "Toto",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/18a61113ea28b3261a97c6ca167f00ba/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 1079628,
+    "title": "Rosanna",
+    "artist": "Toto",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/153332e88a14255a8c3d5959a5a21882/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 5404549,
+    "title": "Africa",
+    "artist": "Toto",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/65689ec5162126a39cf7bff42a28ba50/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 1079665,
+    "title": "I Won't Hold You Back",
+    "artist": "Toto",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/153332e88a14255a8c3d5959a5a21882/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 1080115,
+    "title": "I'll Be Over You",
+    "artist": "Toto",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/386de9b358775a552385047836c667f8/250x250-000000-80-0-0.jpg",
+    "preview": true
+   }
+  ]
+ },
+ "Triángulo de Amor Bizarro": {
+  "name": "Triángulo de Amor Bizarro",
+  "fans": 6779,
+  "tracks": [
+   {
+    "id": 1934869997,
+    "title": "TAB es Leal x [Triángulo de Amor Bizarro]",
+    "artist": "Triángulo de Amor Bizarro",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c69961ea13bf42c583d3e1b00cc7e9cb/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 2997062441,
+    "title": "De la Monarquía a la Criptocracia",
+    "artist": "Triángulo de Amor Bizarro",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/ab846414f71598b6567d4e5bcece9259/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 3441911161,
+    "title": "Asmr para Ti",
+    "artist": "Triángulo de Amor Bizarro",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/34a269b4e17928aad937891a27a33949/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 3542121601,
+    "title": "Baila Sumeria",
+    "artist": "Triángulo de Amor Bizarro",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c175c7fde5069e019aeaafefa0deafd0/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 3508445781,
+    "title": "El Fantasma de la Transición",
+    "artist": "Triángulo de Amor Bizarro",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/3828e04f0495fbf92867f51072bb0e70/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 2968695981,
+    "title": "Vigilantes del Espejo",
+    "artist": "Triángulo de Amor Bizarro",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e365f575ddce2f98019f6dcc53342c8f/250x250-000000-80-0-0.jpg",
+    "preview": true
+   }
+  ]
+ },
+ "Vetusta Morla": {
+  "name": "Vetusta Morla",
+  "fans": 82920,
+  "tracks": [
+   {
+    "id": 409973922,
+    "title": "Te lo Digo a Ti",
+    "artist": "Vetusta Morla",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/086a918bda7a4393606b92c29ac81d78/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 342732961,
+    "title": "Golpe Maestro",
+    "artist": "Vetusta Morla",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e8fd77b3ac3b2e9172d2228879d439f7/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 345809021,
+    "title": "Lo Que Te Hace Grande",
+    "artist": "Vetusta Morla",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/48031e69eae5e84b8e0b04031955651e/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 345806681,
+    "title": "Copenhague",
+    "artist": "Vetusta Morla",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/47db6dd76190dabbec670bd7c0c9d35e/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 342733091,
+    "title": "Un Día en el Mundo",
+    "artist": "Vetusta Morla",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e8fd77b3ac3b2e9172d2228879d439f7/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 345809071,
+    "title": "Maldita Dulzura",
+    "artist": "Vetusta Morla",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/48031e69eae5e84b8e0b04031955651e/250x250-000000-80-0-0.jpg",
+    "preview": true
+   }
+  ]
+ },
+ "Viva Suecia": {
+  "name": "Viva Suecia",
+  "fans": 12538,
+  "tracks": [
+   {
+    "id": 3233079941,
+    "title": "Dolor y Gloria",
+    "artist": "Viva Suecia",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e9befa973cfb9896b0b9b029850c5ada/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 4394644601,
+    "title": "Mala Prensa",
+    "artist": "Viva Suecia",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9abfb104a28a9d4b9ae62825c84be5b4/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 4013438271,
+    "title": "Dolor y Gloria",
+    "artist": "Viva Suecia",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/995e151a3f060bfd29309eb2e7559ca8/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 1939440227,
+    "title": "Hablar De Nada",
+    "artist": "Viva Suecia",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e3cd6794fa280b147aa957c2df20cfb1/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 3250122131,
+    "title": "Lo Que Te Mereces",
+    "artist": "Viva Suecia",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/50e1d97f74770f586273d181af5f2924/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 1757028917,
+    "title": "Justo Cuando El Mundo Apriete",
+    "artist": "Viva Suecia",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/446c9a05e2d0cbbe07dd53d1f3883b9a/250x250-000000-80-0-0.jpg",
+    "preview": true
+   }
+  ]
+ },
+ "Wham!": {
+  "name": "Wham!",
+  "fans": 375508,
+  "tracks": [
+   {
+    "id": 15189062,
+    "title": "Everything She Wants",
+    "artist": "Wham!",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/3c1858a4aa5d732a60c8cfcf424f24ef/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 15194531,
+    "title": "Wake Me Up Before You Go-Go",
+    "artist": "Wham!",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/3c1858a4aa5d732a60c8cfcf424f24ef/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 1036590,
+    "title": "Last Christmas",
+    "artist": "Wham!",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/02a714c827c267c60b3d3d99ab4499a4/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 1073437,
+    "title": "Club Tropicana",
+    "artist": "Wham!",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/76709d80f4ab2ac9c714c46affb5f731/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 15189070,
+    "title": "Freedom",
+    "artist": "Wham!",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/3c1858a4aa5d732a60c8cfcf424f24ef/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 15190743,
+    "title": "If You Were There",
+    "artist": "Wham!",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/3c1858a4aa5d732a60c8cfcf424f24ef/250x250-000000-80-0-0.jpg",
+    "preview": true
+   }
+  ]
+ },
+ "Whitesnake": {
+  "name": "Whitesnake",
+  "fans": 632722,
+  "tracks": [
+   {
+    "id": 3746036982,
+    "title": "Is This Love",
+    "artist": "Whitesnake",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a31ad1ee3e26552b6cd82d568b299f5b/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 3746036962,
+    "title": "Here I Go Again",
+    "artist": "Whitesnake",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a31ad1ee3e26552b6cd82d568b299f5b/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 3746038472,
+    "title": "Still Of The Night",
+    "artist": "Whitesnake",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/89cfd0ebcb3487d388777cf468dc78ed/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 3746038482,
+    "title": "Give Me All Your Love",
+    "artist": "Whitesnake",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/89cfd0ebcb3487d388777cf468dc78ed/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 3746038532,
+    "title": "Looking For Love",
+    "artist": "Whitesnake",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/89cfd0ebcb3487d388777cf468dc78ed/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 3746035122,
+    "title": "Slow An' Easy",
+    "artist": "Whitesnake",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c5f33a832ae4e4b4631448d6a49793a2/250x250-000000-80-0-0.jpg",
+    "preview": true
+   }
+  ]
+ },
+ "Willie Colón": {
+  "name": "Willie Colón",
+  "fans": 476715,
+  "tracks": [
+   {
+    "id": 6237251,
+    "title": "Idilio",
+    "artist": "Willie Colón",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/15dfddf73b314c609283e9f9a76668e2/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 686077142,
+    "title": "Oh Qué Será?",
+    "artist": "Willie Colón",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9371938ea5dc0c4ba7b7be2c96525778/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 686077162,
+    "title": "El Gran Varón",
+    "artist": "Willie Colón",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9371938ea5dc0c4ba7b7be2c96525778/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 6237257,
+    "title": "Talento De Televisión",
+    "artist": "Willie Colón",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/15dfddf73b314c609283e9f9a76668e2/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 686098802,
+    "title": "Pedro Navaja",
+    "artist": "Willie Colón",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/10aa06f993de6a2a38bf7cb0ac18c3f8/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 686087472,
+    "title": "Aires De Navidad",
+    "artist": "Willie Colón",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/3a758d939a56aa10e5fecdb1668545bb/250x250-000000-80-0-0.jpg",
+    "preview": true
+   }
+  ]
+ },
+ "Zahara": {
+  "name": "Zahara",
+  "fans": 30374,
+  "tracks": [
+   {
+    "id": 3246548791,
+    "title": "Con las Ganas",
+    "artist": "Zahara",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8a963b65cfce8bf1ccba9c1a4b0d3685/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 3265332391,
+    "title": "Yo solo quería escribir una canción de amor",
+    "artist": "Zahara",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/2cf5c73cf4ba7d8805f308e73476e72b/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 2979456381,
+    "title": "MOVIMIENTO NATURAL",
+    "artist": "Zahara",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/302b4c8c033ad8ba68c55d13e1836893/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 3240256241,
+    "title": "El Frío",
+    "artist": "Zahara",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/828d876924d8bbddcb9b9d29224a2cc3/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 4229965,
+    "title": "Con Las Ganas",
+    "artist": "Zahara",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/79850745f8ba320d77b9b42c8bea6c7d/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 3254620831,
+    "title": "berlin U5 (REPUTA)",
+    "artist": "Zahara",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/04c0099a45f57116b8db10d6d9114b98/250x250-000000-80-0-0.jpg",
+    "preview": true
+   }
+  ]
+ },
+ "a-ha": {
+  "name": "a-ha",
+  "fans": 1190624,
+  "tracks": [
+   {
+    "id": 664107,
+    "title": "Take on Me",
+    "artist": "a-ha",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e0ce8977ab98d73bcea00fc838ece034/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 664115,
+    "title": "The Sun Always Shines on T.V.",
+    "artist": "a-ha",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e0ce8977ab98d73bcea00fc838ece034/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 6463613,
+    "title": "Crying in the Rain",
+    "artist": "a-ha",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c79804ef54033e72fb62167f4598ef25/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 4094807,
+    "title": "The Living Daylights",
+    "artist": "a-ha",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c5607f2b8cf53b750a2a91b1b24a5af7/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 664110,
+    "title": "Hunting High and Low",
+    "artist": "a-ha",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e0ce8977ab98d73bcea00fc838ece034/250x250-000000-80-0-0.jpg",
+    "preview": true
+   },
+   {
+    "id": 432951302,
+    "title": "Take On Me",
+    "artist": "a-ha",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/1a28cc1fde787f09921e900ac60c84bf/250x250-000000-80-0-0.jpg",
+    "preview": true
+   }
+  ]
+ }
+}

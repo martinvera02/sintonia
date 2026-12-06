@@ -90,6 +90,15 @@ export default function Admin() {
           ))}
         </section>
       )}
+      {stats?.demo > 0 && (
+        <div className="demo-bar">
+          <div>
+            <strong>{stats.demo} perfiles de demo</strong>
+            <span>Solo los ve moderación. Bórralos antes de abrir la app al público.</span>
+          </div>
+          <button className="btn danger-ghost" onClick={() => setAction({ kind: 'purge', report: { reported_name: 'demo' } })}>Borrar demo</button>
+        </div>
+      )}
       {stats?.por_provincia?.length > 0 && (
         <p className="fine provinces-line">
           {stats.por_provincia.map((p) => `${p.provincia} ${p.n}`).join(', ')}
@@ -172,14 +181,18 @@ function ActionSheet({ action, onClose, onDone }) {
   useEffect(() => { setReason(''); setConfirm(''); setError(''); }, [action]);
 
   const r = action?.report;
-  const isDelete = action?.kind === 'delete';
+  const isPurge = action?.kind === 'purge';
+  const isDelete = action?.kind === 'delete' || isPurge;
 
   async function run(e) {
     e.preventDefault();
     setBusy(true);
     setError('');
     try {
-      if (isDelete) {
+      if (isPurge) {
+        const n = await rpc('admin_purge_demo', {}, { retries: 0 });
+        onDone(`${n} perfiles de demo borrados`);
+      } else if (isDelete) {
         await rpc('admin_delete_user', { p_user: r.reported_id }, { retries: 0 });
         onDone(`Cuenta de ${r.reported_name} borrada`);
       } else {
@@ -194,13 +207,15 @@ function ActionSheet({ action, onClose, onDone }) {
   }
 
   return (
-    <Sheet open={!!action} onClose={() => !busy && onClose()} label={isDelete ? 'Borrar cuenta' : 'Suspender'}>
+    <Sheet open={!!action} onClose={() => !busy && onClose()} label={isPurge ? 'Borrar demo' : isDelete ? 'Borrar cuenta' : 'Suspender'}>
       {r && (
         <form className="sheet-body" onSubmit={run}>
-          <h2 className="sheet-title">{isDelete ? `Borrar la cuenta de ${r.reported_name}` : `Suspender a ${r.reported_name}`}</h2>
+          <h2 className="sheet-title">{isPurge ? 'Borrar todos los perfiles de demo' : isDelete ? `Borrar la cuenta de ${r.reported_name}` : `Suspender a ${r.reported_name}`}</h2>
           {isDelete ? (
             <>
-              <p className="lead">Se borra todo al momento y no se puede deshacer. Reserva esto para casos graves: en la mayoría basta con suspender.</p>
+              <p className="lead">{isPurge
+                ? 'Se borran los perfiles de demo con su música, likes, matches, partidas y denuncias. Tu cuenta y la de usuarios reales no se tocan.'
+                : 'Se borra todo al momento y no se puede deshacer. Reserva esto para casos graves: en la mayoría basta con suspender.'}</p>
               <label className="field">
                 <span>Escribe <b>borrar</b> para confirmar</span>
                 <input value={confirm} onChange={(e) => setConfirm(e.target.value)} autoCapitalize="none" autoComplete="off" />
@@ -220,7 +235,7 @@ function ActionSheet({ action, onClose, onDone }) {
           <div className="sheet-actions">
             <button type="button" className="btn ghost" onClick={onClose}>Cancelar</button>
             <button className="btn danger" disabled={busy || (isDelete && confirm.trim().toLowerCase() !== 'borrar')}>
-              {busy ? 'Aplicando…' : isDelete ? 'Borrar para siempre' : 'Suspender'}
+              {busy ? 'Aplicando…' : isPurge ? 'Borrar demo' : isDelete ? 'Borrar para siempre' : 'Suspender'}
             </button>
           </div>
         </form>
