@@ -15,6 +15,8 @@ import Game from './pages/Game';
 import Profile from './pages/Profile';
 import Invite from './pages/Invite';
 import Legal from './pages/Legal';
+import Admin from './pages/Admin';
+import { LEGAL } from './lib/legal';
 
 const needsConsent = (p) => !p.terms_accepted_at || (p.mode !== 'amistad' && !p.sensitive_consent_at);
 
@@ -58,6 +60,20 @@ export default function App() {
   }
 
   if (!profile) return <Onboarding />;
+
+  if (profile.suspended_at) {
+    return (
+      <div className="fatal">
+        <Logo onDark />
+        <div className="fatal-body">
+          <h1>Tu cuenta está suspendida</h1>
+          <p>{profile.suspension_reason ? `Motivo: ${profile.suspension_reason}.` : 'Ha incumplido las normas de convivencia.'} Mientras dure, nadie puede verte ni conectar contigo.</p>
+          <p>Si crees que es un error, escribe a {LEGAL.contact}.</p>
+          <button className="btn signal big" onClick={signOut}>Cerrar sesión</button>
+        </div>
+      </div>
+    );
+  }
   if (needsConsent(profile)) return <ConsentGate />;
 
   // Sin música importada no se puede calcular nada: forzamos el paso
@@ -79,6 +95,7 @@ export default function App() {
         <Route path="/perfil" element={<Profile />} />
         <Route path="/importar" element={<ImportMusic />} />
         <Route path="/s/:code" element={<Invite />} />
+        <Route path="/admin" element={<Admin />} />
         <Route path="*" element={<Navigate to="/" replace />} />
       </Route>
     </Routes>

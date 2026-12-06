@@ -437,3 +437,27 @@ textarea { resize: none; line-height: 1.45; }
 .push-card .error { color: #FF9A9E; }
 .push-close { position: absolute; top: 0.6rem; right: 0.6rem; width: 36px; height: 36px; border: 0; border-radius: 50%; background: rgba(255, 255, 255, 0.1); color: var(--white); display: grid; place-items: center; cursor: pointer; }
 .account-row small.error { color: var(--bad); }
+
+/* ---------- Moderación ---------- */
+.screen > section.stats, .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.5rem; margin: 0.4rem 0 0.8rem; }
+.stats div { background: var(--white); border-radius: var(--r-s); padding: 0.75rem 0.6rem; display: flex; flex-direction: column; gap: 0.15rem; }
+.stats strong { font-family: var(--display); font-weight: 800; font-size: 1.45rem; letter-spacing: -0.04em; color: var(--onda); line-height: 1; }
+.stats span { font-size: 0.75rem; color: var(--ink-2); line-height: 1.25; }
+.stats .warn strong { color: var(--bad); }
+@media (max-width: 420px) { .stats { grid-template-columns: repeat(2, 1fr); } }
+.provinces-line { margin-bottom: 1.8rem; }
+.admin-head { display: flex; align-items: center; gap: 0.7rem; margin-bottom: 0.8rem; }
+.admin-head .subtitle { margin: 0; }
+.report-list { list-style: none; padding: 0; margin: 1rem 0 0; display: flex; flex-direction: column; gap: 0.9rem; }
+.report { background: var(--white); border-radius: var(--r-m); padding: 1.05rem; display: flex; flex-direction: column; gap: 0.6rem; }
+.report-top { display: flex; justify-content: space-between; gap: 0.8rem; align-items: flex-start; }
+.report-top > div:first-child { display: flex; flex-direction: column; min-width: 0; }
+.report-top small { color: var(--ink-2); }
+.report-tags { display: flex; gap: 0.35rem; flex-wrap: wrap; justify-content: flex-end; }
+.report-bio { font-style: italic; color: var(--ink-2); font-size: 0.92rem; }
+.report blockquote { margin: 0; padding: 0.7rem 0.9rem; background: var(--paper); border-radius: var(--r-s); line-height: 1.45; border-left: 4px solid var(--bad); }
+.report-actions { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.3rem; }
+.report-actions .btn { padding: 0.6rem 0.95rem; font-size: 0.9rem; }
+.admin-link { display: flex; flex-direction: column; gap: 0.15rem; margin-top: 2rem; padding: 1rem 1.1rem; border-radius: var(--r-m); background: var(--ink); color: var(--white); text-decoration: none; }
+.admin-link strong { color: var(--senal); font-family: var(--display); font-weight: 700; }
+.admin-link span { font-size: 0.88rem; color: rgba(255, 255, 255, 0.8); }

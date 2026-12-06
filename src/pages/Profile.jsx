@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { AnimatePresence, motion } from 'framer-motion';
 import { useAuth } from '../context/AuthContext';
-import { supabase } from '../lib/supabase';
+import { rpc, supabase } from '../lib/supabase';
 import ProfileForm from '../components/ProfileForm';
 import AccountSettings from '../components/AccountSettings';
 import ShareLink from '../components/ShareLink';
@@ -15,6 +15,8 @@ export default function Profile() {
   const [instagram, setInstagram] = useState(null);
   const [artists, setArtists] = useState([]);
   const [toast, setToast] = useState('');
+  const [isAdmin, setIsAdmin] = useState(false);
+  useEffect(() => { rpc('is_admin', {}, { retries: 0 }).then(setIsAdmin).catch(() => {}); }, []);
   const showToast = (msg) => { setToast(msg); setTimeout(() => setToast(''), 2200); };
 
   useEffect(() => {
@@ -75,6 +77,13 @@ export default function Profile() {
           />
         )}
       </section>
+
+      {isAdmin && (
+        <Link className="admin-link" to="/admin">
+          <strong>Panel de moderación</strong>
+          <span>Denuncias, suspensiones y métricas</span>
+        </Link>
+      )}
 
       <AccountSettings onToast={showToast} />
 
