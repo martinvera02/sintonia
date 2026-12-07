@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
 import { supabase } from '../lib/supabase';
@@ -7,6 +7,8 @@ import { humanError } from '../lib/errors';
 import Wave from '../components/Wave';
 import PasswordField, { MIN_PASSWORD, passwordScore } from '../components/PasswordField';
 import { CountUp, Logo, ease, spring } from '../components/ui';
+import LandingSections from '../components/LandingSections';
+import { LEGAL } from '../lib/legal';
 
 // Modos del panel:
 // signin  → email + contraseña
@@ -31,7 +33,10 @@ export default function Login() {
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
   const [confirm, setConfirm] = useState('');
-  const [accept, setAccept] = useState(false);
+  const [adult, setAdult] = useState(false);
+  const [terms, setTerms] = useState(false);
+  const [respect, setRespect] = useState(false);
+  const panelRef = useRef(null);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState('');
   const [cooldown, setCooldown] = useState(0);
@@ -94,12 +99,18 @@ export default function Login() {
     if (password.length < MIN_PASSWORD) return setError(`La contraseña debe tener al menos ${MIN_PASSWORD} caracteres.`);
     if (passwordScore(password) < 2) return setError('Esa contraseña es floja. Hazla más larga o mezcla números y símbolos.');
     if (password !== confirm) return setError('Las contraseñas no coinciden.');
-    if (!accept) return setError('Tienes que confirmar que eres mayor de 18 años.');
+    if (!adult) return setError('Sintonía es solo para mayores de 18 años.');
+    if (!terms) return setError('Para crear la cuenta tienes que aceptar las condiciones y la política de privacidad.');
+    if (!respect) return setError('Tienes que comprometerte a tratar a los demás con respeto.');
     run(async () => {
       const { data, error } = await supabase.auth.signUp({
         email: email.trim(),
         password,
-        options: { emailRedirectTo: redirect },
+        options: {
+          emailRedirectTo: redirect,
+          // Constancia de lo que aceptó al registrarse (y de qué versión de las condiciones)
+          data: { age_confirmed: true, terms_version: LEGAL.version, community_pledge: true, accepted_at: new Date().toISOString() },
+        },
       });
       if (error) throw error;
       // Supabase no avisa si el email ya existe (para no filtrar cuentas): devuelve un usuario sin identidades
@@ -169,6 +180,7 @@ export default function Login() {
         <Logo onDark />
       </div>
 
+      <div className="landing-main">
       <section className="landing-hero">
         <motion.h1 initial={{ opacity: 0, y: 24 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8, ease }}>
           {inviter ? `${inviter.display_name} quiere saber cuánta sintonía tenéis.` : 'Alguien en tu provincia escucha lo mismo que tú.'}
@@ -188,7 +200,7 @@ export default function Login() {
         </motion.p>
       </section>
 
-      <motion.section className="landing-panel" layout
+      <motion.section className="landing-panel" layout ref={panelRef} id="acceso"
         initial={{ y: 60, opacity: 0 }} animate={{ y: 0, opacity: 1 }} transition={{ delay: 0.6, duration: 0.7, ease }}>
 
         {(mode === 'signin' || mode === 'signup') && (
@@ -225,10 +237,21 @@ export default function Login() {
                 {emailField}
                 <PasswordField value={password} onChange={setPassword} meter autoComplete="new-password" />
                 <PasswordField label="Repite la contraseña" value={confirm} onChange={setConfirm} autoComplete="new-password" />
-                <label className="check">
-                  <input type="checkbox" checked={accept} onChange={(e) => setAccept(e.target.checked)} />
-                  <span>Tengo 18 años o más.</span>
-                </label>
+                <fieldset className="pledges">
+                  <legend>Antes de entrar</legend>
+                  <label className="check">
+                    <input type="checkbox" checked={adult} onChange={(e) => setAdult(e.target.checked)} />
+                    <span>Tengo 18 años o más.</span>
+                  </label>
+                  <label className="check">
+                    <input type="checkbox" checked={terms} onChange={(e) => setTerms(e.target.checked)} />
+                    <span>Acepto las <Link to="/terminos">condiciones</Link> y la <Link to="/privacidad">política de privacidad</Link>.</span>
+                  </label>
+                  <label className="check">
+                    <input type="checkbox" checked={respect} onChange={(e) => setRespect(e.target.checked)} />
+                    <span>Trataré a los demás con respeto. Sé que las cuentas que acosan, mienten sobre su edad o se hacen pasar por otra persona se suspenden.</span>
+                  </label>
+                </fieldset>
                 {error && <p className="error" role="alert">{error}</p>}
                 <button className="btn primary big" disabled={busy}>{busy ? 'Creando cuenta…' : 'Crear cuenta'}</button>
               </form>
@@ -271,6 +294,13 @@ export default function Login() {
           <Link to="/terminos">Condiciones</Link>
         </nav>
       </motion.section>
+      </div>
+
+      <LandingSections onSignup={() => {
+        go('signup');
+        panelRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        setTimeout(() => panelRef.current?.querySelector('input[type="email"]')?.focus({ preventScroll: true }), 500);
+      }} />
     </div>
   );
 }

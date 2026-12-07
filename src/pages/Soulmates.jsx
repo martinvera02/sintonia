@@ -166,6 +166,8 @@ export default function Soulmates() {
   );
 }
 
+const REPORT_REASONS = ['Parece menor de edad', 'Perfil falso', 'Me ha molestado', 'Contenido ofensivo'];
+
 export function BlockSheet({ person, onClose, onBlocked }) {
   const [reason, setReason] = useState('');
   const [busy, setBusy] = useState(false);
@@ -191,6 +193,11 @@ export function BlockSheet({ person, onClose, onBlocked }) {
         <div className="sheet-body">
           <h2 className="sheet-title">Bloquear a {person.display_name}</h2>
           <p className="lead">No volveréis a aparecer el uno al otro y se deshace cualquier match.</p>
+          <div className="report-reasons" role="group" aria-label="Motivos frecuentes">
+            {REPORT_REASONS.map((r) => (
+              <button key={r} type="button" aria-pressed={reason === r} onClick={() => setReason(reason === r ? '' : r)}>{r}</button>
+            ))}
+          </div>
           <label className="field">
             <span>Si quieres denunciarle, cuéntanos por qué <em>opcional</em></span>
             <textarea rows={2} maxLength={500} value={reason} onChange={(e) => setReason(e.target.value)} />

@@ -30,12 +30,34 @@ test.describe('acceso', () => {
     await expect(page.getByRole('alert')).toHaveText('Las contraseñas no coinciden.');
     await pw2.fill('Sintonia2026!');
     await page.getByRole('button', { name: 'Crear cuenta', exact: true }).click();
-    await expect(page.getByRole('alert')).toContainText('18 años');
+    await expect(page.getByRole('alert')).toHaveText('Sintonía es solo para mayores de 18 años.');
     await page.getByText('Tengo 18 años o más.').click();
+    await page.getByRole('button', { name: 'Crear cuenta', exact: true }).click();
+    await expect(page.getByRole('alert')).toContainText('aceptar las condiciones');
+    await page.getByRole('checkbox', { name: /Acepto las condiciones/ }).check();
+    await page.getByRole('button', { name: 'Crear cuenta', exact: true }).click();
+    await expect(page.getByRole('alert')).toContainText('con respeto');
+    await page.getByRole('checkbox', { name: /Trataré a los demás con respeto/ }).check();
     await page.getByRole('button', { name: 'Crear cuenta', exact: true }).click();
     await expect(page.getByRole('heading', { name: 'Confirma tu email' })).toBeVisible();
     await expect(page.getByRole('button', { name: /Reenviar en \d+ s/ })).toBeDisabled();
     expect(called(state, 'auth:signup')).toHaveLength(1);
+    expect(called(state, 'auth:signup')[0].args.data).toMatchObject({ age_confirmed: true, community_pledge: true, terms_version: expect.any(String) });
+  });
+
+  test('portada: escaparate, preguntas frecuentes y «Empieza ahora» lleva al registro', async ({ page }) => {
+    await mockSupabase(page, { loggedIn: false });
+    await page.goto('/');
+    await expect(page.locator('.phone')).toContainText('Lucía');
+    await page.getByRole('tab', { name: 'El juego' }).click();
+    await expect(page.locator('.phone')).toContainText('¿Qué canción es?');
+    await expect(page.getByText('Personas y datos de ejemplo.')).toBeVisible();
+    const faq = page.locator('.lm-faq details').filter({ hasText: '¿Cuándo se comparte mi Instagram?' });
+    await faq.locator('summary').click();
+    await expect(faq).toContainText('Solo cuando hay match');
+    await page.getByRole('button', { name: 'Empieza ahora' }).click();
+    await expect(page.getByRole('tab', { name: 'Crear cuenta' })).toHaveAttribute('aria-selected', 'true');
+    await expect(page.getByLabel('Email')).toBeFocused();
   });
 
   test('recuperar contraseña', async ({ page }) => {
@@ -51,7 +73,7 @@ test.describe('acceso', () => {
   test('las páginas legales son públicas', async ({ page }) => {
     await mockSupabase(page, { loggedIn: false });
     await page.goto('/');
-    await page.getByRole('link', { name: 'Privacidad' }).click();
+    await page.getByRole('link', { name: 'Privacidad' }).first().click();
     await expect(page.getByRole('heading', { name: 'Política de privacidad' })).toBeVisible();
     await expect(page.getByText('categoría especial de datos')).toBeVisible();
     await page.getByRole('link', { name: 'Condiciones' }).first().click();
