@@ -212,7 +212,7 @@ textarea { resize: none; line-height: 1.45; }
    Hojas inferiores
    ===================================================================== */
 .sheet-backdrop { position: fixed; inset: 0; z-index: 50; background: rgba(20, 18, 63, 0.5); display: flex; align-items: flex-end; justify-content: center; }
-.sheet { width: 100%; max-width: 560px; max-height: 92dvh; overflow-y: auto; background: var(--paper); border-radius: var(--r-l) var(--r-l) 0 0; padding: 0.6rem 1.4rem calc(1.4rem + env(safe-area-inset-bottom)); }
+.sheet { color: var(--ink); width: 100%; max-width: 560px; max-height: 92dvh; overflow-y: auto; background: var(--paper); border-radius: var(--r-l) var(--r-l) 0 0; padding: 0.6rem 1.4rem calc(1.4rem + env(safe-area-inset-bottom)); }
 .sheet-grip { display: block; width: 44px; height: 5px; border-radius: 3px; background: var(--line); margin: 0 auto 1.1rem; }
 .sheet-body { display: flex; flex-direction: column; gap: 0.9rem; }
 .sheet-body .lead { margin-bottom: 0.2rem; }
@@ -465,3 +465,12 @@ textarea { resize: none; line-height: 1.45; }
 .demo-bar div { display: flex; flex-direction: column; }
 .demo-bar span { font-size: 0.85rem; line-height: 1.35; }
 .demo-bar .btn { flex-shrink: 0; background: var(--white); }
+
+/* ---------- Tarjetas para historias ---------- */
+.dial-share { display: flex; justify-content: center; margin-top: 0.6rem; }
+.dial-share .btn.text { text-decoration: none; display: inline-flex; gap: 0.45rem; opacity: 0.9; }
+.story-sheet { align-items: stretch; }
+.story-preview { display: grid; place-items: center; background: var(--paper-2); border-radius: var(--r-m); padding: 0.8rem; min-height: 280px; }
+.story-preview img { display: block; height: min(52dvh, 520px); aspect-ratio: 9 / 16; border-radius: 14px; box-shadow: 0 14px 30px -12px rgba(20, 18, 63, 0.45); }
+.print-actions { display: flex; gap: 0.6rem; flex-wrap: wrap; }
+.print-actions .btn { flex: 1; min-width: 10rem; }

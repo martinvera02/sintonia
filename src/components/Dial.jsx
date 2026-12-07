@@ -1,6 +1,7 @@
 import { RELATION_LABEL } from '../lib/constants';
 import Wave from './Wave';
 import { CountUp, Icon } from './ui';
+import StoryShare from './StoryShare';
 
 export function sharedText(shared) {
   if (!shared?.length) return '';
@@ -48,6 +49,10 @@ export default function Dial({ person, kicker, meta, onLike, onMore }) {
         ) : (
           <button className="btn signal big" onClick={onLike}>Quiero conocerle</button>
         )}
+      </div>
+      <div className="dial-share">
+        <StoryShare kind="match" score={person.score} shared={person.shared} otherName={person.display_name}
+          className="btn text on-dark" />
       </div>
     </section>
   );

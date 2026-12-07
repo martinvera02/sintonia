@@ -6,6 +6,7 @@ import { rpc, supabase } from '../lib/supabase';
 import ProfileForm from '../components/ProfileForm';
 import AccountSettings from '../components/AccountSettings';
 import ShareLink from '../components/ShareLink';
+import StoryShare from '../components/StoryShare';
 import { Initial, Screen, ease } from '../components/ui';
 
 const SOURCE_LABEL = { lastfm: 'Last.fm', deezer: 'Deezer', csv: 'un CSV' };
@@ -55,7 +56,13 @@ export default function Profile() {
           Importada desde {SOURCE_LABEL[profile.music_source] ?? 'tu música'} el{' '}
           {new Date(profile.last_import_at).toLocaleDateString('es-ES', { day: 'numeric', month: 'long' })}.
         </p>
-        <Link className="btn ghost full" to="/importar">Actualizar mi música</Link>
+        <div className="print-actions">
+          {artists.length > 0 && (
+            <StoryShare kind="print" artists={artists.map((a) => ({ name: a.artist_name, weight: a.weight }))}
+              label="Compartir mi huella" className="btn primary" />
+          )}
+          <Link className="btn ghost" to="/importar">Actualizar mi música</Link>
+        </div>
       </section>
 
       <section className="print">
