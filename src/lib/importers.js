@@ -1,6 +1,6 @@
 // Llamadas a la API serverless + parser de CSV (Exportify, TuneMyMusic, etc.)
 
-import { humanError } from './errors';
+import { humanError } from './errors.js';
 
 async function requestJson(url, opts = {}, ms = 70000) {
   const controller = new AbortController();

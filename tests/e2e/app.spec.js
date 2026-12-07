@@ -1,0 +1,153 @@
+import { test, expect } from '@playwright/test';
+import { mockSupabase, called } from './mock.js';
+
+test.describe('sintonía y matches', () => {
+  test('tu mayor sintonía y el ranking', async ({ page }) => {
+    await mockSupabase(page);
+    await page.goto('/');
+    const dial = page.locator('.dial');
+    await expect(dial.getByRole('heading', { name: 'Lucía' })).toBeVisible();
+    await expect(dial.locator('.dial-score')).toHaveAttribute('aria-label', '91 por ciento de sintonía');
+    await expect(dial).toContainText('Os une Triángulo de Amor Bizarro, Vetusta Morla y Carolina Durante.');
+    await page.getByRole('button', { name: /Pablo, 27/ }).click();
+    await expect(page.getByText('Os une Vetusta Morla y Quevedo.')).toBeVisible();
+    await expect(page.locator('.row').filter({ hasText: 'Irene' }).getByRole('button', { name: 'Esperando respuesta' })).toHaveCount(0); // contraída
+  });
+
+  test('dedicar una canción → match → Instagram', async ({ page }) => {
+    const state = await mockSupabase(page);
+    await page.goto('/');
+    await page.locator('.dial').getByRole('button', { name: 'Quiero conocerle' }).click();
+    const sheet = page.getByRole('dialog', { name: 'Conectar' });
+    await expect(sheet.getByRole('heading')).toHaveText('Dedícale una canción a Lucía');
+    await sheet.getByPlaceholder('Busca en tu música').fill('rupt');
+    await sheet.getByRole('option', { name: /Ruptura/ }).click();
+    await sheet.getByLabel('Mensaje').fill('¿Concierto juntos?');
+    await sheet.getByRole('button', { name: 'Enviar canción' }).click();
+    await expect(page.getByRole('dialog', { name: 'Match' })).toBeVisible();
+    await expect(page.getByText('Estáis en sintonía')).toBeVisible();
+    expect(called(state, 'send_like')[0].args).toEqual({ p_to: 'u-lucia', p_song_key: 'k2', p_message: '¿Concierto juntos?' });
+    await page.getByRole('button', { name: 'Ver su Instagram' }).click();
+    await expect(page).toHaveURL(/\/matches$/);
+    await expect(page.getByRole('link', { name: /@lucia\.mad/ })).toHaveAttribute('href', 'https://instagram.com/lucia.mad');
+  });
+
+  test('like sin match marca "esperando respuesta"', async ({ page }) => {
+    await mockSupabase(page, { likeIsMatch: false });
+    await page.goto('/');
+    await page.locator('.dial').getByRole('button', { name: 'Quiero conocerle' }).click();
+    await page.getByRole('button', { name: 'Enviar sin canción' }).click();
+    await expect(page.locator('.dial').getByRole('button', { name: 'Esperando su respuesta' })).toBeDisabled();
+  });
+
+  test('bloquear y denunciar desde el ranking', async ({ page }) => {
+    const state = await mockSupabase(page);
+    await page.goto('/');
+    await page.getByRole('button', { name: 'Más opciones para Lucía' }).click();
+    const sheet = page.getByRole('dialog', { name: 'Bloquear' });
+    await sheet.locator('textarea').fill('Spam');
+    await sheet.getByRole('button', { name: 'Bloquear y denunciar' }).click();
+    await expect.poll(() => called(state, 'block_user').length).toBe(1);
+    expect(called(state, 'block_user')[0].args).toEqual({ p_user: 'u-lucia', p_reason: 'Spam' });
+  });
+
+  test('sin nadie en tu provincia: invitar', async ({ page }) => {
+    await mockSupabase(page, { soulmates: [] });
+    await page.goto('/');
+    await expect(page.getByRole('heading', { name: /Aún no hay nadie en Madrid/ })).toBeVisible();
+    await expect(page.getByRole('button', { name: 'Invitar a gente' })).toBeVisible();
+  });
+
+  test('página de invitación: sintonía entre provincias', async ({ page }) => {
+    await mockSupabase(page);
+    await page.goto('/s/zz99yy88');
+    await expect(page.getByText('Tu sintonía con Nerea')).toBeVisible();
+    await expect(page.getByText('26 años, Toledo')).toBeVisible();
+    await expect(page.getByText('aunque no viváis en la misma provincia')).toBeVisible();
+  });
+});
+
+test.describe('juego', () => {
+  test('adivinar canciones: aciertos, fallos y resultado', async ({ page }) => {
+    const state = await mockSupabase(page);
+    await page.goto('/juego/g1');
+    await expect(page.getByRole('heading', { name: 'Adivina la canción' })).toBeVisible();
+    await page.getByRole('button', { name: 'Empezar a escuchar' }).click();
+    await page.getByRole('button', { name: /Copenhague/ }).click();             // ronda 0: correcta (0)
+    await expect(page.getByText('¡Acertaste!')).toBeVisible();
+    await page.getByRole('button', { name: 'Siguiente canción' }).click();
+    await page.getByRole('button', { name: /Malamente/ }).click();              // ronda 1: correcta es 2
+    await expect(page.getByText('No era esa')).toBeVisible();
+    await expect(page.locator('.option.correct')).toContainText('Ruptura');
+    expect(called(state, 'answer_round').map((c) => c.args.p_round)).toEqual([0, 1]);
+  });
+
+  test('salir de la partida vuelve a matches', async ({ page }) => {
+    await mockSupabase(page);
+    await page.goto('/juego/g1');
+    await page.getByRole('link', { name: 'Salir de la partida' }).click();
+    await expect(page).toHaveURL(/\/matches$/);
+  });
+});
+
+test.describe('perfil y moderación', () => {
+  test('tarjeta para historias: se genera la imagen y se puede descargar', async ({ page }) => {
+    await mockSupabase(page);
+    await page.goto('/');
+    await page.locator('.dial-share').getByRole('button').click();
+    const img = page.getByRole('dialog', { name: 'Compartir en historias' }).getByAltText('Vista previa de la tarjeta');
+    await expect(img).toBeVisible();
+    const size = await img.evaluate((el) => [el.naturalWidth, el.naturalHeight]);
+    expect(size).toEqual([1080, 1920]);
+    const download = page.waitForEvent('download');
+    await page.getByRole('button', { name: 'Descargar' }).click();
+    expect((await download).suggestedFilename()).toBe('sintonia-91.png');
+  });
+
+  test('perfil: enlace personal, huella sonora y descarga de datos', async ({ page }) => {
+    const state = await mockSupabase(page);
+    await page.goto('/perfil');
+    await expect(page.locator('.share-url')).toContainText('/s/a1b2c3d4');
+    await expect(page.locator('.print-cloud')).toContainText('Vetusta Morla');
+    const download = page.waitForEvent('download');
+    await page.getByRole('button', { name: 'Descargar', exact: true }).click();
+    expect((await download).suggestedFilename()).toMatch(/^sintonia-mis-datos-\d{4}-\d{2}-\d{2}\.json$/);
+    expect(called(state, 'export_my_data')).toHaveLength(1);
+    await expect(page.getByRole('link', { name: 'Panel de moderación' })).toHaveCount(0);
+  });
+
+  test('eliminar cuenta exige escribir "eliminar"', async ({ page }) => {
+    const state = await mockSupabase(page);
+    await page.goto('/perfil');
+    await page.getByRole('button', { name: 'Eliminar cuenta' }).click();
+    const sheet = page.getByRole('dialog', { name: 'Eliminar cuenta' });
+    const confirm = sheet.getByRole('button', { name: 'Eliminar para siempre' });
+    await expect(confirm).toBeDisabled();
+    await sheet.getByRole('textbox').fill('eliminar');
+    await confirm.click();
+    await expect.poll(() => called(state, 'delete_my_account').length).toBe(1);
+  });
+
+  test('panel de moderación: métricas, denuncias y suspender', async ({ page }) => {
+    const state = await mockSupabase(page, { isAdmin: true });
+    await page.goto('/perfil');
+    await page.getByRole('link', { name: /Panel de moderación/ }).click();
+    await expect(page.getByRole('heading', { name: 'Moderación' })).toBeVisible();
+    await expect(page.locator('.stats')).toContainText('37');
+    await expect(page.locator('.report')).toContainText('Mensaje desagradable');
+    await page.locator('.report').getByRole('button', { name: 'Suspender' }).click();
+    const sheet = page.getByRole('dialog', { name: 'Suspender' });
+    await expect(sheet.locator('textarea')).toHaveValue('');
+    await sheet.locator('textarea').fill('Mensajes ofensivos');
+    await sheet.getByRole('button', { name: 'Suspender' }).click();
+    await expect.poll(() => called(state, 'admin_suspend').length).toBe(1);
+    expect(called(state, 'admin_suspend')[0].args).toEqual({ p_user: 'u-troll', p_reason: 'Mensajes ofensivos' });
+  });
+
+  test('alguien sin permisos no ve el panel', async ({ page }) => {
+    await mockSupabase(page, { isAdmin: false });
+    await page.goto('/admin');
+    await expect(page.getByRole('heading', { name: 'Zona de moderación' })).toBeVisible();
+    await expect(page.locator('.stats')).toHaveCount(0);
+  });
+});

@@ -22,7 +22,14 @@ export function AuthProvider({ children }) {
       setProfileError('');
       return;
     }
-    const { data, error } = await supabase.from('profiles').select('*').eq('id', userId).maybeSingle();
+    // Sin los reintentos automáticos de la librería (esperan 1 + 2 + 4 s): uno propio y rápido,
+    // para que si no hay red se vea enseguida "No llega la señal" en vez de la pantalla de carga.
+    const fetchProfile = () => supabase.from('profiles').select('*').eq('id', userId).retry(false).maybeSingle();
+    let { data, error } = await fetchProfile();
+    if (error && /fetch|network|load failed/i.test(error.message)) {
+      await new Promise((r) => setTimeout(r, 700));
+      ({ data, error } = await fetchProfile());
+    }
     if (userIdRef.current !== userId) return; // respuesta de una sesión anterior
     if (error) {
       console.error(error);
@@ -59,6 +66,8 @@ export function AuthProvider({ children }) {
     // Nunca hacer await de llamadas a Supabase dentro de este callback (bloquea el cliente):
     // se difiere con setTimeout.
     const { data: sub } = supabase.auth.onAuthStateChange((event, s) => {
+      // La sesión inicial ya la carga getSession(): evitamos pedir el perfil dos veces al arrancar
+      if (event === 'INITIAL_SESSION') return;
       if (event === 'PASSWORD_RECOVERY') setRecovery(true);
       if (event === 'SIGNED_OUT') setRecovery(false);
       setSession(s);

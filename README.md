@@ -63,3 +63,18 @@ src/
 - Mapa de España: el artista más característico de cada provincia
 - Coincidencia por conciertos (gente compatible que va al mismo concierto)
 - Rate limiting en `/api/import`
+
+## Pruebas
+
+```bash
+npm test              # todo
+npm run test:unit     # CSV, normalización de artistas, errores, contraseñas (instantáneo)
+npm run test:sql      # toda la lógica de la base de datos en un Postgres real en memoria (~30 s)
+npm run test:e2e      # la app en Chrome (móvil y escritorio) contra un Supabase simulado (~1 min)
+```
+
+- **SQL** (`tests/sql`): PGlite carga `supabase/schema.sql` imitando a Supabase (claims del JWT, roles `anon`/`authenticated`, RLS). Cubre perfiles y consentimientos, compatibilidad, likes y matches, invitaciones, juego, moderación, avisos, permisos y el seed de demo.
+- **End-to-end** (`tests/e2e`): compila con `.env.e2e` (Supabase falso) y `tests/e2e/mock.js` responde a la app. La primera vez: `npx playwright install chromium`.
+- **GitHub Actions** (`.github/workflows/tests.yml`) lo ejecuta todo en cada push y pull request.
+
+Si cambias el esquema, añade la migración en `supabase/migrations/`, pégala también al final de `schema.sql` y ejecuta `npm run test:sql`.
