@@ -18,7 +18,7 @@ export default defineConfig({
     { name: 'escritorio', use: { ...devices['Desktop Chrome'] } },
   ],
   webServer: {
-    command: 'npx vite build --mode e2e --outDir dist-e2e && npx vite preview --outDir dist-e2e --port 4173 --strictPort',
+    command: 'npx vite build --mode e2e --outDir dist-e2e && npx vite preview --outDir dist-e2e --host 127.0.0.1 --port 4173 --strictPort',
     url: 'http://127.0.0.1:4173',
     reuseExistingServer: !process.env.CI,
     timeout: 120000,
