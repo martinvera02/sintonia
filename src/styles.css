@@ -518,3 +518,13 @@ textarea { resize: none; line-height: 1.45; }
 .funnel-track { height: 10px; border-radius: 5px; background: var(--paper-2); overflow: hidden; }
 .funnel-track i { display: block; height: 100%; border-radius: 5px; background: var(--onda); }
 .funnel-week { margin-top: 0.9rem; }
+
+/* Provincia / toda España */
+.scope-switch { display: grid; grid-template-columns: 1fr 1fr; background: var(--white); border-radius: 999px; padding: 4px; margin: 0 auto 1.2rem; max-width: 22rem; width: 100%; box-shadow: 0 0 0 1.5px var(--paper-2); }
+.scope-switch button { position: relative; border: 0; background: none; font: inherit; font-weight: 700; font-size: 0.92rem; color: var(--ink-2); padding: 0.55rem 0.8rem; border-radius: 999px; cursor: pointer; }
+.scope-switch button[aria-pressed='true'] { color: var(--white); }
+.scope-switch button:focus-visible { outline: 2px solid var(--onda); outline-offset: 2px; }
+.scope-pill { position: absolute; inset: 0; border-radius: 999px; background: var(--ink); }
+.scope-label { position: relative; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; display: block; }
+.leave-national { display: block; margin: 1.5rem auto 0; font-size: 0.85rem; color: var(--ink-2); }
+.empty .scope-switch { margin-bottom: 0.4rem; }

@@ -9,6 +9,7 @@ import Dial, { sharedText } from '../components/Dial';
 import { highlightText, sharedTracksText } from '../lib/compat.js';
 import PushCard from '../components/PushCard';
 import ProvinceProgress from '../components/ProvinceProgress';
+import ScopeSwitch, { LeaveNational } from '../components/ScopeSwitch';
 import LikeSheet from '../components/LikeModal';
 import { Icon, LoadError, Screen, Sheet, Spinner, ease } from '../components/ui';
 
@@ -20,19 +21,26 @@ export default function Soulmates() {
   const [target, setTarget] = useState(null);
   const [blockTarget, setBlockTarget] = useState(null);
   const [open, setOpen] = useState(null);
+  const [scope, setScope] = useState('provincia');
+  const national = scope === 'espana';
 
   const load = useCallback(async () => {
+    setList(null);
+    setError('');
+    setOpen(null);
     try {
-      setList(await rpc('find_soulmates', { p_limit: 30 }));
+      setList(await rpc('find_soulmates', { p_limit: 30, p_scope: scope }));
     } catch (e) {
       setError(e.message);
     }
-  }, []);
+  }, [scope]);
 
   useEffect(() => { load(); }, [load]);
 
   async function share() {
-    const text = `Busco a quien escuche lo mismo que yo en ${profile.province}. Mide tu sintonía conmigo:`;
+    const text = national
+      ? 'Busco a quien escuche lo mismo que yo. Mide tu sintonía conmigo:'
+      : `Busco a quien escuche lo mismo que yo en ${profile.province}. Mide tu sintonía conmigo:`;
     const url = window.location.origin;
     try {
       if (navigator.share) await navigator.share({ title: 'Sintonía', text, url });
@@ -42,17 +50,31 @@ export default function Soulmates() {
 
   const markLiked = (id) => setList((l) => l.map((x) => (x.user_id === id ? { ...x, i_liked: true } : x)));
 
-  if (error && !list) return <Screen><LoadError message={error} onRetry={() => { setError(''); load(); }} /></Screen>;
-  if (!list) return <Screen><Spinner label="Midiendo sintonías" /></Screen>;
+  const switcher = <ScopeSwitch scope={scope} onChange={setScope} />;
+
+  if (error && !list) return <Screen>{switcher}<LoadError message={error} onRetry={load} /></Screen>;
+  if (!list) return <Screen>{switcher}<Spinner label="Midiendo sintonías" /></Screen>;
 
   if (!list.length) {
     return (
       <Screen className="empty">
+        {switcher}
         <Wave score={20} mine="var(--onda)" className="empty-wave" />
-        <h1 className="title">Aún no hay nadie en {profile.province} con quien medirte</h1>
-        <p className="lead">Sintonía acaba de empezar. Cada persona de tu provincia que entre es una posible alma gemela.</p>
-        <ProvinceProgress onInvite={share}
-          fallback={<button className="btn primary big" onClick={share}><Icon name="share" size={18} /> Invitar a gente</button>} />
+        {national ? (
+          <>
+            <h1 className="title">Aún nadie más busca en toda España</h1>
+            <p className="lead">Ya apareces en el ranking nacional. En cuanto otra persona lo active, os veréis.</p>
+            <button className="btn primary big" onClick={share}><Icon name="share" size={18} /> Invitar a gente</button>
+            <LeaveNational onLeft={() => setScope('provincia')} />
+          </>
+        ) : (
+          <>
+            <h1 className="title">Aún no hay nadie en {profile.province} con quien medirte</h1>
+            <p className="lead">Sintonía acaba de empezar. Cada persona de tu provincia que entre es una posible alma gemela.</p>
+            <ProvinceProgress onInvite={share}
+              fallback={<button className="btn primary big" onClick={share}><Icon name="share" size={18} /> Invitar a gente</button>} />
+          </>
+        )}
       </Screen>
     );
   }
@@ -61,10 +83,12 @@ export default function Soulmates() {
 
   return (
     <Screen>
-      <Dial person={best} kicker={`Tu mayor sintonía en ${profile.province}`}
+      {switcher}
+      <Dial person={best}
+        kicker={national ? `Tu mayor sintonía en España, desde ${best.province}` : `Tu mayor sintonía en ${profile.province}`}
         onLike={() => setTarget(best)} onMore={() => setBlockTarget(best)} />
 
-      <ProvinceProgress onInvite={share} />
+      {!national && <ProvinceProgress onInvite={share} />}
       <PushCard />
 
       {rest.length > 0 && (
@@ -84,7 +108,7 @@ export default function Soulmates() {
                     <span className="row-rank">{i + 2}</span>
                     <span className="row-who">
                       <strong>{p.display_name}, {p.age}</strong>
-                      <small>{RELATION_LABEL[p.relation]}</small>
+                      <small>{RELATION_LABEL[p.relation]}{national && `, ${p.province}`}</small>
                     </span>
                     <span className="row-wave"><Wave score={p.score} mine="var(--onda)" theirs="var(--senal-deep)" amp={30} stroke={3} drift={false} cycles={1.5} /></span>
                     <span className="row-score">{p.score}%</span>
@@ -114,6 +138,8 @@ export default function Soulmates() {
           </ol>
         </section>
       )}
+
+      {national && <LeaveNational onLeft={() => setScope('provincia')} />}
 
       <LikeSheet
         target={target}

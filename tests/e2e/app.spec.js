@@ -28,6 +28,35 @@ test.describe('sintonía y matches', () => {
     await expect(sheet).toHaveCount(0);
   });
 
+  test('toda España: hay que activarlo y es recíproco', async ({ page }) => {
+    const state = await mockSupabase(page);
+    await page.goto('/');
+    await expect(page.locator('.dial')).toContainText('Tu mayor sintonía en Madrid');
+    await page.getByRole('button', { name: 'Toda España', exact: true }).click();
+    const sheet = page.getByRole('dialog', { name: 'Buscar en toda España' });
+    await expect(sheet).toContainText('tú también aparecerás en su ranking');
+    await sheet.getByRole('button', { name: 'Aparecer en toda España' }).click();
+    await expect(sheet).toHaveCount(0);
+    await expect(page.locator('.dial')).toContainText('Tu mayor sintonía en España, desde Sevilla');
+    await expect(page.getByRole('button', { name: 'Toda España', exact: true })).toHaveAttribute('aria-pressed', 'true');
+    await expect(page.locator('.rows')).toContainText('Para amistad, Bizkaia');
+    expect(called(state, 'set_national')[0].args).toEqual({ p_on: true });
+    expect(called(state, 'find_soulmates').at(-1).args).toEqual({ p_limit: 30, p_scope: 'espana' });
+
+    await page.getByRole('button', { name: 'Dejar de aparecer en toda España' }).click();
+    await expect(page.locator('.dial')).toContainText('Tu mayor sintonía en Madrid');
+    expect(called(state, 'set_national').at(-1).args).toEqual({ p_on: false });
+  });
+
+  test('toda España: «ahora no» no activa nada', async ({ page }) => {
+    const state = await mockSupabase(page);
+    await page.goto('/');
+    await page.getByRole('button', { name: 'Toda España', exact: true }).click();
+    await page.getByRole('dialog', { name: 'Buscar en toda España' }).getByRole('button', { name: 'Ahora no' }).click();
+    await expect(page.getByRole('button', { name: 'Madrid', exact: true })).toHaveAttribute('aria-pressed', 'true');
+    expect(called(state, 'set_national')).toHaveLength(0);
+  });
+
   test('provincia con poca gente: progreso e invitación', async ({ page }) => {
     await mockSupabase(page, { provinceStats: { province: 'Madrid', members: 4, position: 2, goal: 10 } });
     await page.goto('/');

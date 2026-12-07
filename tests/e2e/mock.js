@@ -37,6 +37,12 @@ export function baseState() {
       { title: 'Maldita dulzura', artist_name: 'Vetusta Morla', deezer_id: 201, cover_url: null, reason: 'shared' },
       { title: 'Una ciudad cualquiera', artist_name: 'Biznaga', deezer_id: 202, cover_url: null, reason: 'theirs' },
     ],
+    nationalList: [
+      { user_id: 'u-ceci', display_name: 'Ceci', age: 27, relation: 'amistad', bio: 'Del sur', province: 'Sevilla', score: 88,
+        shared: ['Vetusta Morla'], i_liked: false, shared_tracks: [], highlight: { kind: 'artist', label: 'Vetusta Morla', listeners: 12, scope: null } },
+      { user_id: 'u-dani', display_name: 'Dani', age: 30, relation: 'amistad', bio: null, province: 'Bizkaia', score: 71,
+        shared: ['Rosalía'], i_liked: false, shared_tracks: [], highlight: null },
+    ],
     provinceStats: { province: 'Madrid', members: 40, position: 3, goal: 10 },
     funnel: {
       embudo: { registrados: 20, con_musica: 15, dieron_like: 9, con_match: 4, jugaron: 2 },
@@ -71,7 +77,8 @@ export async function mockSupabase(page, overrides = {}) {
       const name = path.split('/').pop();
       state.calls.push({ name, args });
       switch (name) {
-        case 'find_soulmates': return json(route, state.soulmates);
+        case 'find_soulmates': return json(route, args.p_scope === 'espana' ? state.nationalList : state.soulmates);
+        case 'set_national': state.profile.national = !!args.p_on; return json(route, !!args.p_on);
         case 'send_like': return json(route, state.likeIsMatch);
         case 'my_matches': return json(route, state.matches);
         case 'my_games': return json(route, state.games);
