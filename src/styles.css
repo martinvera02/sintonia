@@ -474,3 +474,7 @@ textarea { resize: none; line-height: 1.45; }
 .story-preview img { display: block; height: min(52dvh, 520px); aspect-ratio: 9 / 16; border-radius: 14px; box-shadow: 0 14px 30px -12px rgba(20, 18, 63, 0.45); }
 .print-actions { display: flex; gap: 0.6rem; flex-wrap: wrap; }
 .print-actions .btn { flex: 1; min-width: 10rem; }
+
+/* ---------- Dato destacado de la sintonía ---------- */
+.dial-highlight { font-family: var(--display); font-weight: 700; font-size: 1.05rem; line-height: 1.35; letter-spacing: -0.01em; color: var(--senal); margin-bottom: 0.6rem; }
+.row-highlight { font-weight: 700; color: var(--onda); margin-bottom: 0.35rem; }

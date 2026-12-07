@@ -15,8 +15,9 @@ export function baseState() {
     profileError: false,
     isAdmin: false,
     soulmates: [
-      { user_id: 'u-lucia', display_name: 'Lucía', age: 25, relation: 'ligar', bio: 'Busco gente para ir al Mad Cool', score: 91, shared: ['Triángulo de Amor Bizarro', 'Vetusta Morla', 'Carolina Durante'], i_liked: false },
-      { user_id: 'u-pablo', display_name: 'Pablo', age: 27, relation: 'amistad', bio: null, score: 78, shared: ['Vetusta Morla', 'Quevedo'], i_liked: false },
+      { user_id: 'u-lucia', display_name: 'Lucía', age: 25, relation: 'ligar', bio: 'Busco gente para ir al Mad Cool', score: 91, shared: ['Triángulo de Amor Bizarro', 'Vetusta Morla', 'Carolina Durante'], i_liked: false,
+        shared_tracks: ['Ruptura — Triángulo de Amor Bizarro', 'Copenhague — Vetusta Morla'], highlight: { kind: 'track', label: 'Ruptura — Triángulo de Amor Bizarro', listeners: 3, scope: 'Madrid' } },
+      { user_id: 'u-pablo', display_name: 'Pablo', age: 27, relation: 'amistad', bio: null, score: 78, shared: ['Vetusta Morla', 'Quevedo'], i_liked: false, shared_tracks: [], highlight: { kind: 'artist', label: 'Quevedo', listeners: 40, scope: 'Madrid' } },
       { user_id: 'u-irene', display_name: 'Irene', age: 23, relation: 'ligar', bio: 'Indie y vermut', score: 64, shared: ['Carolina Durante'], i_liked: true },
     ],
     likeIsMatch: true,

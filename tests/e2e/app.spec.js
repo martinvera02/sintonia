@@ -9,8 +9,11 @@ test.describe('sintonía y matches', () => {
     await expect(dial.getByRole('heading', { name: 'Lucía' })).toBeVisible();
     await expect(dial.locator('.dial-score')).toHaveAttribute('aria-label', '91 por ciento de sintonía');
     await expect(dial).toContainText('Os une Triángulo de Amor Bizarro, Vetusta Morla y Carolina Durante.');
+    await expect(dial.locator('.dial-highlight')).toHaveText('Solo 3 personas en Madrid tienen «Ruptura» de Triángulo de Amor Bizarro, y dos sois vosotros.');
+    await expect(dial).toContainText('Canciones en común: «Ruptura» y «Copenhague».');
     await page.getByRole('button', { name: /Pablo, 27/ }).click();
     await expect(page.getByText('Os une Vetusta Morla y Quevedo.')).toBeVisible();
+    await expect(page.getByText('Los dos escucháis a Quevedo.')).toBeVisible(); // masivo: sin presumir de rareza
     await expect(page.locator('.row').filter({ hasText: 'Irene' }).getByRole('button', { name: 'Esperando respuesta' })).toHaveCount(0); // contraída
   });
 

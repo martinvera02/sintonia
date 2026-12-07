@@ -6,6 +6,7 @@ import { rpc } from '../lib/supabase';
 import { RELATION_LABEL } from '../lib/constants';
 import Wave from '../components/Wave';
 import Dial, { sharedText } from '../components/Dial';
+import { highlightText, sharedTracksText } from '../lib/compat.js';
 import PushCard from '../components/PushCard';
 import LikeSheet from '../components/LikeModal';
 import { Icon, LoadError, Screen, Sheet, Spinner, ease } from '../components/ui';
@@ -92,7 +93,8 @@ export default function Soulmates() {
                         transition={{ duration: 0.32, ease }}>
                         <div className="row-detail-inner">
                           {p.bio && <p className="row-bio">“{p.bio}”</p>}
-                          <p>Os une {sharedText(p.shared)}.</p>
+                          {p.highlight?.label && <p className="row-highlight">{highlightText(p.highlight)}</p>}
+                          <p>Os une {sharedText(p.shared)}.{p.shared_tracks?.length > 0 && ` ${sharedTracksText(p.shared_tracks)}`}</p>
                           <div className="row-actions">
                             <button className="btn ghost" onClick={() => setBlockTarget(p)}>Bloquear</button>
                             {p.i_liked

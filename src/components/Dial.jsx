@@ -2,6 +2,7 @@ import { RELATION_LABEL } from '../lib/constants';
 import Wave from './Wave';
 import { CountUp, Icon } from './ui';
 import StoryShare from './StoryShare';
+import { highlightText, sharedTracksText } from '../lib/compat.js';
 
 export function sharedText(shared) {
   if (!shared?.length) return '';
@@ -34,8 +35,10 @@ export default function Dial({ person, kicker, meta, onLike, onMore }) {
       </div>
 
       {person.bio && <p className="dial-bio">“{person.bio}”</p>}
+      {person.highlight?.label && <p className="dial-highlight">{highlightText(person.highlight)}</p>}
       <p className="dial-shared">
         {person.shared?.length ? `Os une ${sharedText(person.shared)}.` : 'Todavía no tenéis artistas en común. Quizá os descubráis música.'}
+        {person.shared_tracks?.length > 0 && <> {sharedTracksText(person.shared_tracks)}</>}
       </p>
 
       <div className="dial-actions">
