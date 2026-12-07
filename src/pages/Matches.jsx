@@ -4,6 +4,7 @@ import { motion } from 'framer-motion';
 import { rpc } from '../lib/supabase';
 import SongPreview from '../components/SongPreview';
 import PushCard from '../components/PushCard';
+import DiscoverSheet from '../components/DiscoverSheet';
 import { BlockSheet } from './Soulmates';
 import { Icon, Initial, LoadError, Screen, Spinner, ease } from '../components/ui';
 
@@ -22,6 +23,7 @@ export default function Matches() {
   const [error, setError] = useState('');
   const [busy, setBusy] = useState(null);
   const [blockTarget, setBlockTarget] = useState(null);
+  const [discover, setDiscover] = useState(null);
 
   const load = useCallback(async () => {
     try {
@@ -85,9 +87,14 @@ export default function Matches() {
             )}
             {m.their_message && <p className="match-msg">“{m.their_message}”</p>}
 
-            <button className="btn primary full" onClick={() => challenge(m.user_id)} disabled={busy === m.user_id}>
-              {busy === m.user_id ? 'Preparando partida…' : `Retar a ${m.display_name} a adivinar canciones`}
-            </button>
+            <div className="match-actions">
+              <button className="btn ghost" onClick={() => setDiscover(m)} aria-label={`Descubre la música de ${m.display_name}`}>
+                <Icon name="waves" size={18} /> Su música
+              </button>
+              <button className="btn primary" onClick={() => challenge(m.user_id)} disabled={busy === m.user_id}>
+                {busy === m.user_id ? 'Preparando partida…' : `Retar a ${m.display_name}`}
+              </button>
+            </div>
           </motion.li>
         ))}
       </ul>
@@ -117,6 +124,7 @@ export default function Matches() {
         </section>
       )}
 
+      <DiscoverSheet person={discover} onClose={() => setDiscover(null)} />
       <BlockSheet person={blockTarget} onClose={() => setBlockTarget(null)}
         onBlocked={() => { setBlockTarget(null); load(); }} />
     </Screen>

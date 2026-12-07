@@ -9,6 +9,18 @@ export default function SongPreview({ deezerId, title, artist }) {
 
   useEffect(() => () => audioRef.current?.pause(), []);
 
+  // Si empieza a sonar otra preview, esta se calla
+  useEffect(() => {
+    const onOther = (e) => {
+      if (e.detail !== audioRef.current && audioRef.current && !audioRef.current.paused) {
+        audioRef.current.pause();
+        setState('idle');
+      }
+    };
+    window.addEventListener('sintonia:play', onOther);
+    return () => window.removeEventListener('sintonia:play', onOther);
+  }, []);
+
   async function toggle() {
     if (state === 'playing') {
       audioRef.current?.pause();
@@ -24,6 +36,7 @@ export default function SongPreview({ deezerId, title, artist }) {
         audioRef.current = new Audio(url);
         audioRef.current.onended = () => setState('idle');
       }
+      window.dispatchEvent(new CustomEvent('sintonia:play', { detail: audioRef.current }));
       await audioRef.current.play();
       setState('playing');
     } catch {

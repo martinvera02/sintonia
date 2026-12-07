@@ -62,6 +62,7 @@ src/
 - Panel de admin para revisar denuncias (tabla `reports`)
 - Borrar cuenta desde la app (requiere una Edge Function con la service role)
 - Tarjeta compartible para historias de Instagram con tu % de compatibilidad
+- «Descubre su música»: con match, las canciones de la otra persona que no tienes (primero de artistas que compartís), con preview
 - Mapa de España: el artista más característico de cada provincia
 - Coincidencia por conciertos (gente compatible que va al mismo concierto)
 - Rate limiting en `/api/import`

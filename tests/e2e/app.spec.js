@@ -96,6 +96,24 @@ test.describe('juego', () => {
     expect(called(state, 'answer_round').map((c) => c.args.p_round)).toEqual([0, 1]);
   });
 
+  test('descubre su música desde un match', async ({ page }) => {
+    const state = await mockSupabase(page);
+    await page.goto('/matches');
+    await page.getByRole('button', { name: 'Descubre la música de Lucía' }).click();
+    const sheet = page.getByRole('dialog', { name: 'Música de Lucía' });
+    await expect(sheet.getByRole('heading', { name: 'Lo que Lucía te puede descubrir' })).toBeVisible();
+    await expect(sheet.locator('section').filter({ hasText: 'De artistas que ya escuchas' })).toContainText('Maldita dulzura');
+    await expect(sheet.locator('section').filter({ hasText: 'Algo nuevo para ti' })).toContainText('Una ciudad cualquiera');
+    expect(called(state, 'discover_from_match')[0].args).toEqual({ p_other: 'u-lucia' });
+  });
+
+  test('descubre su música: ya lo tienes todo', async ({ page }) => {
+    await mockSupabase(page, { discover: [] });
+    await page.goto('/matches');
+    await page.getByRole('button', { name: 'Descubre la música de Lucía' }).click();
+    await expect(page.getByText('Ya tienes todo lo que escucha Lucía.')).toBeVisible();
+  });
+
   test('salir de la partida vuelve a matches', async ({ page }) => {
     await mockSupabase(page);
     await page.goto('/juego/g1');

@@ -488,3 +488,12 @@ textarea { resize: none; line-height: 1.45; }
 .how-list dt { font-family: var(--display); font-weight: 700; font-size: 1rem; color: var(--onda); margin-top: 0.6rem; }
 .how-list dd { margin: 0; color: var(--ink-2); line-height: 1.5; }
 .how-note { font-size: 0.9rem; color: var(--ink-2); border-left: 3px solid var(--senal); padding-left: 0.7rem; }
+
+/* Descubre su música */
+.match-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; }
+.match-actions .btn { width: 100%; justify-content: center; gap: 0.4rem; padding-inline: 0.6rem; }
+@media (max-width: 360px) { .match-actions { grid-template-columns: 1fr; } }
+.discover section { display: flex; flex-direction: column; gap: 0.5rem; }
+.discover-h { font-family: var(--display); font-weight: 700; font-size: 1rem; color: var(--onda); }
+.discover-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 0.45rem; }
+.discover .player { background: var(--paper-2); }

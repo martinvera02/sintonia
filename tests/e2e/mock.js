@@ -33,6 +33,10 @@ export function baseState() {
     invite: { self: false, user_id: 'u-nerea', display_name: 'Nerea', age: 26, province: 'Toledo', bio: null, score: 83, shared: ['Zahara', 'Los Planetas'], i_liked: false },
     reports: [{ id: 1, reason: 'Mensaje desagradable', created_at: '2026-12-06T12:40:00Z', status: 'open', resolution_note: null, reporter_name: 'Lucía', reported_id: 'u-troll', reported_name: 'Dani', reported_age: 29, reported_province: 'Madrid', reported_bio: null, reported_instagram: 'dani.xx', reported_suspended: false, reports_against: 2 }],
     stats: { usuarios: 37, demo: 0, con_musica: 31, nuevos_7d: 12, likes_24h: 18, matches: 6, partidas: 9, con_avisos: 14, suspendidos: 0, denuncias_abiertas: 1, por_provincia: [{ provincia: 'Madrid', n: 29 }] },
+    discover: [
+      { title: 'Maldita dulzura', artist_name: 'Vetusta Morla', deezer_id: 201, cover_url: null, reason: 'shared' },
+      { title: 'Una ciudad cualquiera', artist_name: 'Biznaga', deezer_id: 202, cover_url: null, reason: 'theirs' },
+    ],
     calls: [],
   };
 }
@@ -72,6 +76,7 @@ export async function mockSupabase(page, overrides = {}) {
           return json(route, { correct: args.p_choice === answer, answer, score: 0, finished: args.p_round === state.answers.length - 1 });
         }
         case 'create_game': return json(route, 'g1');
+        case 'discover_from_match': return json(route, state.discover);
         case 'is_admin': return json(route, state.isAdmin);
         case 'admin_stats': return json(route, state.stats);
         case 'admin_reports': return json(route, state.reports);
