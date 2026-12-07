@@ -15,6 +15,7 @@ import Game from './pages/Game';
 import Profile from './pages/Profile';
 import Invite from './pages/Invite';
 import Legal from './pages/Legal';
+import Artist from './pages/Artist';
 import Admin from './pages/Admin';
 import { LEGAL } from './lib/legal';
 
@@ -30,6 +31,10 @@ export default function App() {
   // Páginas legales: siempre accesibles, con o sin sesión
   if (pathname === '/privacidad') return <Legal kind="privacy" />;
   if (pathname === '/terminos') return <Legal kind="terms" />;
+  // Páginas públicas por artista: también sin sesión (se comparten fuera de la app)
+  if (pathname.startsWith('/artista/')) {
+    return <Routes><Route path="/artista/:slug" element={<Artist />} /></Routes>;
+  }
 
   if (loading) {
     return (

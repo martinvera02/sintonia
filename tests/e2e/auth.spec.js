@@ -109,3 +109,28 @@ test.describe('estados de la cuenta', () => {
     await expect(page.getByText('Sin conexión.')).toHaveCount(0);
   });
 });
+
+test.describe('páginas públicas de artista', () => {
+  test('sin sesión: cifras, provincias, relacionados y llamada a entrar', async ({ page }) => {
+    await mockSupabase(page, { loggedIn: false });
+    await page.goto('/artista/vetusta-morla');
+    await expect(page.getByRole('heading', { name: 'Vetusta Morla', level: 1 })).toBeVisible();
+    await expect(page.locator('.artist-hero')).toContainText('23 personas en Sintonía escuchan a Vetusta Morla');
+    await expect(page.locator('.artist-provinces')).toContainText('Madrid');
+    await expect(page.getByText('Y 4 personas más en otras provincias.')).toBeVisible();
+    await expect(page).toHaveTitle('23 personas escuchan a Vetusta Morla | Sintonía');
+    await page.getByRole('link', { name: 'Biznaga' }).click();
+    await expect(page.getByRole('heading', { name: 'Biznaga', level: 1 })).toBeVisible();
+    await expect(page.locator('.artist-hero')).toContainText('Aún somos muy pocos');
+    await expect(page.locator('.artist-provinces')).toHaveCount(0);
+    await page.getByRole('button', { name: 'Mide tu sintonía con ellas' }).click();
+    await expect(page.getByRole('button', { name: 'Entrar', exact: true })).toBeVisible();
+  });
+
+  test('artista desconocido', async ({ page }) => {
+    await mockSupabase(page, { loggedIn: false });
+    await page.goto('/artista/nadie-conocido');
+    await expect(page.getByRole('heading', { name: 'Nadie por aquí' })).toBeVisible();
+  });
+});
+

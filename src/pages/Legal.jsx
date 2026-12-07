@@ -18,6 +18,7 @@ function Privacy() {
         <li><strong>Perfil</strong>: nombre, fecha de nacimiento (los demás solo ven tu edad), provincia, cómo te identificas, qué buscas, tu frase y tu usuario de Instagram. Sirven para presentarte a gente con sintonía.</li>
         <li><strong>Tu música</strong>: los artistas y canciones que importas. Sirven para calcular la compatibilidad. Nadie ve tu lista entera: solo los artistas que compartes con cada persona.</li>
         <li><strong>Actividad</strong>: las canciones y mensajes que dedicas, tus matches, partidas, bloqueos y denuncias. Sirven para que la app funcione y para mantenerla segura.</li>
+        <li><strong>Estadísticas públicas</strong>: en las páginas de cada artista publicamos cifras de conjunto (cuánta gente le escucha, en qué provincias y qué más escuchan). Son anónimas y nunca bajan de 3 personas, así que nadie puede saber qué escuchas tú.</li>
         <li><strong>Avisos</strong>: si los activas, un identificador técnico de tu navegador para enviarte notificaciones.</li>
       </ul>
 

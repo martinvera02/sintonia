@@ -43,6 +43,14 @@ export function baseState() {
       { user_id: 'u-dani', display_name: 'Dani', age: 30, relation: 'amistad', bio: null, province: 'Bizkaia', score: 71,
         shared: ['Rosalía'], i_liked: false, shared_tracks: [], highlight: null },
     ],
+    artistPages: {
+      'vetusta-morla': {
+        slug: 'vetusta-morla', name: 'Vetusta Morla', few: false, listeners: 23, members: 300,
+        provinces: [{ province: 'Madrid', n: 14 }, { province: 'Valencia', n: 5 }], other_provinces: 4,
+        related: [{ name: 'Biznaga', slug: 'biznaga', n: 6 }, { name: 'Carolina Durante', slug: 'carolina-durante', n: 5 }],
+      },
+      biznaga: { slug: 'biznaga', name: 'Biznaga', few: true },
+    },
     provinceStats: { province: 'Madrid', members: 40, position: 3, goal: 10 },
     funnel: {
       embudo: { registrados: 20, con_musica: 15, dieron_like: 9, con_match: 4, jugaron: 2 },
@@ -94,6 +102,7 @@ export async function mockSupabase(page, overrides = {}) {
         case 'create_game': return json(route, 'g1');
         case 'discover_from_match': return json(route, state.discover);
         case 'province_stats': return json(route, state.provinceStats);
+        case 'artist_page': return json(route, state.artistPages[args.p_slug] ?? null);
         case 'admin_funnel': return json(route, state.funnel);
         case 'is_admin': return json(route, state.isAdmin);
         case 'admin_stats': return json(route, state.stats);

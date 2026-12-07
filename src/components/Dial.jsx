@@ -1,8 +1,10 @@
+import { Link } from 'react-router-dom';
 import { RELATION_LABEL } from '../lib/constants';
 import Wave from './Wave';
 import { CountUp, Icon } from './ui';
 import StoryShare from './StoryShare';
 import HowScore from './HowScore';
+import { artistPath } from '../lib/artist';
 import { highlightText, sharedTracksText } from '../lib/compat.js';
 
 export function sharedText(shared) {
@@ -40,6 +42,9 @@ export default function Dial({ person, kicker, meta, onLike, onMore }) {
 
       {person.bio && <p className="dial-bio">“{person.bio}”</p>}
       {person.highlight?.label && <p className="dial-highlight">{highlightText(person.highlight)}</p>}
+      {person.highlight?.kind === 'artist' && (
+        <Link className="dial-artist-link" to={artistPath(person.highlight.label)}>¿Quién más escucha a {person.highlight.label}?</Link>
+      )}
       <p className="dial-shared">
         {person.shared?.length ? `Os une ${sharedText(person.shared)}.` : 'Todavía no tenéis artistas en común. Quizá os descubráis música.'}
         {person.shared_tracks?.length > 0 && <> {sharedTracksText(person.shared_tracks)}</>}

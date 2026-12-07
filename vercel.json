@@ -8,6 +8,9 @@
     },
     "api/keepalive.js": {
       "maxDuration": 15
+    },
+    "api/artista.js": {
+      "maxDuration": 10
     }
   },
   "headers": [
@@ -43,6 +46,10 @@
     }
   ],
   "rewrites": [
+    {
+      "source": "/artista/:slug",
+      "destination": "/api/artista?slug=:slug"
+    },
     {
       "source": "/((?!api/).*)",
       "destination": "/index.html"
