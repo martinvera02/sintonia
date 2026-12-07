@@ -37,6 +37,11 @@ export function baseState() {
       { title: 'Maldita dulzura', artist_name: 'Vetusta Morla', deezer_id: 201, cover_url: null, reason: 'shared' },
       { title: 'Una ciudad cualquiera', artist_name: 'Biznaga', deezer_id: 202, cover_url: null, reason: 'theirs' },
     ],
+    provinceStats: { province: 'Madrid', members: 40, position: 3, goal: 10 },
+    funnel: {
+      embudo: { registrados: 20, con_musica: 15, dieron_like: 9, con_match: 4, jugaron: 2 },
+      dias: Array.from({ length: 7 }, (_, i) => ({ dia: `2026-12-0${i + 1}`, registros: 2, likes: 3, matches: 1, partidas: 0 })),
+    },
     calls: [],
   };
 }
@@ -77,6 +82,8 @@ export async function mockSupabase(page, overrides = {}) {
         }
         case 'create_game': return json(route, 'g1');
         case 'discover_from_match': return json(route, state.discover);
+        case 'province_stats': return json(route, state.provinceStats);
+        case 'admin_funnel': return json(route, state.funnel);
         case 'is_admin': return json(route, state.isAdmin);
         case 'admin_stats': return json(route, state.stats);
         case 'admin_reports': return json(route, state.reports);

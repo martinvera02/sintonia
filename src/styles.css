@@ -497,3 +497,24 @@ textarea { resize: none; line-height: 1.45; }
 .discover-h { font-family: var(--display); font-weight: 700; font-size: 1rem; color: var(--onda); }
 .discover-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 0.45rem; }
 .discover .player { background: var(--paper-2); }
+
+/* Progreso de la provincia */
+.province-progress { background: var(--ink); color: var(--white); border-radius: var(--r-l); padding: 1.3rem 1.3rem 1.4rem; margin-top: 1rem; display: flex; flex-direction: column; gap: 0.85rem; text-align: left; }
+.province-progress h2 { font-family: var(--display); font-weight: 700; font-size: 1.25rem; line-height: 1.15; letter-spacing: -0.02em; color: var(--senal); }
+.province-progress p { color: rgba(255, 255, 255, 0.82); line-height: 1.5; }
+.province-progress .btn { align-self: flex-start; gap: 0.45rem; }
+.pp-slots { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(10, 1fr); grid-template-rows: 34px; gap: 5px; align-items: end; }
+.pp-slots li { height: 12px; border-radius: 4px; background: rgba(255, 255, 255, 0.16); transform-origin: bottom; }
+.pp-slots li.on { height: 24px; background: var(--onda); }
+.pp-slots li.pp-me { height: 34px; background: var(--senal); }
+
+/* Embudo de moderación */
+.funnel { margin: 1.6rem 0 2rem; }
+.funnel-steps { list-style: none; margin: 0.8rem 0 0; padding: 0; display: flex; flex-direction: column; gap: 0.7rem; }
+.funnel-label { display: flex; align-items: baseline; gap: 0.5rem; margin-bottom: 0.3rem; }
+.funnel-label span { flex: 1; font-weight: 600; }
+.funnel-label strong { font-family: var(--display); font-weight: 800; color: var(--onda); }
+.funnel-label small { min-width: 3.2em; text-align: right; color: var(--ink-2); }
+.funnel-track { height: 10px; border-radius: 5px; background: var(--paper-2); overflow: hidden; }
+.funnel-track i { display: block; height: 100%; border-radius: 5px; background: var(--onda); }
+.funnel-week { margin-top: 0.9rem; }

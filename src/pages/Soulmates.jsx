@@ -8,6 +8,7 @@ import Wave from '../components/Wave';
 import Dial, { sharedText } from '../components/Dial';
 import { highlightText, sharedTracksText } from '../lib/compat.js';
 import PushCard from '../components/PushCard';
+import ProvinceProgress from '../components/ProvinceProgress';
 import LikeSheet from '../components/LikeModal';
 import { Icon, LoadError, Screen, Sheet, Spinner, ease } from '../components/ui';
 
@@ -50,7 +51,8 @@ export default function Soulmates() {
         <Wave score={20} mine="var(--onda)" className="empty-wave" />
         <h1 className="title">Aún no hay nadie en {profile.province} con quien medirte</h1>
         <p className="lead">Sintonía acaba de empezar. Cada persona de tu provincia que entre es una posible alma gemela.</p>
-        <button className="btn primary big" onClick={share}><Icon name="share" size={18} /> Invitar a gente</button>
+        <ProvinceProgress onInvite={share}
+          fallback={<button className="btn primary big" onClick={share}><Icon name="share" size={18} /> Invitar a gente</button>} />
       </Screen>
     );
   }
@@ -62,6 +64,7 @@ export default function Soulmates() {
       <Dial person={best} kicker={`Tu mayor sintonía en ${profile.province}`}
         onLike={() => setTarget(best)} onMore={() => setBlockTarget(best)} />
 
+      <ProvinceProgress onInvite={share} />
       <PushCard />
 
       {rest.length > 0 && (

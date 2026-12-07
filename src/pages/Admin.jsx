@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useState } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
 import { rpc } from '../lib/supabase';
+import Funnel from '../components/Funnel';
 import { LoadError, Screen, Sheet, Spinner, ease, spring } from '../components/ui';
 
 const TABS = [
@@ -104,6 +105,8 @@ export default function Admin() {
           {stats.por_provincia.map((p) => `${p.provincia} ${p.n}`).join(', ')}
         </p>
       )}
+
+      <Funnel />
 
       <div className="admin-head">
         <h2 className="subtitle">Denuncias</h2>

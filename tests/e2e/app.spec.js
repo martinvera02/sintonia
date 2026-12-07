@@ -28,6 +28,22 @@ test.describe('sintonía y matches', () => {
     await expect(sheet).toHaveCount(0);
   });
 
+  test('provincia con poca gente: progreso e invitación', async ({ page }) => {
+    await mockSupabase(page, { provinceStats: { province: 'Madrid', members: 4, position: 2, goal: 10 } });
+    await page.goto('/');
+    const card = page.getByRole('region', { name: '4 de 10 personas en Madrid' });
+    await expect(card.getByRole('heading', { name: 'Sois 4 en Madrid' })).toBeVisible();
+    await expect(card).toContainText('Llegaste en el puesto 2. Faltan 6 personas');
+    await expect(card.getByRole('button', { name: 'Invitar a gente de Madrid' })).toBeVisible();
+  });
+
+  test('provincia con gente de sobra: sin tarjeta de progreso', async ({ page }) => {
+    await mockSupabase(page);
+    await page.goto('/');
+    await expect(page.locator('.dial')).toBeVisible();
+    await expect(page.locator('.province-progress')).toHaveCount(0);
+  });
+
   test('dedicar una canción → match → Instagram', async ({ page }) => {
     const state = await mockSupabase(page);
     await page.goto('/');
@@ -70,6 +86,13 @@ test.describe('sintonía y matches', () => {
     await page.goto('/');
     await expect(page.getByRole('heading', { name: /Aún no hay nadie en Madrid/ })).toBeVisible();
     await expect(page.getByRole('button', { name: 'Invitar a gente' })).toBeVisible();
+  });
+
+  test('sin nadie en tu provincia y pocos miembros: eres la primera persona', async ({ page }) => {
+    await mockSupabase(page, { soulmates: [], provinceStats: { province: 'Madrid', members: 1, position: 1, goal: 10 } });
+    await page.goto('/');
+    await expect(page.getByRole('heading', { name: 'Eres la primera persona en Madrid' })).toBeVisible();
+    await expect(page.getByText('Faltan 9 personas')).toBeVisible();
   });
 
   test('página de invitación: sintonía entre provincias', async ({ page }) => {
@@ -166,6 +189,10 @@ test.describe('perfil y moderación', () => {
     await page.getByRole('link', { name: /Panel de moderación/ }).click();
     await expect(page.getByRole('heading', { name: 'Moderación' })).toBeVisible();
     await expect(page.locator('.stats')).toContainText('37');
+    const funnel = page.locator('.funnel');
+    await expect(funnel).toContainText('Tienen match');
+    await expect(funnel.locator('li').filter({ hasText: 'Tienen match' })).toContainText('20 %');
+    await expect(funnel).toContainText('Últimos 7 días: 14 registros, 21 canciones dedicadas, 7 matches y 0 partidas.');
     await expect(page.locator('.report')).toContainText('Mensaje desagradable');
     await page.locator('.report').getByRole('button', { name: 'Suspender' }).click();
     const sheet = page.getByRole('dialog', { name: 'Suspender' });
