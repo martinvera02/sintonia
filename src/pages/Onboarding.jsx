@@ -14,7 +14,7 @@ export default function Onboarding() {
       <Screen className="narrow">
         <h1 className="title">Preséntate</h1>
         <p className="lead">Esto es lo que verá la gente con la que tengas sintonía. Tu Instagram solo aparece si hacéis match.</p>
-        <ProfileForm isNew submitLabel="Seguir: conectar mi música" onSaved={refreshProfile} />
+        <ProfileForm isNew submitLabel="Continuar" onSaved={refreshProfile} />
         <button className="btn text" onClick={signOut}>Cerrar sesión</button>
       </Screen>
     </div>

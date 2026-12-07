@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="es">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light only"><title>Confirma tu nuevo email en Sintonía</title></head>
+<body style="margin:0;padding:0;background:#EEEBFF;">
+<div style="display:none;max-height:0;overflow:hidden;">Confirma el cambio de email de tu cuenta.</div>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#EEEBFF;">
+<tr><td align="center" style="padding:32px 16px;">
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:520px;">
+    <tr><td style="padding:0 4px 18px;font-family:'Arial Black',Arial,Helvetica,sans-serif;font-size:22px;font-weight:900;letter-spacing:-0.5px;color:#14123F;">
+      sintonía
+    </td></tr>
+    <tr><td style="background:#2E2BEF;border-radius:24px;padding:34px 30px;">
+      <h1 style="margin:0 0 14px;font-family:'Arial Black',Arial,Helvetica,sans-serif;font-size:28px;line-height:1.1;font-weight:900;letter-spacing:-0.5px;color:#FFD43B;">Confirma tu nuevo email</h1>
+      <p style="margin:0 0 26px;font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.55;color:#FFFFFF;">Has pedido usar {{ .NewEmail }} en tu cuenta de Sintonía en lugar de {{ .Email }}. Confírmalo para terminar el cambio.</p>
+      <table role="presentation" cellpadding="0" cellspacing="0"><tr><td style="background:#FFD43B;border-radius:999px;">
+        <a href="{{ .ConfirmationURL }}" style="display:inline-block;padding:15px 30px;font-family:Arial,Helvetica,sans-serif;font-size:16px;font-weight:700;color:#14123F;text-decoration:none;">Confirmar el cambio</a>
+      </td></tr></table>
+      <p style="margin:22px 0 0;font-family:Arial,Helvetica,sans-serif;font-size:13px;line-height:1.5;color:rgba(255,255,255,0.8);">¿El botón no funciona? Copia este enlace en el navegador:<br><a href="{{ .ConfirmationURL }}" style="color:#FFFFFF;word-break:break-all;">{{ .ConfirmationURL }}</a></p>
+    </td></tr>
+    <tr><td style="padding:20px 6px 0;font-family:Arial,Helvetica,sans-serif;font-size:13px;line-height:1.55;color:#5B5888;">
+      Si no has pedido este cambio, no hagas nada: tu email actual seguirá siendo el de tu cuenta.
+    </td></tr>
+    <tr><td style="padding:18px 6px 0;font-family:Arial,Helvetica,sans-serif;font-size:12px;line-height:1.5;color:#5B5888;">
+      Sintonía: mide tu sintonía musical con la gente de tu provincia.<br>Solo para mayores de 18 años.
+    </td></tr>
+  </table>
+</td></tr>
+</table>
+</body>
+</html>

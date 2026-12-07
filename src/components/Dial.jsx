@@ -57,7 +57,7 @@ export default function Dial({ person, kicker, meta, onLike, onMore }) {
           </button>
         )}
         {person.i_liked ? (
-          <button className="btn signal big" disabled>Esperando su respuesta</button>
+          <button className="btn signal big" disabled>Esperando respuesta</button>
         ) : (
           <button className="btn signal big" onClick={onLike}>Quiero conocerle</button>
         )}

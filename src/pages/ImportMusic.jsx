@@ -21,7 +21,8 @@ const SOURCES = [
     id: 'lastfm', label: 'Last.fm',
     hint: 'Usa lo que escuchas de verdad durante el último año. Tu perfil tiene que ser público.',
   },
-];
+// Last.fm solo aparece cuando el servidor tiene su clave (LASTFM_API_KEY + VITE_LASTFM_ENABLED=true)
+].filter((s) => s.id !== 'lastfm' || import.meta.env.VITE_LASTFM_ENABLED === 'true');
 
 export default function ImportMusic({ firstTime = false }) {
   const { refreshProfile, signOut } = useAuth();

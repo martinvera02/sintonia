@@ -109,7 +109,7 @@ export function MatchCelebration({ person, onDone }) {
             Estáis en sintonía
           </motion.h2>
           <motion.p className="match-sub" initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 2 }}>
-            Ya podéis ver vuestro Instagram y retaros a adivinar canciones.
+            Ya os podéis ver el Instagram y retaros a adivinar canciones.
           </motion.p>
           <motion.button className="btn signal big" onClick={onDone}
             initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 2.2, duration: 0.5, ease }}>

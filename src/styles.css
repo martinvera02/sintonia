@@ -680,3 +680,12 @@ textarea { resize: none; line-height: 1.45; }
 .report-reasons button { border: 0; font: inherit; font-size: 0.85rem; font-weight: 600; padding: 0.45rem 0.85rem; border-radius: 999px; background: var(--paper-2); color: var(--ink); cursor: pointer; }
 .report-reasons button[aria-pressed='true'] { background: var(--ink); color: var(--white); }
 .report-reasons button:focus-visible { outline: 2px solid var(--onda); outline-offset: 2px; }
+
+/* 404 */
+.not-found { min-height: 70dvh; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; gap: 0.9rem; padding: 2rem 1.5rem; }
+.not-found.standalone { min-height: 100dvh; background: var(--paper); }
+.nf-logo { position: absolute; top: 1.4rem; left: 1.5rem; }
+.nf-wave { width: min(420px, 90vw); height: 90px; }
+.nf-code { font-family: var(--display); font-weight: 900; font-size: 1rem; letter-spacing: 0.02em; color: var(--onda); }
+.not-found .title { max-width: 16ch; }
+.not-found .lead { max-width: 34ch; }

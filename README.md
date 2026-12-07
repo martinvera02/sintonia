@@ -17,7 +17,7 @@ Encuentra a tu alma gemela musical **en tu provincia**. Importas tu música, la 
    - Crea un proyecto en supabase.com.
    - En *SQL Editor*, pega y ejecuta entero `supabase/schema.sql`.
    - En *Authentication → URL Configuration*, añade `http://localhost:3000` y tu dominio de Vercel a *Redirect URLs*.
-2. **Last.fm API key**: créala en https://www.last.fm/api/account/create (es gratis).
+2. **Last.fm API key** (opcional): créala en https://www.last.fm/api/account/create (es gratis), ponla en `LASTFM_API_KEY` y añade `VITE_LASTFM_ENABLED=true` para que la opción aparezca en la app. Sin ella, Last.fm queda oculto.
 3. **Variables de entorno**: copia `.env.example` a `.env` y rellénalo.
 4. **Instalar y arrancar**
    ```bash
@@ -63,6 +63,8 @@ src/
 - Borrar cuenta desde la app (requiere una Edge Function con la service role)
 - Tarjeta compartible para historias de Instagram con tu % de compatibilidad
 - Ranking de toda España, voluntario y recíproco (`profiles.national`, `set_national`)
+- Tarjetas para compartir (`/og.png` y `/api/og?artist=slug`, con satori + resvg) y página 404 propia
+- Plantillas de email en español en `supabase/templates/` (requieren SMTP propio para aplicarlas)
 - «Descubre su música»: con match, las canciones de la otra persona que no tienes (primero de artistas que compartís), con preview
 - Mapa de España: el artista más característico de cada provincia
 - Coincidencia por conciertos (gente compatible que va al mismo concierto)

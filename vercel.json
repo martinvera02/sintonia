@@ -11,6 +11,10 @@
     },
     "api/artista.js": {
       "maxDuration": 10
+    },
+    "api/og.js": {
+      "maxDuration": 10,
+      "includeFiles": "api/_fonts/**"
     }
   },
   "headers": [

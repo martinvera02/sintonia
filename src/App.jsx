@@ -1,5 +1,5 @@
 import { useEffect } from 'react';
-import { Navigate, Route, Routes, useLocation } from 'react-router-dom';
+import { Route, Routes, useLocation } from 'react-router-dom';
 import { useAuth } from './context/AuthContext';
 import { rememberInvite } from './lib/invite';
 import Layout from './components/Layout';
@@ -16,6 +16,7 @@ import Profile from './pages/Profile';
 import Invite from './pages/Invite';
 import Legal from './pages/Legal';
 import Artist from './pages/Artist';
+import NotFound from './pages/NotFound';
 import Admin from './pages/Admin';
 import { LEGAL } from './lib/legal';
 
@@ -47,7 +48,10 @@ export default function App() {
   // Viene del enlace de "recuperar contraseña": lo primero es elegir una nueva
   if (session && recovery) return <ResetPassword />;
 
-  if (!session) return <Login />;
+  if (!session) {
+    // Sin sesión: las rutas de la app llevan al acceso; cualquier otra cosa es un 404
+    return isAppPath(pathname) ? <Login /> : <NotFound standalone />;
+  }
 
   // Hay sesión pero no pudimos cargar el perfil: NO es lo mismo que no tener perfil
   if (profileError && !profile) {
@@ -72,7 +76,7 @@ export default function App() {
         <Logo onDark />
         <div className="fatal-body">
           <h1>Tu cuenta está suspendida</h1>
-          <p>{profile.suspension_reason ? `Motivo: ${profile.suspension_reason}.` : 'Ha incumplido las normas de convivencia.'} Mientras dure, nadie puede verte ni conectar contigo.</p>
+          <p>{profile.suspension_reason ? `Motivo: ${profile.suspension_reason}.` : 'Has incumplido las normas de convivencia.'} Mientras dure, nadie puede verte ni conectar contigo.</p>
           <p>Si crees que es un error, escribe a {LEGAL.contact}.</p>
           <button className="btn signal big" onClick={signOut}>Cerrar sesión</button>
         </div>
@@ -101,8 +105,16 @@ export default function App() {
         <Route path="/importar" element={<ImportMusic />} />
         <Route path="/s/:code" element={<Invite />} />
         <Route path="/admin" element={<Admin />} />
-        <Route path="*" element={<Navigate to="/" replace />} />
+        <Route path="*" element={<NotFound />} />
       </Route>
     </Routes>
   );
 }
+
+// Rutas que existen dentro de la app (con o sin sesión todavía)
+const APP_PATHS = ['/', '/matches', '/perfil', '/importar', '/admin'];
+function isAppPath(path) {
+  const p = path.replace(/\/+$/, '') || '/';
+  return APP_PATHS.includes(p) || p.startsWith('/s/') || p.startsWith('/juego/');
+}
+

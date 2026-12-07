@@ -156,3 +156,26 @@ test.describe('páginas públicas de artista', () => {
   });
 });
 
+test.describe('404', () => {
+  test('sin sesión, una dirección inventada muestra el 404 y vuelve al inicio', async ({ page }) => {
+    await mockSupabase(page, { loggedIn: false });
+    await page.goto('/esto-no-existe');
+    await expect(page.getByRole('heading', { name: 'Esta página no está en sintonía' })).toBeVisible();
+    await page.getByRole('link', { name: 'Volver al inicio' }).click();
+    await expect(page.getByRole('tab', { name: 'Entrar' })).toBeVisible();
+  });
+
+  test('sin sesión, una ruta de la app lleva al acceso (no al 404)', async ({ page }) => {
+    await mockSupabase(page, { loggedIn: false });
+    await page.goto('/matches');
+    await expect(page.getByRole('tab', { name: 'Entrar' })).toBeVisible();
+  });
+
+  test('con sesión, el 404 se ve dentro de la app', async ({ page }) => {
+    await mockSupabase(page);
+    await page.goto('/perfil/nada');
+    await expect(page.getByRole('heading', { name: 'Esta página no está en sintonía' })).toBeVisible();
+    await expect(page).toHaveTitle('Página no encontrada | Sintonía');
+  });
+});
+

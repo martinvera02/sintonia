@@ -103,7 +103,7 @@ test.describe('sintonía y matches', () => {
     await page.goto('/');
     await page.locator('.dial').getByRole('button', { name: 'Quiero conocerle' }).click();
     await page.getByRole('button', { name: 'Enviar sin canción' }).click();
-    await expect(page.locator('.dial').getByRole('button', { name: 'Esperando su respuesta' })).toBeDisabled();
+    await expect(page.locator('.dial').getByRole('button', { name: 'Esperando respuesta' })).toBeDisabled();
   });
 
   test('bloquear y denunciar desde el ranking', async ({ page }) => {

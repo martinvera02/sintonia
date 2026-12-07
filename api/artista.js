@@ -44,11 +44,15 @@ export default async function handler(req, res) {
     <meta property="og:title" content="${esc(title)}" />
     <meta property="og:description" content="${esc(description)}" />
     <meta property="og:url" content="${esc(`${origin}/artista/${slug}`)}" />
-    <meta name="twitter:card" content="summary" />`;
+    <meta property="og:image" content="${esc(`${origin}/api/og?artist=${encodeURIComponent(slug)}`)}" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />`;
 
   html = html
     .replace(/<title>[^<]*<\/title>/, '')
     .replace(/<meta name="description"[^>]*>/, '')
+    .replace(/\s*<meta (property="og:[^"]*"|name="twitter:[^"]*")[^>]*>/g, '')
     .replace('</head>', `${tags}\n</head>`);
 
   res.setHeader('Content-Type', 'text/html; charset=utf-8');
