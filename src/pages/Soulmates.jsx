@@ -22,6 +22,8 @@ export default function Soulmates() {
   const [blockTarget, setBlockTarget] = useState(null);
   const [open, setOpen] = useState(null);
   const [scope, setScope] = useState('provincia');
+  // Si la base de datos aún no tiene el ranking de España (migración 010), se oculta el selector
+  const [scopeReady, setScopeReady] = useState(true);
   const national = scope === 'espana';
 
   const load = useCallback(async () => {
@@ -31,7 +33,13 @@ export default function Soulmates() {
     try {
       setList(await rpc('find_soulmates', { p_limit: 30, p_scope: scope }));
     } catch (e) {
-      setError(e.message);
+      if (e.code === 'PGRST202') {
+        setScopeReady(false);
+        setScope('provincia');
+        try { setList(await rpc('find_soulmates', { p_limit: 30 })); } catch (e2) { setError(e2.message); }
+      } else {
+        setError(e.message);
+      }
     }
   }, [scope]);
 
@@ -50,7 +58,7 @@ export default function Soulmates() {
 
   const markLiked = (id) => setList((l) => l.map((x) => (x.user_id === id ? { ...x, i_liked: true } : x)));
 
-  const switcher = <ScopeSwitch scope={scope} onChange={setScope} />;
+  const switcher = scopeReady ? <ScopeSwitch scope={scope} onChange={setScope} /> : null;
 
   if (error && !list) return <Screen>{switcher}<LoadError message={error} onRetry={load} /></Screen>;
   if (!list) return <Screen>{switcher}<Spinner label="Midiendo sintonías" /></Screen>;

@@ -46,7 +46,9 @@ export async function rpc(name, args = {}, { retries = 2 } = {}) {
         await sleep(600 * (attempt + 1));
         continue;
       }
-      throw new Error(humanError(err));
+      const wrapped = new Error(humanError(err));
+      wrapped.code = err?.code; // p. ej. PGRST202: la función aún no existe en la base de datos
+      throw wrapped;
     } finally {
       clearTimeout(timer);
     }

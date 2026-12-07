@@ -48,6 +48,13 @@ test.describe('sintonía y matches', () => {
     expect(called(state, 'set_national').at(-1).args).toEqual({ p_on: false });
   });
 
+  test('base de datos sin la migración de España: el ranking sigue funcionando', async ({ page }) => {
+    await mockSupabase(page, { legacyDb: true });
+    await page.goto('/');
+    await expect(page.locator('.dial')).toContainText('Tu mayor sintonía en Madrid');
+    await expect(page.locator('.scope-switch')).toHaveCount(0);
+  });
+
   test('toda España: «ahora no» no activa nada', async ({ page }) => {
     const state = await mockSupabase(page);
     await page.goto('/');

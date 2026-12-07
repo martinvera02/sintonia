@@ -77,7 +77,11 @@ export async function mockSupabase(page, overrides = {}) {
       const name = path.split('/').pop();
       state.calls.push({ name, args });
       switch (name) {
-        case 'find_soulmates': return json(route, args.p_scope === 'espana' ? state.nationalList : state.soulmates);
+        case 'find_soulmates':
+          if (state.legacyDb && 'p_scope' in args) {
+            return json(route, { code: 'PGRST202', message: 'Could not find the function public.find_soulmates(p_limit, p_scope)' }, 404);
+          }
+          return json(route, args.p_scope === 'espana' ? state.nationalList : state.soulmates);
         case 'set_national': state.profile.national = !!args.p_on; return json(route, !!args.p_on);
         case 'send_like': return json(route, state.likeIsMatch);
         case 'my_matches': return json(route, state.matches);
