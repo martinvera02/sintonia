@@ -56,12 +56,12 @@ export default function LikeSheet({ target, onClose, onSent }) {
             <input className="search" placeholder="Busca en tu música" value={query}
               onChange={(e) => setQuery(e.target.value)} aria-label="Buscar canción" />
 
-            <ul className="track-list" role="listbox" aria-label="Tus canciones">
+            <ul className="track-list" aria-label="Tus canciones">
               {filtered.map((t) => {
                 const on = songKey === t.track_key;
                 return (
                   <li key={t.track_key}>
-                    <button type="button" role="option" aria-selected={on} className={on ? 'on' : ''}
+                    <button type="button" aria-pressed={on} className={on ? 'on' : ''}
                       onClick={() => setSongKey(on ? null : t.track_key)}>
                       <span className="track-text"><strong>{t.title}</strong><small>{t.artist_name}</small></span>
                       <span className="track-check">{on && <Icon name="check" size={16} />}</span>

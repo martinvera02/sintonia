@@ -1,4 +1,4 @@
-import { useEffect } from 'react';
+import { Suspense, lazy, useEffect } from 'react';
 import { Route, Routes, useLocation } from 'react-router-dom';
 import { useAuth } from './context/AuthContext';
 import { rememberInvite } from './lib/invite';
@@ -6,23 +6,33 @@ import Layout from './components/Layout';
 import ConsentGate from './components/Consent';
 import { Logo } from './components/ui';
 import Login from './pages/Login';
-import ResetPassword from './pages/ResetPassword';
-import Onboarding from './pages/Onboarding';
-import ImportMusic from './pages/ImportMusic';
 import Soulmates from './pages/Soulmates';
-import Matches from './pages/Matches';
-import Game from './pages/Game';
-import Profile from './pages/Profile';
-import Invite from './pages/Invite';
-import Legal from './pages/Legal';
-import Artist from './pages/Artist';
-import NotFound from './pages/NotFound';
-import Admin from './pages/Admin';
 import { LEGAL } from './lib/legal';
+
+// Pantallas que no hacen falta al abrir la app: se cargan cuando se visitan
+const ImportMusic = lazy(() => import('./pages/ImportMusic'));
+const Onboarding = lazy(() => import('./pages/Onboarding'));
+const ResetPassword = lazy(() => import('./pages/ResetPassword'));
+const Matches = lazy(() => import('./pages/Matches'));
+const Game = lazy(() => import('./pages/Game'));
+const Profile = lazy(() => import('./pages/Profile'));
+const Invite = lazy(() => import('./pages/Invite'));
+const Legal = lazy(() => import('./pages/Legal'));
+const Artist = lazy(() => import('./pages/Artist'));
+const Admin = lazy(() => import('./pages/Admin'));
+const NotFound = lazy(() => import('./pages/NotFound'));
 
 const needsConsent = (p) => !p.terms_accepted_at || (p.mode !== 'amistad' && !p.sensitive_consent_at);
 
 export default function App() {
+  return (
+    <Suspense fallback={<div className="splash"><Logo onDark /></div>}>
+      <AppScreens />
+    </Suspense>
+  );
+}
+
+function AppScreens() {
   const { session, profile, profileError, loading, recovery, refreshProfile, signOut } = useAuth();
   const { pathname } = useLocation();
 

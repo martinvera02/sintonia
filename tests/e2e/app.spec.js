@@ -87,7 +87,7 @@ test.describe('sintonía y matches', () => {
     const sheet = page.getByRole('dialog', { name: 'Conectar' });
     await expect(sheet.getByRole('heading')).toHaveText('Dedícale una canción a Lucía');
     await sheet.getByPlaceholder('Busca en tu música').fill('rupt');
-    await sheet.getByRole('option', { name: /Ruptura/ }).click();
+    await sheet.getByRole('button', { name: /Ruptura/ }).click();
     await sheet.getByLabel('Mensaje').fill('¿Concierto juntos?');
     await sheet.getByRole('button', { name: 'Enviar canción' }).click();
     await expect(page.getByRole('dialog', { name: 'Match' })).toBeVisible();
@@ -158,7 +158,7 @@ test.describe('juego', () => {
   test('descubre su música desde un match', async ({ page }) => {
     const state = await mockSupabase(page);
     await page.goto('/matches');
-    await page.getByRole('button', { name: 'Descubre la música de Lucía' }).click();
+    await page.getByRole('button', { name: /Su música: lo que Lucía/ }).click();
     const sheet = page.getByRole('dialog', { name: 'Música de Lucía' });
     await expect(sheet.getByRole('heading', { name: 'Lo que Lucía te puede descubrir' })).toBeVisible();
     await expect(sheet.locator('section').filter({ hasText: 'De artistas que ya escuchas' })).toContainText('Maldita dulzura');
@@ -169,7 +169,7 @@ test.describe('juego', () => {
   test('descubre su música: ya lo tienes todo', async ({ page }) => {
     await mockSupabase(page, { discover: [] });
     await page.goto('/matches');
-    await page.getByRole('button', { name: 'Descubre la música de Lucía' }).click();
+    await page.getByRole('button', { name: /Su música: lo que Lucía/ }).click();
     await expect(page.getByText('Ya tienes todo lo que escucha Lucía.')).toBeVisible();
   });
 

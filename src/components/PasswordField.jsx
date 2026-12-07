@@ -18,7 +18,7 @@ export default function PasswordField({ label = 'Contraseña', value, onChange, 
         <input type={visible ? 'text' : 'password'} value={value} onChange={(e) => onChange(e.target.value)}
           autoComplete={autoComplete} minLength={meter ? MIN_PASSWORD : undefined} required {...rest} />
         <button type="button" className="reveal" onClick={() => setVisible((v) => !v)}
-          aria-label={visible ? 'Ocultar contraseña' : 'Mostrar contraseña'} aria-pressed={visible}>
+          aria-label={visible ? 'Ocultar contraseña' : 'Ver contraseña'} aria-pressed={visible}>
           {visible ? 'Ocultar' : 'Ver'}
         </button>
       </div>

@@ -37,8 +37,8 @@ export default function ShareLink() {
     <div className="share-link">
       <Wave score={70} mine="#FFFFFF" amp={26} stroke={4} cycles={3} className="share-wave" />
       <p>Pásaselo a quien quieras, viva donde viva. Al entrar verá vuestra sintonía y podréis conectar.</p>
-      <button className="share-url" onClick={copy} aria-label="Copiar enlace">
-        <span>{url.replace(/^https?:\/\//, '')}</span>
+      <button className="share-url" onClick={copy}>
+        <span><span className="sr-only">Copiar el enlace </span>{url.replace(/^https?:\/\//, '')}</span>
         <AnimatePresence mode="wait" initial={false}>
           <motion.b key={copied ? 'ok' : 'copy'} initial={{ opacity: 0, y: 6 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: -6 }}>
             {copied ? 'Copiado' : 'Copiar'}

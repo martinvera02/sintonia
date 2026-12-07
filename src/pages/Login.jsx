@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react';
+import { Suspense, lazy, useEffect, useRef, useState } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
 import { supabase } from '../lib/supabase';
@@ -7,7 +7,7 @@ import { humanError } from '../lib/errors';
 import Wave from '../components/Wave';
 import PasswordField, { MIN_PASSWORD, passwordScore } from '../components/PasswordField';
 import { CountUp, Logo, ease, spring } from '../components/ui';
-import LandingSections from '../components/LandingSections';
+const LandingSections = lazy(() => import('../components/LandingSections'));
 import { LEGAL } from '../lib/legal';
 
 // Modos del panel:
@@ -296,11 +296,13 @@ export default function Login() {
       </motion.section>
       </div>
 
+      <Suspense fallback={null}>
       <LandingSections onSignup={() => {
         go('signup');
         panelRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' });
         setTimeout(() => panelRef.current?.querySelector('input[type="email"]')?.focus({ preventScroll: true }), 500);
       }} />
+      </Suspense>
     </div>
   );
 }

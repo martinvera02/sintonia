@@ -1,8 +1,8 @@
-import { useState } from 'react';
+import { Suspense, useState } from 'react';
 import { NavLink, useLocation, useOutlet } from 'react-router-dom';
 import { AnimatePresence, motion } from 'framer-motion';
 import { useAuth } from '../context/AuthContext';
-import { Icon, Logo, spring } from './ui';
+import { Icon, Logo, Spinner, spring } from './ui';
 
 const TABS = [
   { to: '/', label: 'Sintonía', icon: 'waves' },
@@ -31,14 +31,17 @@ export default function Layout() {
       <main className="content">
         <AnimatePresence mode="wait" initial={false}>
           <motion.div key={location.pathname}>
-            <FrozenOutlet />
+            {/* Las pantallas se cargan al visitarlas: mientras llega su código, una espera breve */}
+            <Suspense fallback={<Spinner label="Cargando" />}>
+              <FrozenOutlet />
+            </Suspense>
           </motion.div>
         </AnimatePresence>
       </main>
 
       <nav className="dock" aria-label="Navegación principal">
         {TABS.map((t) => (
-          <NavLink key={t.to} to={t.to} end={t.to === '/'} className="dock-item">
+          <NavLink key={t.to} to={t.to} end={t.to === '/'} className="dock-item" aria-label={t.label}>
             {({ isActive }) => (
               <>
                 {isActive && <motion.span layoutId="dock-pill" className="dock-pill" transition={spring} />}

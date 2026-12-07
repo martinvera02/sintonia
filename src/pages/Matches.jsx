@@ -88,7 +88,7 @@ export default function Matches() {
             {m.their_message && <p className="match-msg">“{m.their_message}”</p>}
 
             <div className="match-actions">
-              <button className="btn ghost" onClick={() => setDiscover(m)} aria-label={`Descubre la música de ${m.display_name}`}>
+              <button className="btn ghost" onClick={() => setDiscover(m)} aria-label={`Su música: lo que ${m.display_name} te puede descubrir`}>
                 <Icon name="waves" size={18} /> Su música
               </button>
               <button className="btn primary" onClick={() => challenge(m.user_id)} disabled={busy === m.user_id}>
