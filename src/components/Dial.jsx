@@ -2,6 +2,7 @@ import { RELATION_LABEL } from '../lib/constants';
 import Wave from './Wave';
 import { CountUp, Icon } from './ui';
 import StoryShare from './StoryShare';
+import HowScore from './HowScore';
 import { highlightText, sharedTracksText } from '../lib/compat.js';
 
 export function sharedText(shared) {
@@ -21,9 +22,12 @@ export default function Dial({ person, kicker, meta, onLike, onMore }) {
           <h1 className="dial-name">{person.display_name}</h1>
           <p className="dial-meta">{subtitle}</p>
         </div>
-        <div className="dial-score" aria-label={`${person.score} por ciento de sintonía`}>
-          <CountUp value={person.score} delay={0.2} duration={1.8} />
-          <span>%</span>
+        <div className="dial-score-wrap">
+          <div className="dial-score" aria-label={`${person.score} por ciento de sintonía`}>
+            <CountUp value={person.score} delay={0.2} duration={1.8} />
+            <span>%</span>
+          </div>
+          <HowScore score={person.score} name={person.display_name} />
         </div>
       </div>
 

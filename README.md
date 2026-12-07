@@ -34,7 +34,9 @@ Cada usuario es un vector de artistas. El peso de cada artista combina:
 - **Cuánto lo escuchas**: reproducciones en Last.fm, o número de canciones en la playlist, suavizado con un logaritmo.
 - **Lo raro que es (IDF)**: compartir un grupo con pocos oyentes cuenta mucho más que compartir a Bad Bunny.
 
-La puntuación es la similitud coseno entre los dos vectores. Se muestra como `√coseno × 100`, porque el coseno en bruto sale bajo y desanima. Todo se calcula en Postgres (`find_soulmates`) y solo entre personas de tu provincia que sean compatibles por modo (amistad o ligar) y por preferencias.
+La sintonía bruta es la similitud coseno entre los dos vectores (`√coseno × 100`), y es la que ordena el ranking. El número que se muestra es un **percentil**: `refresh_calibration()` calcula cada día (desde `/api/keepalive`, como mucho cada 6 h) la sintonía de todas las parejas de una muestra de hasta 300 personas, y "91 %" significa más sintonía que el 91 % de las parejas que comparten algo. Con menos de 30 parejas se muestra la bruta. Para forzar el recálculo: `select refresh_calibration(true);` desde el editor SQL o con una cuenta de moderación.
+
+Todo se calcula en Postgres (`find_soulmates`) y solo entre personas de tu provincia que sean compatibles por modo (amistad o ligar) y por preferencias.
 
 ## Privacidad y seguridad
 

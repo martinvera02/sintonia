@@ -478,3 +478,13 @@ textarea { resize: none; line-height: 1.45; }
 /* ---------- Dato destacado de la sintonía ---------- */
 .dial-highlight { font-family: var(--display); font-weight: 700; font-size: 1.05rem; line-height: 1.35; letter-spacing: -0.01em; color: var(--senal); margin-bottom: 0.6rem; }
 .row-highlight { font-weight: 700; color: var(--onda); margin-bottom: 0.35rem; }
+
+/* ¿Cómo se calcula? */
+.dial-score-wrap { display: flex; flex-direction: column; align-items: flex-end; gap: 0.35rem; }
+.how-score { background: none; border: 0; padding: 0.2rem 0; font: inherit; font-size: 0.8rem; font-weight: 600; color: rgba(255, 255, 255, 0.78); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; white-space: nowrap; }
+.how-score:hover { color: var(--white); }
+.how-score:focus-visible { outline: 2px solid var(--senal); outline-offset: 2px; border-radius: 4px; }
+.how-list { display: grid; gap: 0.25rem 0; }
+.how-list dt { font-family: var(--display); font-weight: 700; font-size: 1rem; color: var(--onda); margin-top: 0.6rem; }
+.how-list dd { margin: 0; color: var(--ink-2); line-height: 1.5; }
+.how-note { font-size: 0.9rem; color: var(--ink-2); border-left: 3px solid var(--senal); padding-left: 0.7rem; }

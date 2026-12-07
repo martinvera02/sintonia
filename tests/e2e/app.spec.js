@@ -17,6 +17,17 @@ test.describe('sintonía y matches', () => {
     await expect(page.locator('.row').filter({ hasText: 'Irene' }).getByRole('button', { name: 'Esperando respuesta' })).toHaveCount(0); // contraída
   });
 
+  test('¿cómo se calcula? explica el porcentaje', async ({ page }) => {
+    await mockSupabase(page);
+    await page.goto('/');
+    await page.locator('.dial').getByRole('button', { name: '¿Cómo se calcula?' }).click();
+    const sheet = page.getByRole('dialog', { name: 'Cómo se calcula la sintonía' });
+    await expect(sheet.getByRole('heading', { name: 'Qué significa tu 91 %' })).toBeVisible();
+    await expect(sheet).toContainText('Lucía y tú tenéis más sintonía que el 91 % de las parejas');
+    await sheet.getByRole('button', { name: 'Entendido' }).click();
+    await expect(sheet).toHaveCount(0);
+  });
+
   test('dedicar una canción → match → Instagram', async ({ page }) => {
     const state = await mockSupabase(page);
     await page.goto('/');

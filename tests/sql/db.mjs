@@ -44,7 +44,9 @@ export async function createDb() {
   await db.exec(SUPABASE_GRANTS);
 
   async function run(role, userId, sql, params) {
-    await db.exec(`select set_config('request.jwt.claims', ${userId ? `'${JSON.stringify({ sub: userId, role })}'` : "''"}, false)`);
+    // Como PostgREST: las peticiones anónimas también llevan claims, con role "anon"
+    const claims = userId ? { sub: userId, role } : { role };
+    await db.exec(`select set_config('request.jwt.claims', '${JSON.stringify(claims)}', false)`);
     await db.exec(`set role ${role}`);
     try {
       return (await db.query(sql, params)).rows;
